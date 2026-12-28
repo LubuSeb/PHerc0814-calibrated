@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Six matched surface views · PHerc0814</title>
+<link rel="icon" href="data:,">
+<style>__STYLE__</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="37" height="32" viewBox="0 0 42 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 14C12 13 14 2 24 6S33 9 40 6M2 21C12 20 14 9 24 13S33 16 40 13M2 28C12 27 14 16 24 20S33 23 40 20"/><path stroke="#b94d2f" d="M19 2l5 31"/></g></svg>PHerc0814</div>
+ <div class="stamp">March 2026 <span>·</span> <b>CT 20260309142202</b></div>
+</header>
+<main>
+ <div class="intro">
+  <div><h1>One surface, two sampling grids</h1>
+   <p>Compare the enlarged archive with a fresh render. Follow the line to the original scanner slice.</p></div>
+  <div class="chooser"><label for="surface">Surface</label><div class="nav"><button id="prev" aria-label="Previous surface">←</button><select id="surface" aria-label="Surface"></select><button id="next" aria-label="Next surface">→</button></div></div>
+ </div>
+ <p id="failure" role="alert" hidden></p>
+ <section aria-label="Comparison controls" class="controls">
+   <div class="line-group">
+     <label class="tick"><input id="line" type="checkbox" checked>Trace</label>
+     <input type="range" min="0" max="1" value="0" id="position" aria-label="Position along trace">
+     <output id="positionLabel" for="position"></output>
+   </div>
+   <div class="display">
+    <label class="tick"><input id="errors" type="checkbox" aria-controls="error-key">Show errors</label>
+    <label class="tick"><input id="contrast" type="checkbox">Boost contrast</label>
+    <div role="group" aria-label="Magnification" class="switch"><button data-zoom="1" aria-pressed="true">Fit</button><button data-zoom="2" aria-pressed="false">2×</button><button data-zoom="4" aria-pressed="false">4×</button></div>
+   </div>
+ </section>
+ <div id="error-key" hidden><div class="colorbar"><span>0</span><i></i><span>16+</span></div><span>Absolute error in gray levels against a direct scan sample. Scanner XY keeps its CT values.</span></div>
+ <div class="comparison">
+  <figure><figcaption><h2>Published</h2><span>9.362 µm · enlarged</span></figcaption><canvas id="archive" width="384" height="384" aria-label="Cubic enlargement of archived CT"></canvas>
+   <div class="under"><div>Mean error <strong id="maeOld"></strong></div><div class="level"><span class="code">CT</span> <b id="grayOld"></b></div></div></figure>
+  <figure><figcaption><h2>Calibrated</h2><span>2.399 µm · rendered</span></figcaption><canvas id="native" width="384" height="384" aria-label="Calibrated center plane from Villa"></canvas>
+   <div class="under"><div>Mean error <strong id="maeNew"></strong></div><div class="level"><span class="code">CT</span> <b id="grayNew"></b></div></div></figure>
+  <figure class="section"><figcaption><h2>Scanner XY</h2><span id="depth"></span></figcaption><canvas id="xy" width="224" height="224" aria-label="Original CT cross-section with geometric intersection"></canvas>
+   <div class="under"><div>Voxels <strong>224 × 224</strong></div><div class="level">CT <b id="grayXY"></b></div></div></figure>
+ </div>
+ <div class="addresses">
+  <div><span class="dot"></span><span class="addr-label">Surface</span><output id="rc"></output></div>
+  <div><span class="addr-label">Scan</span><output id="xyz"></output></div>
+ </div>
+ <p class="hint" id="hint">Drag on any image to move along the line. CT values come from the nearest pixel in each image.</p>
+ <section id="profiles" aria-labelledby="tracetitle" hidden>
+  <div class="depth-head">
+   <h2 id="tracetitle">Through the stack</h2>
+   <div class="depth-buttons"><label class="tick"><input type="checkbox" id="difference">Difference</label>
+   <button id="rewind" type="button">Reset point</button><button type="button" id="saveProfile" aria-describedby="shareCSV">Save CSV</button></div>
+  </div>
+  <div class="depth-work">
+   <div class="profilePlot">
+    <canvas id="profilePlot" aria-label="CT profiles through all 109 planes of the selected March pixel. Shading marks the 62 model input planes. Use the depth slider for exact values." role="img"></canvas>
+    <input type="range" min="0" max="108" value="54" id="sliceIndex" aria-label="Depth plane" aria-describedby="probeStats">
+    <div class="depth-scale"><span>0</span><span>Model input · 23–84</span><span>108</span></div>
+   </div>
+   <div class="probeStats" id="probeStats">
+    <div class="probeTitle"><span id="planeName">Plane 54</span><span id="distance"></span></div>
+    <div><span class="probeA">Enlarged</span><output id="curveA"></output></div>
+    <div><span class="probeB">Calibrated</span><output id="curveB"></output></div>
+    <div><span>Change</span><output id="curveDelta"></output></div>
+    <div class="probeFoot" id="depthAddress"></div>
+   </div>
+  </div>
+  <p class="depthHint">Drag across the graph or use its slider. The surface images stay on plane 54. Move the image marker to inspect another location. <span id="shareCSV">When sharing a CSV, include the <a href="#credit">scan credit and terms</a> below.</span></p>
+  <details class="probeHelp">
+   <summary>Check this point from the full stack</summary>
+   <p id="oldAddress"></p>
+   <code id="tileCmd"></code>
+   <p>Run the command in the source kit to list the required download. See <code>docs/TILES.md</code> for a selective read. The CSV includes all 109 planes, the nearest archived samples, the cubic enlargement and the calibrated samples. Values in the plot are raw gray levels after rounding. Boost contrast and Show errors only affect the panels above.</p>
+   <p>Offsets follow stored March order at 2.399 µm per plane. The shaded band marks the model input. The depth check found no local orientation changes at these marked columns. It cannot certify which sheet is present or which face bears ink.</p>
+  </details>
+ </section>
+ <details>
+  <summary>What the comparison measures</summary>
+  <div class="methods">
+   <div><h3>One fixed location per segment</h3><p>Each image pair covers the central 384 × 384 pixels of a previously selected 1024 × 1024 field. Both use plane 54 of 109, the original XYZ mesh and the same intensity settings. The March scan has 2.399 µm voxels. Its archived stack has a nominal lateral pitch of 9.362 µm. The corrected view samples every 2.399 µm on the flattened grid. Local stretch varies.</p>
+    <p>The archived plane uses cubic B-spline interpolation, adding half a gray level to positive inputs to compensate for truncation. All locations have a supported margin. The fresh image is the unmodified center slice produced by Villa. Enabling contrast maps 25–185 to black–white in all three views. The CT readouts always use original display bytes.</p></div>
+   <div><h3>Sampling fidelity</h3><p>Mean absolute error uses all 147,456 positions in each pair against unrounded trilinear samples of the March CT at continuous mesh locations. The comparison uses the unrounded cubic enlargement and the actual fresh bytes. Lower is closer. Select <b>Show errors</b> to compare the two images on a common linear scale. The displayed colors saturate at 16 gray levels. The mean includes larger errors without clipping. A compact copy of the reference is accurate to 0.000016 gray levels for these views. Reusing the same source voxels makes this a check on sampling. It does not measure ink detection, spatial accuracy of the mesh or how much text can be read.</p>
+    <p>The scanner panel spans a smaller field than the two surfaces. The trace follows the bilinear mesh at the indicated integer scanner Z. Only the continuous part inside both images is selectable. The XY window is not a projection of the two flat images. Its nearest pixel can have a different intensity.</p></div>
+  </div>
+  <h3>All six fields · mean error in gray levels</h3>
+  <p>Across 884,736 samples the average error falls from <b>3.161</b> to <b>0.250</b>. At the 223,496 points between archived sample centers it falls from <b>4.098</b> to <b>0.249</b>. These are six fixed examples from the same scan.</p>
+  <div class="scroller"><table><thead><tr><th>Segment</th><th>Start row, col</th><th>Scan Z</th><th>Published</th><th>Calibrated</th><th>Between centers<br>Published</th><th>Between centers<br>Calibrated</th></tr></thead><tbody id="results"></tbody></table></div>
+  <p>Between centers includes points at least 0.25 archived pixels from the nearest sample along both axes. Coordinates are zero-based. Surface addresses refer to the 2.399 µm chart, and scanner XYZ are level-zero voxels.</p>
+ </details>
+ <p id="loading" role="status">Checking the linked images…</p>
+ <noscript>Enable JavaScript to compare the embedded images. All data are included.</noscript>
+</main>
+<footer><span>PHerc0814 · sample views</span><span>109 planes · center 54</span></footer>
+<div class="credit" id="credit">G. Angelotti, S. Parsons, S. Johnson, E. R. Dal Prà, J. Rudolph, P. Tafforeau, A. Mirone, P. Henderson, H. Schilling, F. McDonald, D. Josey, Y. Nader, C. S. Parker and W. B. Seales. <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge — CT Scans of Herculaneum Papyri</a>. Vesuvius Challenge. <a href="https://scrollprize.org/data#licenses">Data terms</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified. Views include newly sampled and enlarged data and mesh overlays. <a href="https://github.com/ScrollPrize/villa/issues/3153">Original spacing report</a>.</div>
+<script id="data" type="application/json">__FIELDS__</script>
+<script>__PROGRAM__</script>
+</body></html>

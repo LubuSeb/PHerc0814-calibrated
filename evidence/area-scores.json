@@ -1,0 +1,251 @@
+{
+  "files": {
+    "20260225160055": {
+      "expected": {
+        "all": {
+          "archive": {
+            "overlap": 57,
+            "rho": -0.021522960653028844
+          },
+          "cubic": {
+            "overlap": 195,
+            "rho": 0.41889834193355524
+          },
+          "n": 4641,
+          "new": {
+            "overlap": 200,
+            "rho": 0.4396145525342772
+          }
+        },
+        "complete": {
+          "archive": {
+            "overlap": 58,
+            "rho": -0.02543160662557072
+          },
+          "cubic": {
+            "overlap": 191,
+            "rho": 0.42036529113861043
+          },
+          "n": 4564,
+          "new": {
+            "overlap": 195,
+            "rho": 0.4402924874705202
+          }
+        },
+        "conservative": {
+          "archive": {
+            "overlap": 57,
+            "rho": -0.021522960653028844
+          },
+          "cubic": {
+            "overlap": 195,
+            "rho": 0.41889834193355524
+          },
+          "n": 4641,
+          "new": {
+            "overlap": 200,
+            "rho": 0.4396145525342772
+          }
+        },
+        "shared": {
+          "archive": {
+            "overlap": 57,
+            "rho": -0.021522960653028844
+          },
+          "cubic": {
+            "overlap": 195,
+            "rho": 0.41889834193355524
+          },
+          "n": 4641,
+          "new": {
+            "overlap": 200,
+            "rho": 0.4396145525342772
+          }
+        },
+        "surrounded": {
+          "archive": {
+            "overlap": 43,
+            "rho": -0.049012679219549084
+          },
+          "cubic": {
+            "overlap": 153,
+            "rho": 0.42375794490022345
+          },
+          "n": 3921,
+          "new": {
+            "overlap": 164,
+            "rho": 0.4437535100960014
+          }
+        },
+        "surrounded_shared": {
+          "archive": {
+            "overlap": 43,
+            "rho": -0.049012679219549084
+          },
+          "cubic": {
+            "overlap": 153,
+            "rho": 0.42375794490022345
+          },
+          "n": 3921,
+          "new": {
+            "overlap": 164,
+            "rho": 0.4437535100960014
+          }
+        }
+      },
+      "masks": {
+        "all_boxes": 4641,
+        "audit": "943a11b5fc826a7710ca36979e252abeab0934452bea849a17dec0cc3328569e",
+        "complete": 4641,
+        "conservative": 4641,
+        "context": 4564,
+        "cubic_strict": 20060840,
+        "cubic_supported": 20076050,
+        "intact": 4564,
+        "matched": 4641,
+        "model": "5d5d7b3efd6a0092fd17bb461c1112ea6adf2fd33618230b1020169879c70da2",
+        "protocol": "84561de785de4fbd7c93c43649948d77ffbf0cd332c07555acb1df12dd792965",
+        "scorer": "12203f9a1d817c6ed6694580e7f86e22c12eea1309aa59a53b3d7efcfe99920a",
+        "scores": "24120ecebf94b6909341ab43b8ce68aa1784df6906a2fcd2fc0a8e05a2d3857a",
+        "seg": "20260225160055",
+        "sites": 20076050,
+        "strict": 20060840,
+        "window_gaps": 34,
+        "window_gaps_fresh": 0,
+        "windows": 1591
+      },
+      "sha256": "24120ecebf94b6909341ab43b8ce68aa1784df6906a2fcd2fc0a8e05a2d3857a"
+    },
+    "20260226123353": {
+      "expected": {
+        "all": {
+          "archive": {
+            "overlap": 39,
+            "rho": 0.15442927487882335
+          },
+          "cubic": {
+            "overlap": 69,
+            "rho": 0.27900954052001187
+          },
+          "n": 2601,
+          "new": {
+            "overlap": 67,
+            "rho": 0.30390757594308415
+          }
+        },
+        "complete": {
+          "archive": {
+            "overlap": 28,
+            "rho": 0.12016964779630823
+          },
+          "cubic": {
+            "overlap": 58,
+            "rho": 0.264708302689042
+          },
+          "n": 2499,
+          "new": {
+            "overlap": 57,
+            "rho": 0.29447840757762234
+          }
+        },
+        "conservative": {
+          "archive": {
+            "overlap": 39,
+            "rho": 0.1533193460545835
+          },
+          "cubic": {
+            "overlap": 68,
+            "rho": 0.27794009064054714
+          },
+          "n": 2593,
+          "new": {
+            "overlap": 67,
+            "rho": 0.30294959991198167
+          }
+        },
+        "shared": {
+          "archive": {
+            "overlap": 39,
+            "rho": 0.1533193460545835
+          },
+          "cubic": {
+            "overlap": 68,
+            "rho": 0.27794009064054714
+          },
+          "n": 2593,
+          "new": {
+            "overlap": 67,
+            "rho": 0.30294959991198167
+          }
+        },
+        "surrounded": {
+          "archive": {
+            "overlap": 24,
+            "rho": 0.1324641849194851
+          },
+          "cubic": {
+            "overlap": 19,
+            "rho": 0.21265221557573863
+          },
+          "n": 1329,
+          "new": {
+            "overlap": 16,
+            "rho": 0.25409111827163766
+          }
+        },
+        "surrounded_shared": {
+          "archive": {
+            "overlap": 24,
+            "rho": 0.13196671152005
+          },
+          "cubic": {
+            "overlap": 19,
+            "rho": 0.2117132865649276
+          },
+          "n": 1327,
+          "new": {
+            "overlap": 16,
+            "rho": 0.2535221181694072
+          }
+        }
+      },
+      "masks": {
+        "all_boxes": 2601,
+        "audit": "98e3367eb55d4adf99f19a6cd5db2b1548103fd371f1bef9bc25b6c5d44fd148",
+        "complete": 2601,
+        "conservative": 2593,
+        "context": 2507,
+        "cubic_strict": 13775692,
+        "cubic_supported": 14030093,
+        "intact": 2499,
+        "matched": 2593,
+        "model": "5d5d7b3efd6a0092fd17bb461c1112ea6adf2fd33618230b1020169879c70da2",
+        "protocol": "84561de785de4fbd7c93c43649948d77ffbf0cd332c07555acb1df12dd792965",
+        "scorer": "12203f9a1d817c6ed6694580e7f86e22c12eea1309aa59a53b3d7efcfe99920a",
+        "scores": "39eb3c38048cbef7d5bddfbbbfb213bc3eeb51a29058ad4f918ce73b230f9375",
+        "seg": "20260226123353",
+        "sites": 14030093,
+        "strict": 13775692,
+        "window_gaps": 48,
+        "window_gaps_fresh": 0,
+        "windows": 1666
+      },
+      "sha256": "39eb3c38048cbef7d5bddfbbbfb213bc3eeb51a29058ad4f918ce73b230f9375"
+    }
+  },
+  "notice": "Comparison of model scores across two acquisitions on matched chart areas. No ink labels. Nearby cells and overlapping model inputs are correlated. Local rankings and high scores can disagree with global trends. Read docs/VALIDATION.md.",
+  "plan": {
+    "archive": "5010423e283d03d5f07b86af801ee6180e55c10a74e6e448ff5ca0de36911d42",
+    "boxes": "abef3511c87c743557f7e17c2666233e6d33d06f04ad75326c1209760852ad72",
+    "criterion": "For stronger consistency on both repeat scans require rank gain over the enlarged baseline in both charts on conservative boxes, and test whether it persists on commonly supported boxes and after omitting 256-pixel geographic regions. Do not equate consistency with ink accuracy or direct model superiority. Keep actual archive, both reversals and pooled previously measured.",
+    "endpoint": "Use previous stricter geometry masks including exclusion of all implicated bend windows, keeping all 4641 and 2593 boxes with published control scores. Compare new and upsampled separately against August Reader native (primary) using within-chart Spearman, and support-only common matched boxes to account for archived gaps. Also all 4641 and 2601 boxes as originally registered, substituting zero for missing output exactly as for historical TIFF, all participating inputs intact, top decile, 8-bit, nearby placements and block sensitivity. Report actual excluded counts and losses. No independence of adjacent boxes. 28-plane Reader as additional check where applicable. Pooled and March use the same scan, call it a shared control. Report both charts regardless of sign.",
+    "ids": [
+      "20260225160055",
+      "20260226123353"
+    ],
+    "input": "Each of the 3257 original 256-square windows. For each constituent 128 tile use direct global coordinates from the true native canvas offset and float32 restored scale, to historical 20 samples per knot, -0.5. Sample historical 109 plane original stack [23:85). Mirror-prefiltered order-3 cubic B-spline, 18-source-pixel margin around each 128 tile. Add 0.5 to positive pixels to compensate for historical truncation. Round to nearest ties-even. Nearest live support, no gap filling. Verify raw input correspondence to previous on matching fields separately. CPU FP32 Canonical identical code. Use original window blend order and registration. Verify all compressed files and sources.",
+    "original_comparison": "38533c6d6f896f705761e3a0a9118ba1926c1e6b29a6a4a10893f4ab05ddd21d",
+    "research": "What if we interpolate the public March stack and rerun the exact fine model? Strongest simple alternative on the same March locations, same registration, prediction code, masks and global blending windows. Follow-up to measured box comparison and 138783 fine anchors. Original sign/magnitude known, new cubic box values not seen.",
+    "time": "2026-12-27 03:50:54 UTC"
+  }
+}

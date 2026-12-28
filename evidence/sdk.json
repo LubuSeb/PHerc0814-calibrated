@@ -1,0 +1,168 @@
+{
+  "20260225160055": {
+    "segment": "20260225160055",
+    "shape_zyx": [
+      109,
+      384,
+      384
+    ],
+    "scale_um": [
+      2.399,
+      2.399,
+      2.399
+    ],
+    "stack_origin_chart_yx": [
+      7040,
+      5376
+    ],
+    "level0_sha256_C_order": "164892d64bcb451ce5d3707441561eb4612d14be175e37b6ece16b9faa7c16ae",
+    "level0_sha256_bundle": "141023f9ae9540344877957cfa5fd8e2da6891aba85edfc8ed3907d001541eed",
+    "nvoxels": 16072704,
+    "hash_matching_chunks": 9,
+    "bounds_z": [
+      23,
+      85
+    ],
+    "source_62_sha256": "b99a8ff489a1bcdcaa3a496a3574938a3d166f82c097ee142e0a299c4b9278fb",
+    "windows": [
+      {
+        "window": "window-1150.npz",
+        "yx": [
+          7040,
+          5376
+        ],
+        "source": "fffa2aff5be4289aaa942bebe5bd09578f4c56d4157d87174dd378fdc04da21e",
+        "valid_pixels": 65536
+      },
+      {
+        "window": "window-1151.npz",
+        "yx": [
+          7040,
+          5504
+        ],
+        "source": "4d44d7b9925b01c9c8b5587f2b460254b45f0f07da0df4460849ddce122f1198",
+        "valid_pixels": 65536
+      },
+      {
+        "window": "window-1194.npz",
+        "yx": [
+          7168,
+          5376
+        ],
+        "source": "f413a211cb5208ec1097b146acc6a9d02e552b7749ae4af5ca8e6edbd4e356e5",
+        "valid_pixels": 65536
+      },
+      {
+        "window": "window-1195.npz",
+        "yx": [
+          7168,
+          5504
+        ],
+        "source": "40c29667233ab288b94664f70b3030968b5ca29e8ea0f6a07bb9145cd45a3d65",
+        "valid_pixels": 65536
+      }
+    ],
+    "roi_xy_relative_to_stack": [
+      43,
+      73
+    ],
+    "roi_shape": [
+      109,
+      256,
+      256
+    ],
+    "relative_roi_matches": true,
+    "source_voxels_compared": 9142272,
+    "n_normalized_values_different": 9135100,
+    "mean_abs_normalization_difference": 0.12028111719625616,
+    "max_abs_normalization_difference": 0.21568626165390015,
+    "sdk_profile": "canonical_2um@r152-3ddec-v2-l5-epoch13",
+    "sdk_floor": 0.6,
+    "SDK_uses_divisor": 255.0,
+    "bundle_uses_divisor_and_clip": 200,
+    "nonclaim": "No checkpoint loaded. Values match before clipping and normalization. Sidecars supply full-chart coordinates."
+  },
+  "20260226123353": {
+    "segment": "20260226123353",
+    "shape_zyx": [
+      109,
+      384,
+      384
+    ],
+    "scale_um": [
+      2.399,
+      2.399,
+      2.399
+    ],
+    "stack_origin_chart_yx": [
+      3072,
+      2176
+    ],
+    "level0_sha256_C_order": "f5b3ed7660486b5062483edd2f94b32089100d24b858adc5ef6e244b58975bfa",
+    "level0_sha256_bundle": "2b85df2d20b1f5c97d2286592a61eea8fe981bbae035f3adb2e65c1f8fcab20c",
+    "nvoxels": 16072704,
+    "hash_matching_chunks": 9,
+    "bounds_z": [
+      23,
+      85
+    ],
+    "source_62_sha256": "f75507e12a9279d0e56987eb7d22006d62de990d47845787b1b5894507676ec1",
+    "windows": [
+      {
+        "window": "window-0475.npz",
+        "yx": [
+          3072,
+          2176
+        ],
+        "source": "c61a6d227c23e0d885c0125cb7b485511bb36beb29268e4b88452442b7f4b663",
+        "valid_pixels": 65536
+      },
+      {
+        "window": "window-0476.npz",
+        "yx": [
+          3072,
+          2304
+        ],
+        "source": "0ff163c7ec60e684b3624e02e0cb65aff80eb7af072a55c146d6f34b1b4c91ea",
+        "valid_pixels": 65536
+      },
+      {
+        "window": "window-0511.npz",
+        "yx": [
+          3200,
+          2176
+        ],
+        "source": "3bdb902adbd6a65f0e95cfefcf9c845fe7947b28d82c70938d1ab2a2f3fe07dc",
+        "valid_pixels": 65536
+      },
+      {
+        "window": "window-0512.npz",
+        "yx": [
+          3200,
+          2304
+        ],
+        "source": "e51a02cc40fab9f5ed548ee559db1a050721240119e41fced6d83db55802e2a8",
+        "valid_pixels": 65536
+      }
+    ],
+    "roi_xy_relative_to_stack": [
+      43,
+      73
+    ],
+    "roi_shape": [
+      109,
+      256,
+      256
+    ],
+    "relative_roi_matches": true,
+    "source_voxels_compared": 9142272,
+    "n_normalized_values_different": 9139117,
+    "mean_abs_normalization_difference": 0.07891579962901488,
+    "max_abs_normalization_difference": 0.21568626165390015,
+    "sdk_profile": "canonical_2um@r152-3ddec-v2-l5-epoch13",
+    "sdk_floor": 0.6,
+    "SDK_uses_divisor": 255.0,
+    "bundle_uses_divisor_and_clip": 200,
+    "nonclaim": "No checkpoint loaded. Values match before clipping and normalization. Sidecars supply full-chart coordinates."
+  }
+}

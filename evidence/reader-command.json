@@ -1,0 +1,295 @@
+{
+  "cli": {
+    "edge-20260225160055-29": {
+      "depth": 29,
+      "forward": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 18480,
+        "cli_pixels": "0d21f4a4d8be72af64c53a6c79824ab567d6cd2ff642aac180d567759efe0a89",
+        "exact_all": 36864,
+        "exact_supported": 18384,
+        "maximum": 0
+      },
+      "parent": [
+        2560,
+        2540
+      ],
+      "phase": "coarse",
+      "reverse": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 18480,
+        "cli_pixels": "900ee12f8b8ff199a66e342c01412ca69af7ad8baa3b9141dc0f1babb02b8310",
+        "exact_all": 36863,
+        "exact_supported": 18383,
+        "maximum": 1
+      },
+      "rois": [
+        1728,
+        1920,
+        192,
+        384
+      ],
+      "sid": "20260225160055",
+      "support": 18384
+    },
+    "edge-20260226123353-29": {
+      "depth": 29,
+      "forward": {
+        "cli_above_half_excluded": 222,
+        "cli_nonzero_excluded": 18272,
+        "cli_pixels": "62ec8841b5dfd1d82e9f899022f2ad4e29089755fa5f6fabe9916795001793ef",
+        "exact_all": 36864,
+        "exact_supported": 18592,
+        "maximum": 0
+      },
+      "parent": [
+        1820,
+        4340
+      ],
+      "phase": "coarse",
+      "reverse": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 18272,
+        "cli_pixels": "058dcd6a44510af50a0f64689133680e1c3b5e360bcdd243900a7c280c980019",
+        "exact_all": 36864,
+        "exact_supported": 18592,
+        "maximum": 0
+      },
+      "rois": [
+        384,
+        576,
+        2688,
+        2880
+      ],
+      "sid": "20260226123353",
+      "support": 18592
+    },
+    "r2-20260225160055-28": {
+      "depth": 28,
+      "forward": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 0,
+        "cli_pixels": "1159ca313bd62f9e1b77be6498fc68b65fb167bd8c41eb8e7825f93b2233bce8",
+        "exact_all": 36864,
+        "exact_supported": 36864,
+        "maximum": 0
+      },
+      "parent": [
+        2560,
+        2540
+      ],
+      "phase": "coarse28",
+      "reverse": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 0,
+        "cli_pixels": "c3333d2cc7359bff559e29bd86e5606831ea147672233c7dd17f993a983c227e",
+        "exact_all": 36863,
+        "exact_supported": 36863,
+        "maximum": 1
+      },
+      "rois": [
+        1728,
+        1920,
+        1344,
+        1536
+      ],
+      "sid": "20260225160055",
+      "support": 36864
+    },
+    "r2-20260225160055-29": {
+      "depth": 29,
+      "forward": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 0,
+        "cli_pixels": "abc441d844df4548ea925bcae03c254536c4478ff0dd281bb8e960dd2c425274",
+        "exact_all": 36864,
+        "exact_supported": 36864,
+        "maximum": 0
+      },
+      "parent": [
+        2560,
+        2540
+      ],
+      "phase": "coarse",
+      "reverse": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 0,
+        "cli_pixels": "0c091618ec4c88aee599ffe1e6b0df8f1da04e6d3078c3b3e5801ec01f5dc1ec",
+        "exact_all": 36864,
+        "exact_supported": 36864,
+        "maximum": 0
+      },
+      "rois": [
+        1728,
+        1920,
+        1344,
+        1536
+      ],
+      "sid": "20260225160055",
+      "support": 36864
+    },
+    "r2-20260226123353-28": {
+      "depth": 28,
+      "forward": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 0,
+        "cli_pixels": "4a3813e7efb59b81f18d19bb7c7d4a6edc7a84102d951a54539866fb80ec6220",
+        "exact_all": 36864,
+        "exact_supported": 36864,
+        "maximum": 0
+      },
+      "parent": [
+        1820,
+        4340
+      ],
+      "phase": "coarse28",
+      "reverse": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 0,
+        "cli_pixels": "192d08bee4579ab9ba458a342a47b4d5bec102b8686c1b695c58b1de8d023658",
+        "exact_all": 36864,
+        "exact_supported": 36864,
+        "maximum": 0
+      },
+      "rois": [
+        768,
+        960,
+        576,
+        768
+      ],
+      "sid": "20260226123353",
+      "support": 36864
+    },
+    "r2-20260226123353-29": {
+      "depth": 29,
+      "forward": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 0,
+        "cli_pixels": "964be2d12db6bcb8149203248be10c60cfe2acc1bb17ec9f2de6368788376576",
+        "exact_all": 36864,
+        "exact_supported": 36864,
+        "maximum": 0
+      },
+      "parent": [
+        1820,
+        4340
+      ],
+      "phase": "coarse",
+      "reverse": {
+        "cli_above_half_excluded": 0,
+        "cli_nonzero_excluded": 0,
+        "cli_pixels": "e3e74820b2af449b00d6c558e99ce11b84210aec90af16b34e4ae282384dc4c0",
+        "exact_all": 36864,
+        "exact_supported": 36864,
+        "maximum": 0
+      },
+      "rois": [
+        768,
+        960,
+        576,
+        768
+      ],
+      "sid": "20260226123353",
+      "support": 36864
+    }
+  },
+  "interpretation": "Unmasked CLI versus explicit model replay in the same layer direction, and parent mask versus registered scores. Reversed scores are separate. Codes >=128 are display codes, not labels.",
+  "phase_29_edges": [
+    {
+      "excluded": 18480,
+      "mask": "a9c6b88be9622a88cdf01526c9ba17e3ca27d030886a00f2b03944f18174338f",
+      "mode": "coarse",
+      "results": {
+        "forward": {
+          "above127": 0,
+          "changed_inside": 0,
+          "different_from_release": 0,
+          "masked": "a6e56085388852aeabf6eb80305f7ee4cc997194690064f9e7cde9ca4ac5a4b5",
+          "masked_outside_above0": 0,
+          "outside_above0": 18480,
+          "outside_above127": 0,
+          "unmasked": "0d21f4a4d8be72af64c53a6c79824ab567d6cd2ff642aac180d567759efe0a89"
+        },
+        "reverse": {
+          "above127": 401,
+          "changed_inside": 0,
+          "masked": "bc471914643b75bfa06be794e032c45e30e7638c26b23f15dec9756ba2c1f73b",
+          "masked_outside_above0": 0,
+          "outside_above0": 18480,
+          "outside_above127": 0,
+          "unmasked": "900ee12f8b8ff199a66e342c01412ca69af7ad8baa3b9141dc0f1babb02b8310"
+        }
+      },
+      "roi": [
+        1728,
+        1920,
+        192,
+        384
+      ],
+      "shape_yx": [
+        2560,
+        2540
+      ],
+      "sid": "20260225160055",
+      "supported": 18384
+    },
+    {
+      "excluded": 18272,
+      "mask": "052a5eae0954abcd593697334a5f5cb741e3c23ad5288be8866f45ba8cd59cca",
+      "mode": "coarse",
+      "results": {
+        "forward": {
+          "above127": 4290,
+          "changed_inside": 0,
+          "components_8": 1,
+          "different_from_release": 0,
+          "gap_8": [
+            1,
+            3.0,
+            9
+          ],
+          "masked": "1d25fcb61ad1f76d9066319c17b7b01d3cbc93aaa080d3f1c1e00cab7add92ad",
+          "masked_outside_above0": 0,
+          "max_rc": [
+            499,
+            2739
+          ],
+          "min_rc": [
+            488,
+            2706
+          ],
+          "outside_above0": 18272,
+          "outside_above127": 222,
+          "peak": 147,
+          "peak_rc": [
+            498,
+            2729
+          ],
+          "unmasked": "62ec8841b5dfd1d82e9f899022f2ad4e29089755fa5f6fabe9916795001793ef"
+        },
+        "reverse": {
+          "above127": 0,
+          "changed_inside": 0,
+          "masked": "e3ff14aea27c87b9ddffc6da199a8d772b01809eb829bfa18c9fe7bdc0b42bab",
+          "masked_outside_above0": 0,
+          "outside_above0": 18272,
+          "outside_above127": 0,
+          "unmasked": "058dcd6a44510af50a0f64689133680e1c3b5e360bcdd243900a7c280c980019"
+        }
+      },
+      "roi": [
+        384,
+        576,
+        2688,
+        2880
+      ],
+      "shape_yx": [
+        1820,
+        4340
+      ],
+      "sid": "20260226123353",
+      "supported": 18592
+    }
+  ],
+  "selection": "Compare official parent-grid forward and reverse predictions to byte conversions at the same four windows. Keep unsupported location counts. The two additional edge cases use mask occupancy nearest 50% on inner 192-aligned cores with two-terminal-window margin, tie by row then column. No score threshold tuning."
+}

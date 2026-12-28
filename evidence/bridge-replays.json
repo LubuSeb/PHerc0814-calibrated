@@ -1,0 +1,436 @@
+{
+  "bridge": "baf652c2b1bfa9ebba454ee5a9d88264beead2dde17dd71cbd89400d5ecf9d01",
+  "fixed": {
+    "20250928235954-1180-1080": {
+      "arm": "nearest float",
+      "place": [
+        1180,
+        1080
+      ],
+      "score": "0160a8707557542d14f9beca636b3899cfc0f5c9961b3e387168965c46b24a76",
+      "sha256": "5e388c1eacebb868fc69c393fc5b4a99f042386027287c96a724a1823f7ccdf2"
+    },
+    "20250928235954-740-1240": {
+      "arm": "nearest float",
+      "place": [
+        740,
+        1240
+      ],
+      "score": "5a511dd9f38cfb0ca6fc2c193290a908126244527dd4a256dc787beb6c8430f9",
+      "sha256": "fe9887396e70e809d5ca7f46feea31cb359fb0088017993306bbbbe8db73c85f"
+    },
+    "20260225160055-1180-1680": {
+      "arm": "nearest float",
+      "place": [
+        1180,
+        1680
+      ],
+      "score": "f857b05d00b23cacf9986ac2ceb01ab3defef815a9c6e3d5ee7ca1ccdfb91959",
+      "sha256": "5a2f3ce5502af6a03f8e42880184e2a2b9b4aa8160f2aa94a7bc872faf774f92"
+    },
+    "20260226110425-260-2720": {
+      "arm": "nearest float",
+      "place": [
+        260,
+        2720
+      ],
+      "score": "6323694cfc0c25fd885c9addaa64646ed781fa9771489b79d9383d0bf4aa2100",
+      "sha256": "efa847cf4fe17575c093e039116805b65d7150622b92764376ca9e063062c4d1"
+    },
+    "20260226110425-780-740": {
+      "arm": "nearest float",
+      "place": [
+        780,
+        740
+      ],
+      "score": "43816d0ef8c904ef00d8371ea126300eabe89442a9aea650be67a075c950cca3",
+      "sha256": "d373174c74c3a123a605bdedb16f13e60499a2fd41424b81dbfc93b0d3f401f4"
+    },
+    "20260226113324-1260-520": {
+      "arm": "nearest float",
+      "place": [
+        1260,
+        520
+      ],
+      "score": "54ada332aec1c7d8f8b37bd9a44fe1ed231c604b1ddae972f560e854c0ad4b5c",
+      "sha256": "5576d40937895ca6e4b103a1d640c2b37385054154343db4524887a8afcdeb6c"
+    },
+    "20260226113324-1380-580": {
+      "arm": "nearest float",
+      "place": [
+        1380,
+        580
+      ],
+      "score": "7745e72b0d07099ebc0a786934ab4a008f9c32849726d21de840fa2b0641c084",
+      "sha256": "858053ef9f9169cd09848db67357a91491989ec17a4fabf62a1ef2510a94bce3"
+    },
+    "20260226121302-640-860": {
+      "arm": "nearest float",
+      "place": [
+        640,
+        860
+      ],
+      "score": "32ca770f34354f16bea8eb6dd71886bd80d525e3e01006c8afb16a67cc43e5c1",
+      "sha256": "f5dd7779bc6b942ba64d421499009e6f7aa500c27eeb0c2640ce299ad5b12f78"
+    },
+    "20260226123353-760-3320": {
+      "arm": "nearest float",
+      "place": [
+        760,
+        3320
+      ],
+      "score": "a6bf45e7642e3efc1303d76a5174449b12eaf544c792369f311e498940a1282d",
+      "sha256": "fd518cf1df17c7cc9331b2c0f1a0a099d52a0c95567268c47fd85ed746353758"
+    }
+  },
+  "keys": "caeff92f06f1c9564a5d6443edf8686017d75aa01b354893bc31e17f7fc6b43f",
+  "selected": {
+    "20250928235954": {
+      "arm": "filtered display",
+      "model": {
+        "carried": {
+          "constant": false,
+          "correlation": 0.6461226857439853,
+          "pixels": "8c70625bab546850f728eee2c58d21e670172acce38e408feff31d8d5ba34db1"
+        },
+        "older": {
+          "constant": false,
+          "correlation": 0.6119201191394008,
+          "pixels": "71cad6d166e3abcb9b66d75de35e57b2a2d5ff31eee24404d6ccb6ab79279baa"
+        },
+        "same": {
+          "constant": false,
+          "correlation": 0.12464171534725076,
+          "pixels": "e1bc36dc80134ce4994c751a562a97a3d8bd875c01f30d429e9c58b1e42e215e"
+        }
+      },
+      "place": [
+        400,
+        1720
+      ],
+      "reopened": {
+        "changed": 3400,
+        "changes_at_half": 845,
+        "ct_sha256": [
+          "f5a1ab122f78cd8fb67ab964164355676ed60061f87a4679dd451519a592267c",
+          "a6225f9a31569246e26267c4eb9135dc2f5376abf8f4dac6a50e28aabb0865e1"
+        ],
+        "max_abs": 0.03175085783004761,
+        "max_gray_change": 1,
+        "mean_abs": 0.0028957608049798487,
+        "samples": 2506752,
+        "score": {
+          "constant": false,
+          "correlation": 0.9997414270862092,
+          "pixels": "00a5dc93f724eb02834b0811bae7570f26dedb547a51ff630ef25ebade648350"
+        }
+      },
+      "sensitivity": {
+        "central": {
+          "constant": false,
+          "correlation": 0.99934732136038,
+          "pixels": "7c4fbb41cb3145fe695746f11efa7f9d50f170d401d67c456401d0041d7a1fff"
+        },
+        "changes_at_half": 1182,
+        "max_abs": 0.03626260161399841,
+        "mean_abs": 0.0033218732406668197
+      },
+      "sha256": "2c7713267563732110312073cb1e5c3a7627bc67f0f6dfb364fe1974bfd0fe9c",
+      "staged": {
+        "constant": false,
+        "correlation": 0.6189728611978698,
+        "pixels": "7c4fbb41cb3145fe695746f11efa7f9d50f170d401d67c456401d0041d7a1fff"
+      }
+    },
+    "20260225160055": {
+      "arm": "filtered display",
+      "model": {
+        "carried": {
+          "constant": false,
+          "correlation": 0.47938447587201316,
+          "pixels": "5aafe2ed8a24ef7cd9c0033d48fbbfa796785918d6f32ca7a5c274071bc77471"
+        },
+        "older": {
+          "constant": false,
+          "correlation": 0.4199272768587034,
+          "pixels": "4c23c8c82601414a26841911c0a564b58faea9c8817d8caa5ac518cc574312a5"
+        },
+        "same": {
+          "constant": false,
+          "correlation": 0.34046865515758085,
+          "pixels": "a8f17a6208cfba4f765b28a0ae55a6d0f80405a7ac04f5afb42935b8a225fa79"
+        }
+      },
+      "place": [
+        1800,
+        1360
+      ],
+      "reopened": {
+        "changed": 4722,
+        "changes_at_half": 869,
+        "ct_sha256": [
+          "6d7fe10dd8ba6755df4a93e8169e936b6df94eda4f31dfd7e5d0ab4167feff67",
+          "95eb962eec931befbb852e880908ca3e3ef5f1f99ea57512a9540470cb327124"
+        ],
+        "max_abs": 0.027484923601150513,
+        "max_gray_change": 1,
+        "mean_abs": 0.0029198788882543645,
+        "samples": 2506752,
+        "score": {
+          "constant": false,
+          "correlation": 0.9993988791726105,
+          "pixels": "503484ac7fa452ea0457c2eef4436a9b998a7c97a478cf7ad81c3a6542781829"
+        }
+      },
+      "sensitivity": {
+        "central": {
+          "constant": false,
+          "correlation": 0.9994815954852504,
+          "pixels": "8c17f3631513b48f75bd3e0721ea8661a1bbb820769d32b74e190e49441468ac"
+        },
+        "changes_at_half": 344,
+        "max_abs": 0.02671879529953003,
+        "mean_abs": 0.002377066534285809
+      },
+      "sha256": "e9c838c92cdbc7fba6232a518e99f5ffb85d5cb89840bdcabf1676eae8e2d85c",
+      "staged": {
+        "constant": false,
+        "correlation": 0.4191515775184499,
+        "pixels": "8c17f3631513b48f75bd3e0721ea8661a1bbb820769d32b74e190e49441468ac"
+      }
+    },
+    "20260226110425": {
+      "arm": "filtered display",
+      "model": {
+        "carried": {
+          "constant": false,
+          "correlation": 0.42001422094059226,
+          "pixels": "40a77d5fe0f388c70bf687771c0024f1354ee5541e0a1210effb7fb759cf97be"
+        },
+        "older": {
+          "constant": false,
+          "correlation": 0.3993651088566653,
+          "pixels": "63854bae64d759eae909c8f5affeff2064d0f6470ecc5c87764b40f7a6998a40"
+        },
+        "same": {
+          "constant": false,
+          "correlation": 0.04346385132558175,
+          "pixels": "68b80509d207b0ffb04b173f33e10e4f3997d0c0cb2e96d9f30144322225ee0e"
+        }
+      },
+      "place": [
+        260,
+        2720
+      ],
+      "reopened": {
+        "changed": 3531,
+        "changes_at_half": 185,
+        "ct_sha256": [
+          "3e74538f148853af85ff698d80c336614cd05ac9377607e6e241ac5f8aae2475",
+          "2f42d9170d4518e8ee3228729768cb7bb7f353e40b9498c94062f358315e908a"
+        ],
+        "max_abs": 0.026180177927017212,
+        "max_gray_change": 1,
+        "mean_abs": 0.0020538945556028113,
+        "samples": 2506752,
+        "score": {
+          "constant": false,
+          "correlation": 0.9994222775581943,
+          "pixels": "1e080a153a69efc60044b5dcbe9fe5f545ff2f04716f98e33581a6eb4f0795a5"
+        }
+      },
+      "sensitivity": {
+        "central": {
+          "constant": false,
+          "correlation": 0.9994940769408839,
+          "pixels": "3e152f50af72f635f08721ad9427d9141b65c8f57010d012a0cc58f31faf37a3"
+        },
+        "changes_at_half": 221,
+        "max_abs": 0.02763843536376953,
+        "mean_abs": 0.0019574395519157406
+      },
+      "sha256": "391b9b9b6392fdf548a0865048afde9adc14d0d2294ab8121a11b6d2d441567d",
+      "staged": {
+        "constant": false,
+        "correlation": 0.39920250056826834,
+        "pixels": "3e152f50af72f635f08721ad9427d9141b65c8f57010d012a0cc58f31faf37a3"
+      }
+    },
+    "20260226113324": {
+      "arm": "filtered display",
+      "model": {
+        "carried": {
+          "constant": false,
+          "correlation": 0.5547889676020272,
+          "pixels": "3318a4cb969376404fc55fd9faa68a759ef8e6057ce3ba53aa32902a870f5924"
+        },
+        "older": {
+          "constant": false,
+          "correlation": 0.6350596839547221,
+          "pixels": "c9303ef7d060009d7e7e59ff3b73ad43956a88703df4251464d46963893952db"
+        },
+        "same": {
+          "constant": false,
+          "correlation": 0.29172023722713086,
+          "pixels": "a771d2b9427b45dbc0f6db687346b8546f0ce84c1f32374f2335df148af9118f"
+        }
+      },
+      "place": [
+        1380,
+        580
+      ],
+      "reopened": {
+        "changed": 3241,
+        "changes_at_half": 412,
+        "ct_sha256": [
+          "1c469cd456991d33220d66d6ef200cfc9e4e6b1f0663a22509330b8b9606a59b",
+          "9a6ed09fcc73024284a33c3a6c8640d619508ef2facba6184858843af22a9de5"
+        ],
+        "max_abs": 0.026548802852630615,
+        "max_gray_change": 1,
+        "mean_abs": 0.002438387886286364,
+        "samples": 2506752,
+        "score": {
+          "constant": false,
+          "correlation": 0.9996344874623722,
+          "pixels": "b39f3de3f9f0ed0b3261dbf28d268402fddc9e240effb2771cfd0c4c2c5827f0"
+        }
+      },
+      "sensitivity": {
+        "central": {
+          "constant": false,
+          "correlation": 0.9997144942533233,
+          "pixels": "9cddf7ddaca9756394921135e42c64188bd697e8286f0fc988516c8d18a1d1f4"
+        },
+        "changes_at_half": 278,
+        "max_abs": 0.029582858085632324,
+        "mean_abs": 0.002270463338997312
+      },
+      "sha256": "92990f31e367de091c231cb234c416b75c6eda29d3188bde410a4f51f3fd9a04",
+      "staged": {
+        "constant": false,
+        "correlation": 0.635148355921137,
+        "pixels": "9cddf7ddaca9756394921135e42c64188bd697e8286f0fc988516c8d18a1d1f4"
+      }
+    },
+    "20260226121302": {
+      "arm": "filtered display",
+      "model": {
+        "carried": {
+          "constant": false,
+          "correlation": 0.4857580942889593,
+          "pixels": "379a60c3abcc651c6f144434a7c3654af9f3d9c50bb756993786a6acdea7ec89"
+        },
+        "older": {
+          "constant": false,
+          "correlation": 0.40504783868653726,
+          "pixels": "0db099e973b0dfe71cfd2dfcaa2c8d310026134509dc36f1c8e416443da56b84"
+        },
+        "same": {
+          "constant": false,
+          "correlation": 0.015688530844808826,
+          "pixels": "0fca0c5de628c7531ea69dda12978de5e83eca80c66855214b7d646a29857323"
+        }
+      },
+      "place": [
+        640,
+        860
+      ],
+      "reopened": {
+        "changed": 2949,
+        "changes_at_half": 608,
+        "ct_sha256": [
+          "2d37eec40984e35ed9b463451f544cd98f5922f280370b8d520deca7135da1ac",
+          "e972e68362c0985c74d5fd6155bfba2786fd2dcfe4ccbbd88c70edd89db26904"
+        ],
+        "max_abs": 0.024127483367919922,
+        "max_gray_change": 1,
+        "mean_abs": 0.0026211336315908637,
+        "samples": 2506752,
+        "score": {
+          "constant": false,
+          "correlation": 0.9998150138065256,
+          "pixels": "45861e66c8e6a9bace75ab1562f4d310ca22ddba80e0a8a81583ba73573b560d"
+        }
+      },
+      "sensitivity": {
+        "central": {
+          "constant": false,
+          "correlation": 0.9997171032730966,
+          "pixels": "fa78b300db3415f5043f09851e3b9cdaa1aaec3315592951fa62267f9fd74712"
+        },
+        "changes_at_half": 905,
+        "max_abs": 0.02310168743133545,
+        "mean_abs": 0.00278821044755912
+      },
+      "sha256": "b2a0f366da3909e809698abb54fb6f11808f642e77424b9b4f21cffea2391eb7",
+      "staged": {
+        "constant": false,
+        "correlation": 0.4009927760972414,
+        "pixels": "fa78b300db3415f5043f09851e3b9cdaa1aaec3315592951fa62267f9fd74712"
+      }
+    },
+    "20260226123353": {
+      "arm": "filtered display",
+      "model": {
+        "carried": {
+          "constant": false,
+          "correlation": 0.6484047189508534,
+          "pixels": "10f3de5ad3c0aab40c9018c504412a72c4f7ba6a86145393a235a589a944c7f7"
+        },
+        "older": {
+          "constant": false,
+          "correlation": 0.5064320493131198,
+          "pixels": "9f07ac5f96ebb96d2c76ac5624d1e00852c732e36c83f658bd8bb62375a62879"
+        },
+        "same": {
+          "constant": false,
+          "correlation": 0.0257136398526117,
+          "pixels": "a84d8a1226c7b522ea8cbf82d1d4b5b5065b05d507a2f553b908164014c5337c"
+        }
+      },
+      "place": [
+        760,
+        3320
+      ],
+      "reopened": {
+        "changed": 2874,
+        "changes_at_half": 233,
+        "ct_sha256": [
+          "b781213530f8273c42fa5c95217480b5cbcfe2eae0ae26cbda129abd075e25db",
+          "141bb6d01227ec365cad1ee29cdefad0c1bd35909fa873e0dc74cfa562e0e52c"
+        ],
+        "max_abs": 0.025557219982147217,
+        "max_gray_change": 1,
+        "mean_abs": 0.0017400967289076005,
+        "samples": 2506752,
+        "score": {
+          "constant": false,
+          "correlation": 0.9998148440925543,
+          "pixels": "a9a66748133b215de922b7e64f8113297d05b9da0af4acb410e59f1d5af00724"
+        }
+      },
+      "sensitivity": {
+        "central": {
+          "constant": false,
+          "correlation": 0.9985369500580115,
+          "pixels": "e016fac817027d28e7d1dc659a3334c06816670df7f6c9f1648b07e2e3425222"
+        },
+        "changes_at_half": 0,
+        "max_abs": 0.017713457345962524,
+        "mean_abs": 0.0013535138528418934
+      },
+      "sha256": "c78f65baede6ca21da42dd1ef3d88e13a06f2620e4ef5ded1addd33fad260d5c",
+      "staged": {
+        "constant": false,
+        "correlation": 0.5029162138199612,
+        "pixels": "e016fac817027d28e7d1dc659a3334c06816670df7f6c9f1648b07e2e3425222"
+      }
+    }
+  },
+  "total": {
+    "fixed": 9,
+    "fresh": 6,
+    "simple": 12
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "20250928235954": {
+    "origin": [
+      518,
+      1098
+    ],
+    "size": 1024,
+    "old_step": 0.19512297213077545,
+    "old_offset": [
+      0.310943603515625,
+      0.3726806640625
+    ],
+    "old_bbox": [
+      [
+        114,
+        263
+      ],
+      [
+        414,
+        563
+      ]
+    ],
+    "old_shape": [
+      28,
+      600,
+      892
+    ],
+    "old_key": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/9.362um-1.2m-113keV-volume-20250804134230-t2.zarr/",
+    "old_header": "2c261f8836805f84ad02874520eb43a7dd1bcfb75931414a2b7881f1ce1e3296",
+    "clearance": 35,
+    "sha256": {
+      "0/0/0/2": "8c10728072dbc2ed39d4f5066fdbfb525a67e6f7abaf834bab6fe58082ef23d8",
+      "0/0/0/3": "827642fb7341c966b555fbb7dbc62a57d419f8f44e56797b31ebeb1cceeb77df",
+      "0/0/0/4": "b8aa98641e098dc635c764c195323e730f6ea5845d2467722e64957986cf8dfc",
+      "0/0/1/2": "1710b0009e4503f5d5fa4235215716f58fe25cee9bc1d679c4d26cf1bf5c51b2",
+      "0/0/1/3": "599fa5a7948bfee7833185e63a46667977fdc38d68d34946883979d6b4d7cf3b",
+      "0/0/1/4": "9a53a8d8f5939fffe952df5fec6f9d728ba00f9245c2430f048d738bcea32e1b",
+      "0/0/2/2": "327bd85632282447a8b6ece50fff8e17c0dde10337e13d10ec8ff0e3c9a93eaf",
+      "0/0/2/3": "fde909ff169879bd9aa6e0c83a1c30c42a7078f7410a6e52b6a1992e83c7594a",
+      "0/0/2/4": "694fb7c8a1ca7f9d5f1c419a3bab8679920ccb2d3815db54dd964c2a24676b62",
+      "0/0/3/2": "a1cf56564873572eb86ff991bcd5deaf508dabec48d37032d0698ee5e18c7d86",
+      "0/0/3/3": "74e8990bd7ee992a3cc56f37c68904828f593a7bae4db74ea499f4a253ab2373",
+      "0/0/3/4": "9b74d401fe7168a57bcdc53b901395faea920bb7f10ea9147385830510e9adc0"
+    }
+  },
+  "20260225160055": {
+    "origin": [
+      758,
+      738
+    ],
+    "size": 1024,
+    "old_step": 0.19512297213077545,
+    "old_offset": [
+      0.498291015625,
+      0.435791015625
+    ],
+    "old_bbox": [
+      [
+        175,
+        170
+      ],
+      [
+        476,
+        470
+      ]
+    ],
+    "old_shape": [
+      28,
+      656,
+      651
+    ],
+    "old_key": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/9.362um-1.2m-113keV-volume-20250804134230-t2.zarr/",
+    "old_header": "3e431b061cfb72ca9a7bf46c0150c0589fc9f66060b24baa54921c0493d2ae6b",
+    "clearance": 35,
+    "sha256": {
+      "0/0/1/1": "d139c7ea1bb4e3aec3266853e68195f438e76f2cc81cc5cb2ff4c1b1b1065483",
+      "0/0/1/2": "4fa3438873f9c9334739a0d964d486687923891767e840cf7c37554e23ea83e5",
+      "0/0/1/3": "c7df20a4117fe9ea4af9745769cbecfab817015b3f57c5f5d188eb5de43aec79",
+      "0/0/2/1": "16ae891cfd460dd5676cc83fe850a82e8b489ef9bcf1ad5451260d9f6dc37536",
+      "0/0/2/2": "4177d6a7e3e5478fd24e4ef5c2f3a8a6e2da950dbc1413989a8029968d98bbbc",
+      "0/0/2/3": "17dc17f6305f3fa7ba5489e5ff70ef195c39cfc9f8ccb246cfdba840dae365fb",
+      "0/0/3/1": "c095dd5270a83fe0536cc8b537cb18f3b8d04695de5db03a08c9e29c8232b29c",
+      "0/0/3/2": "efbad8243bf7c8ebcd0c167815a70a4f12360de7f25a1964099f857443cb6a18",
+      "0/0/3/3": "9292a45f8716f62d93eb17a1b11be3d007a51b78ca1abe7480e5ca0a8da82ddc"
+    }
+  },
+  "20260226110425": {
+    "origin": [
+      418,
+      1418
+    ],
+    "size": 1024,
+    "old_step": 0.19512297213077545,
+    "old_offset": [
+      0.685943603515625,
+      0.62249755859375
+    ],
+    "old_bbox": [
+      [
+        88,
+        344
+      ],
+      [
+        388,
+        645
+      ]
+    ],
+    "old_shape": [
+      28,
+      589,
+      953
+    ],
+    "old_key": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/surface-volumes/9.362um-1.2m-113keV-volume-20250804134230-t2.zarr/",
+    "old_header": "06264b4e1242b222e3c5ae984fad43e13e9a8eba26c0dcf106b60b7fd112c515",
+    "clearance": 36,
+    "sha256": {
+      "0/0/0/2": "9cfb07666e0f4d3251f3be026f7581ef55a09682627f1669e77869d381f2bfb4",
+      "0/0/0/3": "53fa5bc513c4f61e341f3635d6dddd184dfefe58e58e571f287093271008a1d8",
+      "0/0/0/4": "5a4be404704e50c1d8f07a36bdbf05337732f91399998114cf9e8b645c6768ad",
+      "0/0/0/5": "a092418e0f32812e5f9c60b4515343cf498daf1d841f04e54442c2ecfd458e0c",
+      "0/0/1/2": "595d810a8e420353483809cbe4582d3de659f6854473f4ce8f2dd9ecb70b0fd1",
+      "0/0/1/3": "7dd9a4c90e4e61cee60adfdae7de7624b876f553382af344bcf610e8c5eb6129",
+      "0/0/1/4": "227e6b39cd94090c0a7796c96a22d59145400ef42df41a2cc3eb89887d672fde",
+      "0/0/1/5": "f0ebb6e491dcff7df6cf8bf374fe9e457132758c4ebf79f3388379cfba8a91bf",
+      "0/0/2/2": "719e8ba5bfa3c70d0d34dda3cc20dc3210b2aa2372a5a512c69db3f4f12e329d",
+      "0/0/2/3": "b0ac915ea3f71532a6015298ed15d85a7f752ac1d92549dd2691eb4ecb62ab44",
+      "0/0/2/4": "501bf288f1b0d54bd80c1d29254c5e9ce83a75e83af2d585832b9613786410f1",
+      "0/0/2/5": "1c65110ba2e6b3561be0e723d3f5920da4c09171f4882e003067f8e51eb18a3c",
+      "0/0/3/2": "fe8f81c33ba7c2d53d05f88b830c6e9e1c12d2ed7166e45805e0bab41c4d5e92",
+      "0/0/3/3": "0b77e5664533cf9932f16e55fd66e74158c16e24f6ba56774600a2e211a7a67f",
+      "0/0/3/4": "84529dd3ccc8480dcd1a941fd8037c8ab7f98fa48c91560622346c736ddadb36",
+      "0/0/3/5": "164404a3adbc10ea8de31007d9696efb7bf98e7d4dd50fbede6c054389a6952a"
+    }
+  },
+  "20260226113324": {
+    "origin": [
+      438,
+      1398
+    ],
+    "size": 1024,
+    "old_step": 0.19512297213077545,
+    "old_offset": [
+      0.748443603515625,
+      0.4974365234375
+    ],
+    "old_bbox": [
+      [
+        93,
+        339
+      ],
+      [
+        393,
+        640
+      ]
+    ],
+    "old_shape": [
+      28,
+      594,
+      984
+    ],
+    "old_key": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/9.362um-1.2m-113keV-volume-20250804134230-t2.zarr/",
+    "old_header": "b39120639a394201a116873556f519477227a8eebdab07cff13c42dc70a091b2",
+    "clearance": 36,
+    "sha256": {
+      "0/0/0/2": "103f8b555174a84f2f2ab6f5b9935d7eeba49a5dae31a405ca44d33f00c6e6fc",
+      "0/0/0/3": "3956c0591a4f65b5f8c098c3e7678de12c337cbf77aa5e01e9f3620762ec9ea3",
+      "0/0/0/4": "6f1fc609338c0303038c5fe15b44fb37127753b0328a26e7ef3c56a6538b5e0a",
+      "0/0/1/2": "5d5eda0a1f2a7ac3bb6130c9a766d90f39738de3e278bbd7f09bbc32cf574399",
+      "0/0/1/3": "b6a4d39fb96a8956cbb2f64ba0fc7ab26539bf4717c75233744605c5d265257e",
+      "0/0/1/4": "990a672f7dbcf8da88bb590bc49902290411e554603383c644607cbec851e8f7",
+      "0/0/2/2": "17b83b664f6655354d8bbd6294e8328f64d1d0c7a83ccc2221787db1b0f73f34",
+      "0/0/2/3": "0740fb2874f4fcb141f01b3ccdca8c2728a7838a0659f01701e0cb09837df389",
+      "0/0/2/4": "47a36b1950d2680646a2d202f53323c673a91a1d41d8931e76a3c12c9d5ad52c",
+      "0/0/3/2": "7342b4d3c3bc27a6b073648b9e703ece929bd547292ccd6b41e6d18127afd7b1",
+      "0/0/3/3": "d69f5651ccfc9390fb0688f950a31281f498f9802f7ffe1ebadf6eb33ea3b68f",
+      "0/0/3/4": "eb51d53b2032ff9d192b3f07d45509986e5587fc56de60b2dd028fae191ada3c"
+    }
+  },
+  "20260226121302": {
+    "origin": [
+      478,
+      1378
+    ],
+    "size": 1024,
+    "old_step": 0.19512297213077545,
+    "old_offset": [
+      0.3734130859375,
+      0.4974365234375
+    ],
+    "old_bbox": [
+      [
+        104,
+        334
+      ],
+      [
+        404,
+        634
+      ]
+    ],
+    "old_shape": [
+      28,
+      605,
+      984
+    ],
+    "old_key": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/surface-volumes/9.362um-1.2m-113keV-volume-20250804134230-t2.zarr/",
+    "old_header": "cb76099cdd79946cbf99b50663ef4e6d33dd657bd0cca6fb3cfa1977756d872e",
+    "clearance": 35,
+    "sha256": {
+      "0/0/0/2": "0df789b1d42d236e1e2bbd8f7b2c3664481747b8fcb96aa53b197b473367ed31",
+      "0/0/0/3": "b5630c964fb19253fa14d0d6e15232805d67c539106ef8aa9d0b0ca580b4b301",
+      "0/0/0/4": "29bb1f6518f7c6db001afe39758f68ad68f6b14ed99aec0d67c9e95721079f83",
+      "0/0/1/2": "e64662e0d0a5fd44030d0d943b4df79f08afb5eba978226910db89e7d8b7a38e",
+      "0/0/1/3": "31d671297930cdfe150ef68eb6ec9741b6cbb26671003b5d10386bf46cc414c8",
+      "0/0/1/4": "84656382fe3259c8f4f401de8fda276b876d74972ba8296861b89fb9c5c74154",
+      "0/0/2/2": "055e4239da1625badd764bc1d1aaf227a104f68abcdd34c19ebd44ab36e2e837",
+      "0/0/2/3": "dd4ece617dd0236415e309cb26f88aa528a4256da99534c585111092e6b8077d",
+      "0/0/2/4": "087c3e9bfbcc0477111cc0d3eed45a734e99959232ed43bdd27d5c18b8d80efc",
+      "0/0/3/2": "6726913c72bbd1b1e18fa06134a9c4239c7db7b605882f3d73c987eae337240c",
+      "0/0/3/3": "07526f0b7f2dd55ee01cf3f9da0ed2efcdadf6d1697fd78449c5d8471071384d",
+      "0/0/3/4": "772b4af427482722327e09f3ee31b1e69ebddbf681acec3df6c1184ba64ce27e"
+    }
+  },
+  "20260226123353": {
+    "origin": [
+      418,
+      638
+    ],
+    "size": 1024,
+    "old_step": 0.19512297213077545,
+    "old_offset": [
+      0.686279296875,
+      0.5595703125
+    ],
+    "old_bbox": [
+      [
+        88,
+        145
+      ],
+      [
+        388,
+        445
+      ]
+    ],
+    "old_shape": [
+      28,
+      466,
+      1112
+    ],
+    "old_key": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/9.362um-1.2m-113keV-volume-20250804134230-t2.zarr/",
+    "old_header": "e857723146dbe281efd24d8205a796f0596bd3031afc94a0cf2caa116e35ba6d",
+    "clearance": 32,
+    "sha256": {
+      "0/0/0/1": "fe9e55326f92f7a692f8c644c4f8cd37dd5e5920478c4955f430929d992fdbff",
+      "0/0/0/2": "8c0fe2ef466fdab09824b8a3f543f5db09260b35e34434616b398ea59cf188b7",
+      "0/0/0/3": "9afc67c041393b85b8d28e49e49323d96b1fcfad1a99640409f89f1cb0aa4e74",
+      "0/0/1/1": "c629325cfe7fa1423fd236f1d1a09bec8fd17e1b053120f33637e35837cfefee",
+      "0/0/1/2": "c8be5d12e81f65d57e7fa32e9fc1b6ebe095e5d5ee9aa299766a0a8185d7c11f",
+      "0/0/1/3": "decf18693c7c8966cf9261ce3a5f4014100463b432e5b5ce27a86ec4168d5043",
+      "0/0/2/1": "4f22eeed4475faf554d4da375c099875909131a6b220af0a52c801311cc84287",
+      "0/0/2/2": "b874874e91e5a75706afd0263b43b359a2e251ac87aff4a1f14805b93beea721",
+      "0/0/2/3": "c71b335a20fe4a4849b64995f5d282c367c360b9d4ba2bcfd3bf5d86e01e613b",
+      "0/0/3/1": "f37530ac849646d01f7a1353bd8494d39a3751e876ad15a867cc5fcd457fe378",
+      "0/0/3/2": "382dbd5c1dbd95bac6a572d9f660066ae18083401657516fb12319a783c6b652",
+      "0/0/3/3": "4a2563158e85f52a003037694bc892516b4aa37120fca95de24c8103a4026c4c"
+    }
+  }
+}

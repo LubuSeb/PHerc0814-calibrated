@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>PHerc0814 · Registered surface</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg aria-hidden="true" width="47" height="32" viewBox="0 0 47 32"><g fill="none" stroke="currentColor" stroke-width="2.1"><path d="M1 22Q10 1 24 11T46 6"/><path d="M1 27Q10 6 24 16T46 11"/><path d="M1 17Q10 -4 24 6T46 1"/><path d="M2 32Q11 11 25 21T46 16"/></g></svg><span>PHerc0814</span></div>
+ <p class="id">SEGMENT <b id="segment"></b></p>
+ <p id="type"></p>
+</header>
+<main>
+ <div class="headline">
+  <h1>Registered surface</h1>
+  <p>March CT · 2.399 µm grid · Center plane 54 of 109</p>
+ </div>
+ <div id="error" role="alert" hidden></div>
+ <div class="layout">
+  <section class="figure" aria-label="Surface projection and model layers">
+   <div class="tools">
+    <div id="modes" role="group" aria-label="Display mode">
+     <button id="surface" aria-pressed="true">CT</button><button id="blend" aria-pressed="false">Overlay</button><button id="model" aria-pressed="false">Score</button><button id="support" aria-pressed="false">Support</button>
+    </div>
+    <div class="zoom" role="group" aria-label="Zoom">
+     <button id="out" aria-label="Zoom out">−</button><output id="zoom">100%</output><button id="in" aria-label="Zoom in">+</button><button id="fit">Fit</button>
+    </div>
+   </div>
+   <div class="well" id="well">
+    <canvas id="photo" tabindex="0" aria-label="Surface center plane. Click to inspect a pixel. Arrow keys move the selected point. Drag to pan. Plus and minus zoom.">This browser needs canvas support.</canvas>
+    <div id="loading" role="status">Decoding CT tiles…</div>
+    <div class="scale" aria-hidden="true"><div id="bar"></div><span id="distance"></span></div>
+   </div>
+   <div class="under">
+    <div class="legend" id="legend"></div>
+    <span id="detail"></span>
+   </div>
+   <div class="choices">
+    <label><input id="line" type="checkbox" checked> Section trace</label>
+    <label><input id="restricted" type="checkbox" checked> Conservative scores</label>
+    <label><input id="contrast" type="checkbox"> CT window 30–180</label>
+   </div>
+   <p class="hint">Click to inspect. Drag to pan. Use the arrow keys to step by one pixel. Distances are nominal on the surface grid.</p>
+  </section>
+  <aside aria-label="Selected point">
+   <section class="inspector">
+    <h2>Selected pixel</h2>
+    <form id="locator">
+     <label>Row<input id="row" type="number" step="1" min="0" required></label>
+     <label>Column<input id="col" type="number" step="1" min="0" required></label>
+     <button type="submit">Go</button>
+    </form>
+    <p class="hint" id="sub"></p>
+    <div class="links"><button id="core">Example</button><button id="missing">Outside mask</button><button id="limited">Excluded edge</button></div>
+    <p id="eligibility" role="status"></p>
+    <dl id="values">
+     <div><dt>CT value</dt><dd id="gray"></dd></div>
+     <div><dt>Input signal</dt><dd id="signal"></dd></div>
+     <div><dt>Model code</dt><dd id="code"></dd></div>
+     <div><dt>Chart U, V</dt><dd id="uv"></dd></div>
+     <div><dt>March X, Y, Z ≈</dt><dd id="xyz"></dd></div>
+     <div><dt>August T2 row, col</dt><dd id="august"></dd></div>
+    </dl>
+   </section>
+   <section class="section">
+    <h2>Scanner section <span id="z"></span></h2>
+    <div class="inset">
+     <canvas id="xy" aria-label="XY scan with the same mesh intersection"></canvas>
+     <div><p>The cyan line shows one fixed section. Its ring follows the slider. The white cross marks the selected pixel.</p>
+      <button id="jump">Go to trace</button>
+     </div>
+    </div>
+    <label for="trace">Move along the section</label>
+    <input id="trace" type="range" min="0" value="0">
+   </section>
+  </aside>
+ </div>
+ <section class="guide">
+  <div>
+   <h2>Reading the map</h2>
+   <p id="limits"></p>
+   <p>Canonical predicts every 9.596 µm before interpolation. The byte code is the probability multiplied by 255 and truncated. Scores are model outputs without validation against ink labels.</p>
+  </div>
+  <div>
+   <h2>Get this value in Python</h2>
+   <p>In the kit folder, replace <code>BUNDLE</code> with the exported folder and choose a new output file. Use the NPZ for floating-point values and the full support flags.</p>
+   <pre id="command"></pre>
+   <details><summary>Find this point on both scans</summary>
+    <p>Set <code>RESTORED</code> to the parent folder of the repaired pair. The August row and column select the nearest 9.362 µm pixel on the matching T2 chart. This correspondence is approximate.</p>
+    <pre id="locate"></pre>
+    <p>To include a 65 × 65 scanner section through the selected March point, add <code>--section CT_ROOT</code> with the matching raw CT folder. This requires a valid mesh position and the surrounding source blocks.</p>
+   </details>
+   <p class="hint">The command uses local rows and columns. The inputs above use the full grid. CT coordinates are in scan voxels. The NPZ always retains the broader probabilities. To match the conservative view, load it as <code>crop</code> and use <code>np.where(crop["conservative"], crop["probability"], np.nan)</code>.</p>
+  </div>
+ </section>
+</main>
+<footer><span>Vesuvius Challenge · PHerc0814 · Volume 20260309142202 · <a href="https://scrollprize.org/data#how-to-cite">Data credit and terms</a></span><span id="signature"></span><p>CT data and meshes from <a href="https://scrollprize.org/data#how-to-cite">Angelotti et al., Vesuvius Challenge</a>. Recalibrated surface projection, section trace, masks and interpolated Canonical scores. <a href="https://scrollprize.org/data#licenses">Data terms</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified.</p></footer>
+<script type="application/json" id="meta">__META__</script>
+__TILES__
+<script>__PROGRAM__</script>
+</body></html>

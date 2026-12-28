@@ -1,0 +1,200 @@
+{
+  "PHerc0814-20250928235954-depth109": {
+    "count": 6770,
+    "mode": "fine",
+    "selected": [
+      2512,
+      3136
+    ],
+    "sid": "20250928235954",
+    "stamp": "066b95bfb36f7da88b7b0042c0dc4e9457ebfafdccf4b1ebf264fb251bcf6465",
+    "support": 78846175
+  },
+  "PHerc0814-20250928235954-depth28": {
+    "count": 507,
+    "mode": "coarse28",
+    "selected": [
+      596,
+      756
+    ],
+    "sid": "20250928235954",
+    "stamp": "d83df68a9243e39f6b562889a62d17e2f3008d401eeb252fa066e0b2235c6e4e",
+    "support": 5177200
+  },
+  "PHerc0814-20250928235954-depth29": {
+    "count": 507,
+    "mode": "coarse",
+    "selected": [
+      596,
+      756
+    ],
+    "sid": "20250928235954",
+    "stamp": "4d4800e5cd97386aeeb76f48c2191f1313931d0e001bd73eecace7c8530afe16",
+    "support": 5177200
+  },
+  "PHerc0814-20260225160055-depth109": {
+    "count": 4587,
+    "mode": "fine",
+    "selected": [
+      3214,
+      8131
+    ],
+    "sid": "20260225160055",
+    "stamp": "f0a011a60b6e4eb0b3a91ab71b7cf9ba3ae5aa93830467179f360545f0edf8b5",
+    "support": 52632002
+  },
+  "PHerc0814-20260225160055-depth28": {
+    "count": 363,
+    "mode": "coarse28",
+    "selected": [
+      776,
+      2036
+    ],
+    "sid": "20260225160055",
+    "stamp": "a905d7727d3a864c95c1a430b69d3789c461cc6b228dd3816d71996e92b00d5a",
+    "support": 3456000
+  },
+  "PHerc0814-20260225160055-depth29": {
+    "count": 363,
+    "mode": "coarse",
+    "selected": [
+      776,
+      2036
+    ],
+    "sid": "20260225160055",
+    "stamp": "03c57117efb72c9fcddc8c887c7268c9e89c9af7f1bddb33a8ac1f08d02f96e9",
+    "support": 3456000
+  },
+  "PHerc0814-20260226110425-depth109": {
+    "count": 6755,
+    "mode": "fine",
+    "selected": [
+      5087,
+      7663
+    ],
+    "sid": "20260226110425",
+    "stamp": "a66d27d8858ef8ef06a12dd7d63686ba938b36f05c9835b4e88f1ff8f3471436",
+    "support": 78439563
+  },
+  "PHerc0814-20260226110425-depth28": {
+    "count": 513,
+    "mode": "coarse28",
+    "selected": [
+      1256,
+      1916
+    ],
+    "sid": "20260226110425",
+    "stamp": "1d4a35c25211a17a78b611bc11905998f28641be08c2f60e1f091065890a64b1",
+    "support": 5150400
+  },
+  "PHerc0814-20260226110425-depth29": {
+    "count": 513,
+    "mode": "coarse",
+    "selected": [
+      1256,
+      1916
+    ],
+    "sid": "20260226110425",
+    "stamp": "a025374879c544f4fa9c105d9f9ed791c813117526219263a8e498574ace92fe",
+    "support": 5150400
+  },
+  "PHerc0814-20260226113324-depth109": {
+    "count": 6956,
+    "mode": "fine",
+    "selected": [
+      5478,
+      9380
+    ],
+    "sid": "20260226113324",
+    "stamp": "c952e8254a48e52476144ff5bb8629cf82ecc9a66de78a11aa1604a6b1fb5ef7",
+    "support": 80838844
+  },
+  "PHerc0814-20260226113324-depth28": {
+    "count": 526,
+    "mode": "coarse28",
+    "selected": [
+      1356,
+      2356
+    ],
+    "sid": "20260226113324",
+    "stamp": "d4b4f700e01a53117e395adee36aa9de5d3f7b8c94fca93f2f35d3f490322b14",
+    "support": 5308000
+  },
+  "PHerc0814-20260226113324-depth29": {
+    "count": 526,
+    "mode": "coarse",
+    "selected": [
+      1356,
+      2356
+    ],
+    "sid": "20260226113324",
+    "stamp": "78f83c36690041a346157c817dab45aa25e029db128b3be7e6ed173c8f07f39b",
+    "support": 5308000
+  },
+  "PHerc0814-20260226121302-depth109": {
+    "count": 7034,
+    "mode": "fine",
+    "selected": [
+      5478,
+      9614
+    ],
+    "sid": "20260226121302",
+    "stamp": "868c7f152dfbb7574646784ebd9807ef79ec4e38a2805a86401c8580f5f9e915",
+    "support": 81502389
+  },
+  "PHerc0814-20260226121302-depth28": {
+    "count": 531,
+    "mode": "coarse28",
+    "selected": [
+      1356,
+      2416
+    ],
+    "sid": "20260226121302",
+    "stamp": "91dfaa9165605b3538bac15f04725cc8e8dafcd912ca616ff0ad2e74032002d6",
+    "support": 5351600
+  },
+  "PHerc0814-20260226121302-depth29": {
+    "count": 531,
+    "mode": "coarse",
+    "selected": [
+      1356,
+      2416
+    ],
+    "sid": "20260226121302",
+    "stamp": "b30c6361fbbae9502a9d58743201022c49ed1e5fd4c347f0aeba17ae98baa311",
+    "support": 5351600
+  },
+  "PHerc0814-20260226123353-depth109": {
+    "count": 6994,
+    "mode": "fine",
+    "selected": [
+      3370,
+      14375
+    ],
+    "sid": "20260226123353",
+    "stamp": "87c644b388b77f599bf317aac704a23931452ef03aaa074f25cee5e9b8bf0ee2",
+    "support": 81119020
+  },
+  "PHerc0814-20260226123353-depth28": {
+    "count": 538,
+    "mode": "coarse28",
+    "selected": [
+      816,
+      3636
+    ],
+    "sid": "20260226123353",
+    "stamp": "3c98e690c6281bc1bf6dc8275f29acebf79938d16ea3f07e37743689c0f1b36f",
+    "support": 5326400
+  },
+  "PHerc0814-20260226123353-depth29": {
+    "count": 538,
+    "mode": "coarse",
+    "selected": [
+      816,
+      3636
+    ],
+    "sid": "20260226123353",
+    "stamp": "70570d9bbcacefb0e77660e112ff2d5a55c01cc12f279577e0183763c372a836",
+    "support": 5326400
+  }
+}

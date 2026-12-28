@@ -1,0 +1,7286 @@
+{
+  "design": {
+    "controls": "Zero, prior outer low-band cubic, and all 6 sources times 2 layouts times 3 fit metrics. Sources fresh native, direct unrounded, archive cubic B-spline, Keys, Lanczos4 and linear. Layouts outer and near. Metrics low alone, balanced low+high, and raw per-tile-demeaned spatial NCC. All 24 archive methods are controls. No model selection or best-per-site result is primary.",
+    "decision": "A positive replication must beat both zero and the incumbent by >.03 and >.02 in respective site means, win at least 5/9 vs incumbent with at most 2 losses, positive chart means on >=3/5 and positive under any one-chart or one-site omission, and beat every fixed archive method by >.01 mean high-band cosine. Otherwise call it unconfirmed. Always include all sites. Do not claim physical registration accuracy, independent subjects, ink accuracy or legibility.",
+    "design": "Exploration used 15 earlier fields. Before reading target intensity values in these nine additional locations, keep the same nine-by-nine shift search, signal definitions and frozen proposal. Five charts with 3, 3, 1, 1, 1 locations on one specimen. The published registration, charts and related March stack are already known. Spatial replication only.",
+    "inputs": "Check every required March L0, May L1 and archive block against receipt. All nine required. Before scoring, use the unmodified native March center and check each value within one of independent direct trilinear CT. Sign choices before center scoring. Stop on flat or missing required signals. Cross-check all positions against the full stack after rendering. Report exceptions.",
+    "outcome": "Each placement is scored on exactly the same March direct unrounded vs May center pair over 36 disjoint 64-square Hann tiles, with mean removed per tile. The only difference is the May shift. Primary is signed FFT cosine for max axis frequency >= 12/64 and radial <= .29. Secondary disjoint middle and low Fourier bins and an unweighted chart-mean comparison. Retain all losses, ties and boundary hits.",
+    "prediction": "Proposed outer native balanced. Estimate integer shift in [-4,4] on each axis from 28 disjoint 64-square outer March and May patches. Apply to May in March chart-pixel units. Maximize the mean of signed low-band and high-band spectral cosines. Break ties by squared length then row and column. The inner 384-square and the 4-pixel search halo are excluded from all fits.",
+    "question": "Can the calibrated March plane improve where an inspection patch is placed on the May scan? Use the same held March and May center signals for each proposed placement.",
+    "selection": "Start with the paired 640-square geometry of the prior set. Use integer and quarter-spaced candidate knot centers on all five charts. Enforce domain, catalog listing, radius < 0.45, complete bilinear bounds, 2 mm between centers and earlier 15, and prior/reused block exclusion on both acquisitions. Cap at 3 sites per chart. Geometry and availability only, no replacement. Only the earlier matched comparison, pilots, demo and new fields are used in this exclusion. The ongoing full-chart March rerenders can of course use the same March CT data.",
+    "utc": "2026-12-27T01:26:54.819888+00:00"
+  },
+  "placed_utc": "2026-12-27T01:37:56.102364+00:00",
+  "placements": "66653295be95e3233ba682d8d25af26cece5316cf5c6bc52f884c8d30f6600a1",
+  "plan": "837c9163b6abf225f553d7c446b59e448e2edf19bce5200474e630fb0d400f66",
+  "raw": {
+    "20250928235954-r1": {
+      "near_cubic_balanced": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.3927377749204363,
+        "low": 0.898170383199702,
+        "middle": 0.6436505696076401,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.3927377749204363,
+        "low": 0.898170383199702,
+        "middle": 0.6436505696076401,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.16837267817037105,
+        "low": 0.857437337665583,
+        "middle": 0.2928001180576008,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.3927377749204363,
+        "low": 0.898170383199702,
+        "middle": 0.6436505696076401,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.3927377749204363,
+        "low": 0.898170383199702,
+        "middle": 0.6436505696076401,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.38608721940503826,
+        "low": 0.9000480217165466,
+        "middle": 0.6518663913125725,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.2273106327517666,
+        "low": 0.9082471018976325,
+        "middle": 0.626185525054521,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "zero": {
+        "high": 0.24755173380838705,
+        "low": 0.9081567609195463,
+        "middle": 0.6258709829518484,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20250928235954-r2": {
+      "near_cubic_balanced": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_cubic_low": {
+        "high": -0.1033943695682089,
+        "low": 0.521478690954173,
+        "middle": 0.10678946416124377,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.050065418962280554,
+        "low": 0.4438718951290405,
+        "middle": 0.025925384004229952,
+        "shift": [
+          2,
+          -3
+        ]
+      },
+      "near_direct_low": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_direct_ncc": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.050065418962280554,
+        "low": 0.4438718951290405,
+        "middle": 0.025925384004229952,
+        "shift": [
+          2,
+          -3
+        ]
+      },
+      "near_fresh_low": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_keys_balanced": {
+        "high": -0.16794174798029912,
+        "low": 0.4209106085064882,
+        "middle": -0.05431826677889683,
+        "shift": [
+          3,
+          -2
+        ]
+      },
+      "near_keys_low": {
+        "high": -0.1033943695682089,
+        "low": 0.521478690954173,
+        "middle": 0.10678946416124377,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_keys_ncc": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.19797815975029892,
+        "low": 0.4533196224189291,
+        "middle": -0.04223786933640886,
+        "shift": [
+          3,
+          -1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_linear_balanced": {
+        "high": -0.16794174798029912,
+        "low": 0.4209106085064882,
+        "middle": -0.05431826677889683,
+        "shift": [
+          3,
+          -2
+        ]
+      },
+      "near_linear_low": {
+        "high": -0.1033943695682089,
+        "low": 0.521478690954173,
+        "middle": 0.10678946416124377,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_linear_ncc": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.1433497943473626,
+        "low": 0.5977408081717397,
+        "middle": 0.30368495251037814,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.05719699118553815,
+        "low": 0.5728169081499407,
+        "middle": 0.21379030908225022,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": -0.1033943695682089,
+        "low": 0.521478690954173,
+        "middle": 0.10678946416124377,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.19872326400308515,
+        "low": 0.6081370393949876,
+        "middle": 0.343833455277876,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.05719699118553815,
+        "low": 0.5728169081499407,
+        "middle": 0.21379030908225022,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.19872326400308515,
+        "low": 0.6081370393949876,
+        "middle": 0.343833455277876,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.05719699118553815,
+        "low": 0.5728169081499407,
+        "middle": 0.21379030908225022,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": -0.05219360960010437,
+        "low": 0.5458315735264315,
+        "middle": 0.15550569223567953,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.1433497943473626,
+        "low": 0.5977408081717397,
+        "middle": 0.30368495251037814,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.05719699118553815,
+        "low": 0.5728169081499407,
+        "middle": 0.21379030908225022,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": -0.1033943695682089,
+        "low": 0.521478690954173,
+        "middle": 0.10678946416124377,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.1433497943473626,
+        "low": 0.5977408081717397,
+        "middle": 0.30368495251037814,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.05719699118553815,
+        "low": 0.5728169081499407,
+        "middle": 0.21379030908225022,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": -0.1033943695682089,
+        "low": 0.521478690954173,
+        "middle": 0.10678946416124377,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.1433497943473626,
+        "low": 0.5977408081717397,
+        "middle": 0.30368495251037814,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.05719699118553815,
+        "low": 0.5728169081499407,
+        "middle": 0.21379030908225022,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": -0.1033943695682089,
+        "low": 0.521478690954173,
+        "middle": 0.10678946416124377,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "zero": {
+        "high": 0.16169322271490008,
+        "low": 0.6271395656063006,
+        "middle": 0.342085683489594,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20250928235954-r3": {
+      "near_cubic_balanced": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.29808677749254875,
+        "low": 0.8841672105853141,
+        "middle": 0.6171752040479234,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.29808677749254875,
+        "low": 0.8841672105853141,
+        "middle": 0.6171752040479234,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": 0.29808677749254875,
+        "low": 0.8841672105853141,
+        "middle": 0.6171752040479234,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.14318099767493303,
+        "low": 0.8776996372387451,
+        "middle": 0.5289489570427024,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.1602263587118331,
+        "low": 0.8945045352895704,
+        "middle": 0.537947891391245,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.284300446374486,
+        "low": 0.9063112978999064,
+        "middle": 0.6255596462311542,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "zero": {
+        "high": 0.019985953325949286,
+        "low": 0.7986134063608233,
+        "middle": 0.35205833519349333,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r1": {
+      "near_cubic_balanced": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_cubic_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.2827181040232354,
+        "low": 0.5160640499147618,
+        "middle": 0.41047171795764076,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "near_direct_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.2827181040232354,
+        "low": 0.5160640499147618,
+        "middle": 0.41047171795764076,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "near_fresh_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.0019050903292592346,
+        "low": 0.5542998716670956,
+        "middle": 0.2717635803774452,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "near_keys_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.09862210459239877,
+        "low": 0.5567608467192631,
+        "middle": 0.1967935395496618,
+        "shift": [
+          -1,
+          -2
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.0019050903292592346,
+        "low": 0.5542998716670956,
+        "middle": 0.2717635803774452,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_cubic_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.2827181040232354,
+        "low": 0.5160640499147618,
+        "middle": 0.41047171795764076,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_direct_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.2827181040232354,
+        "low": 0.5160640499147618,
+        "middle": 0.41047171795764076,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_fresh_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_keys_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.07872363927535538,
+        "low": 0.5562416954732988,
+        "middle": 0.3644691988197455,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_linear_low": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": -0.13428349738105694,
+        "low": 0.5540178329156038,
+        "middle": 0.22841176635839297,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "zero": {
+        "high": 0.2221007924307263,
+        "low": 0.5359695674376941,
+        "middle": 0.3882263037062708,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r2": {
+      "near_cubic_balanced": {
+        "high": -0.10477061563831155,
+        "low": 0.759021718572141,
+        "middle": 0.3096542949403103,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_cubic_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.18834164669002001,
+        "low": 0.7317257309435304,
+        "middle": 0.15970012159598843,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_direct_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_direct_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.18834164669002001,
+        "low": 0.7317257309435304,
+        "middle": 0.15970012159598843,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_fresh_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_keys_balanced": {
+        "high": -0.10477061563831155,
+        "low": 0.759021718572141,
+        "middle": 0.3096542949403103,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_keys_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_keys_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_linear_balanced": {
+        "high": -0.14751740608948083,
+        "low": 0.7659281121372011,
+        "middle": 0.27514778414942676,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_linear_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.08243955252808424,
+        "low": 0.779493782375754,
+        "middle": 0.2560856025774379,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_cubic_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.19602364438654377,
+        "low": 0.7459923110093397,
+        "middle": 0.3413641126005302,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "outer_direct_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.19602364438654377,
+        "low": 0.7459923110093397,
+        "middle": 0.3413641126005302,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.08243955252808424,
+        "low": 0.779493782375754,
+        "middle": 0.2560856025774379,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_keys_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.08243955252808424,
+        "low": 0.779493782375754,
+        "middle": 0.2560856025774379,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_low": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": -0.06765462542277521,
+        "low": 0.7995748014375648,
+        "middle": 0.3353353643538008,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "zero": {
+        "high": -0.007068914772195407,
+        "low": 0.7883495397267434,
+        "middle": 0.37215908843535134,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r3": {
+      "near_cubic_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.31458154162238966,
+        "low": 0.9138890968297172,
+        "middle": 0.6353601391736234,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.21346278072448974,
+        "low": 0.9087084911862205,
+        "middle": 0.5620797995857398,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "zero": {
+        "high": 0.20127115991532812,
+        "low": 0.8084971869233047,
+        "middle": 0.2338806950885827,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226110425-r1": {
+      "near_cubic_balanced": {
+        "high": 0.017830044142637475,
+        "low": 0.7432767171482775,
+        "middle": 0.3223809632343593,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.13207723957689005,
+        "low": 0.754981111739547,
+        "middle": 0.43854119644661216,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.13207723957689005,
+        "low": 0.754981111739547,
+        "middle": 0.43854119644661216,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.13207723957689005,
+        "low": 0.754981111739547,
+        "middle": 0.43854119644661216,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.017830044142637475,
+        "low": 0.7432767171482775,
+        "middle": 0.3223809632343593,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.13207723957689005,
+        "low": 0.754981111739547,
+        "middle": 0.43854119644661216,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": 0.13207723957689005,
+        "low": 0.754981111739547,
+        "middle": 0.43854119644661216,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.13207723957689005,
+        "low": 0.754981111739547,
+        "middle": 0.43854119644661216,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.017830044142637475,
+        "low": 0.7432767171482775,
+        "middle": 0.3223809632343593,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.16298032258532777,
+        "low": 0.7274401144472141,
+        "middle": 0.38010610741333156,
+        "shift": [
+          2,
+          2
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.14477755229528028,
+        "low": 0.7345278771847273,
+        "middle": 0.41297637210173815,
+        "shift": [
+          1,
+          2
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.07145005750479962,
+        "low": 0.7050083039452864,
+        "middle": 0.27761407724038256,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.16298032258532777,
+        "low": 0.7274401144472141,
+        "middle": 0.38010610741333156,
+        "shift": [
+          2,
+          2
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.16298032258532777,
+        "low": 0.7274401144472141,
+        "middle": 0.38010610741333156,
+        "shift": [
+          2,
+          2
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.14477755229528028,
+        "low": 0.7345278771847273,
+        "middle": 0.41297637210173815,
+        "shift": [
+          1,
+          2
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.07145005750479962,
+        "low": 0.7050083039452864,
+        "middle": 0.27761407724038256,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.07145005750479962,
+        "low": 0.7050083039452864,
+        "middle": 0.27761407724038256,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.07145005750479962,
+        "low": 0.7050083039452864,
+        "middle": 0.27761407724038256,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.14477755229528028,
+        "low": 0.7345278771847273,
+        "middle": 0.41297637210173815,
+        "shift": [
+          1,
+          2
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.11885169228803429,
+        "low": 0.7601952716297931,
+        "middle": 0.48369593383428394,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.07145005750479962,
+        "low": 0.7050083039452864,
+        "middle": 0.27761407724038256,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "zero": {
+        "high": -0.04912081955335879,
+        "low": 0.7322651869762684,
+        "middle": 0.3330773268892997,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226113324-r1": {
+      "near_cubic_balanced": {
+        "high": 0.10190430452219877,
+        "low": 0.9005484505255289,
+        "middle": 0.4339828234595259,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": 0.18954996090968768,
+        "low": 0.9057873556028923,
+        "middle": 0.5386531218720502,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.18954996090968768,
+        "low": 0.9057873556028923,
+        "middle": 0.5386531218720502,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.18954996090968768,
+        "low": 0.9057873556028923,
+        "middle": 0.5386531218720502,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.18954996090968768,
+        "low": 0.9057873556028923,
+        "middle": 0.5386531218720502,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.18954996090968768,
+        "low": 0.9057873556028923,
+        "middle": 0.5386531218720502,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.18954996090968768,
+        "low": 0.9057873556028923,
+        "middle": 0.5386531218720502,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.18954996090968768,
+        "low": 0.9057873556028923,
+        "middle": 0.5386531218720502,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.18954996090968768,
+        "low": 0.9057873556028923,
+        "middle": 0.5386531218720502,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.2874779092281535,
+        "low": 0.9077538609978697,
+        "middle": 0.610250063965362,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "zero": {
+        "high": 0.18504656707422396,
+        "low": 0.881139921613131,
+        "middle": 0.5517090406267103,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226121302-r1": {
+      "near_cubic_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.018877916987876393,
+        "low": 0.9201224648436416,
+        "middle": 0.44044959295471253,
+        "shift": [
+          1,
+          -3
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": -0.03761175518888583,
+        "low": 0.9116754963466092,
+        "middle": 0.4768527331580191,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.19212583022210555,
+        "low": 0.9149065668625815,
+        "middle": 0.43215198506811237,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.10427883715472297,
+        "low": 0.9335423348454014,
+        "middle": 0.5728350285102136,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "zero": {
+        "high": -0.028193770874712726,
+        "low": 0.8609565109144335,
+        "middle": 0.38556310357740853,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "scored_utc": "2026-12-27T01:38:04.283709+00:00",
+  "scores": {
+    "20250928235954-r1": {
+      "near_cubic_balanced": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.41157700381258244,
+        "low": 0.8980400321674272,
+        "middle": 0.6516924620553839,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.41157700381258244,
+        "low": 0.8980400321674272,
+        "middle": 0.6516924620553839,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.1745244735158342,
+        "low": 0.8581544460756706,
+        "middle": 0.29756648468318087,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.41157700381258244,
+        "low": 0.8980400321674272,
+        "middle": 0.6516924620553839,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.41157700381258244,
+        "low": 0.8980400321674272,
+        "middle": 0.6516924620553839,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.40341143924342526,
+        "low": 0.8998462591162317,
+        "middle": 0.6597031660910369,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.24160591467483486,
+        "low": 0.9080288490199473,
+        "middle": 0.63208407340092,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "zero": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20250928235954-r2": {
+      "near_cubic_balanced": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_cubic_low": {
+        "high": -0.10619006026202435,
+        "low": 0.5265882185918389,
+        "middle": 0.11589698781425907,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.04901040005121767,
+        "low": 0.45026617327287977,
+        "middle": 0.02825581141587133,
+        "shift": [
+          2,
+          -3
+        ]
+      },
+      "near_direct_low": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_direct_ncc": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.04901040005121767,
+        "low": 0.45026617327287977,
+        "middle": 0.02825581141587133,
+        "shift": [
+          2,
+          -3
+        ]
+      },
+      "near_fresh_low": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_keys_balanced": {
+        "high": -0.17840563849070556,
+        "low": 0.4265617929659432,
+        "middle": -0.05127564859729724,
+        "shift": [
+          3,
+          -2
+        ]
+      },
+      "near_keys_low": {
+        "high": -0.10619006026202435,
+        "low": 0.5265882185918389,
+        "middle": 0.11589698781425907,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_keys_ncc": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.21025058471799069,
+        "low": 0.45830598588252536,
+        "middle": -0.0369860363183761,
+        "shift": [
+          3,
+          -1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_linear_balanced": {
+        "high": -0.17840563849070556,
+        "low": 0.4265617929659432,
+        "middle": -0.05127564859729724,
+        "shift": [
+          3,
+          -2
+        ]
+      },
+      "near_linear_low": {
+        "high": -0.10619006026202435,
+        "low": 0.5265882185918389,
+        "middle": 0.11589698781425907,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_linear_ncc": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.15428616995209699,
+        "low": 0.6021789447105796,
+        "middle": 0.3142576043438998,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.0669829128593793,
+        "low": 0.5780134278299977,
+        "middle": 0.22464559126694542,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": -0.10619006026202435,
+        "low": 0.5265882185918389,
+        "middle": 0.11589698781425907,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.20993453814704516,
+        "low": 0.6118396813652065,
+        "middle": 0.35143748355702786,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.0669829128593793,
+        "low": 0.5780134278299977,
+        "middle": 0.22464559126694542,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.20993453814704516,
+        "low": 0.6118396813652065,
+        "middle": 0.35143748355702786,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.0669829128593793,
+        "low": 0.5780134278299977,
+        "middle": 0.22464559126694542,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": -0.05480950696155044,
+        "low": 0.5501650027317119,
+        "middle": 0.1646444536362699,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.15428616995209699,
+        "low": 0.6021789447105796,
+        "middle": 0.3142576043438998,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.0669829128593793,
+        "low": 0.5780134278299977,
+        "middle": 0.22464559126694542,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": -0.10619006026202435,
+        "low": 0.5265882185918389,
+        "middle": 0.11589698781425907,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.15428616995209699,
+        "low": 0.6021789447105796,
+        "middle": 0.3142576043438998,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.0669829128593793,
+        "low": 0.5780134278299977,
+        "middle": 0.22464559126694542,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": -0.10619006026202435,
+        "low": 0.5265882185918389,
+        "middle": 0.11589698781425907,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.15428616995209699,
+        "low": 0.6021789447105796,
+        "middle": 0.3142576043438998,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.0669829128593793,
+        "low": 0.5780134278299977,
+        "middle": 0.22464559126694542,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": -0.10619006026202435,
+        "low": 0.5265882185918389,
+        "middle": 0.11589698781425907,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "zero": {
+        "high": 0.17280036111486424,
+        "low": 0.6317126781235632,
+        "middle": 0.3513170131244181,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20250928235954-r3": {
+      "near_cubic_balanced": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.314640367196222,
+        "low": 0.8849994679751597,
+        "middle": 0.6288134981589607,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.314640367196222,
+        "low": 0.8849994679751597,
+        "middle": 0.6288134981589607,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": 0.314640367196222,
+        "low": 0.8849994679751597,
+        "middle": 0.6288134981589607,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.15412600606404409,
+        "low": 0.8783793526397214,
+        "middle": 0.5394884641006481,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "zero": {
+        "high": 0.027591714920492543,
+        "low": 0.801487760091562,
+        "middle": 0.3672679370691442,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r1": {
+      "near_cubic_balanced": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_cubic_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.2994514611701634,
+        "low": 0.5236488030556623,
+        "middle": 0.4220419740805997,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "near_direct_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.2994514611701634,
+        "low": 0.5236488030556623,
+        "middle": 0.4220419740805997,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "near_fresh_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.002839176685724607,
+        "low": 0.5611677411099469,
+        "middle": 0.2814339203458206,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "near_keys_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.10609201423107129,
+        "low": 0.563107121430694,
+        "middle": 0.2038059894993931,
+        "shift": [
+          -1,
+          -2
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.002839176685724607,
+        "low": 0.5611677411099469,
+        "middle": 0.2814339203458206,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_cubic_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.2994514611701634,
+        "low": 0.5236488030556623,
+        "middle": 0.4220419740805997,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_direct_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.2994514611701634,
+        "low": 0.5236488030556623,
+        "middle": 0.4220419740805997,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_fresh_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_keys_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_linear_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "zero": {
+        "high": 0.23592070986498168,
+        "low": 0.5435023430783809,
+        "middle": 0.4008567654393732,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r2": {
+      "near_cubic_balanced": {
+        "high": -0.10984871530531828,
+        "low": 0.7588029914270955,
+        "middle": 0.3152766927435865,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_cubic_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.1931853928578204,
+        "low": 0.7325045042697935,
+        "middle": 0.16042427464827053,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_direct_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_direct_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.1931853928578204,
+        "low": 0.7325045042697935,
+        "middle": 0.16042427464827053,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_fresh_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_keys_balanced": {
+        "high": -0.10984871530531828,
+        "low": 0.7588029914270955,
+        "middle": 0.3152766927435865,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "near_keys_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_keys_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_linear_balanced": {
+        "high": -0.1558904705890054,
+        "low": 0.7658126185648939,
+        "middle": 0.2799385778018863,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "near_linear_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.08069288675347074,
+        "low": 0.7794301649973574,
+        "middle": 0.2575777045359216,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_cubic_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.19999910039331553,
+        "low": 0.7459119252862565,
+        "middle": 0.34606490469469725,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "outer_direct_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.19999910039331553,
+        "low": 0.7459119252862565,
+        "middle": 0.34606490469469725,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.08069288675347074,
+        "low": 0.7794301649973574,
+        "middle": 0.2575777045359216,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_keys_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.08069288675347074,
+        "low": 0.7794301649973574,
+        "middle": 0.2575777045359216,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "zero": {
+        "high": -0.011890877434958173,
+        "low": 0.787814252091289,
+        "middle": 0.375888607641082,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r3": {
+      "near_cubic_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "zero": {
+        "high": 0.20436811537504113,
+        "low": 0.8086121513477307,
+        "middle": 0.2346957194885861,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226110425-r1": {
+      "near_cubic_balanced": {
+        "high": 0.019705041289613107,
+        "low": 0.7464245678021311,
+        "middle": 0.33166586238821405,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.1452160539829374,
+        "low": 0.7582127677129673,
+        "middle": 0.4473037453044966,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.1452160539829374,
+        "low": 0.7582127677129673,
+        "middle": 0.4473037453044966,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.1452160539829374,
+        "low": 0.7582127677129673,
+        "middle": 0.4473037453044966,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.019705041289613107,
+        "low": 0.7464245678021311,
+        "middle": 0.33166586238821405,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.1452160539829374,
+        "low": 0.7582127677129673,
+        "middle": 0.4473037453044966,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": 0.1452160539829374,
+        "low": 0.7582127677129673,
+        "middle": 0.4473037453044966,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.1452160539829374,
+        "low": 0.7582127677129673,
+        "middle": 0.4473037453044966,
+        "shift": [
+          2,
+          1
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.019705041289613107,
+        "low": 0.7464245678021311,
+        "middle": 0.33166586238821405,
+        "shift": [
+          2,
+          0
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.1776601557480756,
+        "low": 0.7309110906732748,
+        "middle": 0.3867262638676791,
+        "shift": [
+          2,
+          2
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.15773096368244205,
+        "low": 0.7378718742888375,
+        "middle": 0.42078973087992233,
+        "shift": [
+          1,
+          2
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.07923611709216274,
+        "low": 0.7086047959434397,
+        "middle": 0.2819994441717086,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.1776601557480756,
+        "low": 0.7309110906732748,
+        "middle": 0.3867262638676791,
+        "shift": [
+          2,
+          2
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.1776601557480756,
+        "low": 0.7309110906732748,
+        "middle": 0.3867262638676791,
+        "shift": [
+          2,
+          2
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.15773096368244205,
+        "low": 0.7378718742888375,
+        "middle": 0.42078973087992233,
+        "shift": [
+          1,
+          2
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.07923611709216274,
+        "low": 0.7086047959434397,
+        "middle": 0.2819994441717086,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.07923611709216274,
+        "low": 0.7086047959434397,
+        "middle": 0.2819994441717086,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.07923611709216274,
+        "low": 0.7086047959434397,
+        "middle": 0.2819994441717086,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.15773096368244205,
+        "low": 0.7378718742888375,
+        "middle": 0.42078973087992233,
+        "shift": [
+          1,
+          2
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.07923611709216274,
+        "low": 0.7086047959434397,
+        "middle": 0.2819994441717086,
+        "shift": [
+          3,
+          2
+        ]
+      },
+      "zero": {
+        "high": -0.05652305121675211,
+        "low": 0.7352017095077082,
+        "middle": 0.34220400841614845,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226113324-r1": {
+      "near_cubic_balanced": {
+        "high": 0.11135093856012457,
+        "low": 0.9017739417277177,
+        "middle": 0.43950071694967996,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "zero": {
+        "high": 0.19517404093291493,
+        "low": 0.8829576351927257,
+        "middle": 0.5597156382580246,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226121302-r1": {
+      "near_cubic_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_cubic_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_cubic_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_direct_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_direct_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_direct_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_fresh_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_fresh_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_fresh_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_keys_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_keys_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_keys_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_lanczos4_balanced": {
+        "high": -0.019130931748777412,
+        "low": 0.9220306980564271,
+        "middle": 0.4451334122160433,
+        "shift": [
+          1,
+          -3
+        ]
+      },
+      "near_lanczos4_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_lanczos4_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_linear_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "near_linear_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "near_linear_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_cubic_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_cubic_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_cubic_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_direct_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_direct_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_fresh_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_fresh_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_keys_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_keys_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_keys_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_balanced": {
+        "high": -0.03868820590641693,
+        "low": 0.9135913656529411,
+        "middle": 0.48303620560100824,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "outer_lanczos4_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_lanczos4_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_linear_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "outer_linear_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "outer_linear_ncc": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "zero": {
+        "high": -0.030769760980582265,
+        "low": 0.8633982039872575,
+        "middle": 0.39479085073178366,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "supplementary": {
+    "20250928235954-r1": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.27487823294654373,
+        "low": 0.9301147716762704,
+        "middle": 0.6619093371850288,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": 0.27487823294654373,
+        "low": 0.9301147716762704,
+        "middle": 0.6619093371850288,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.42733068151414666,
+        "low": 0.9225162139112701,
+        "middle": 0.6877613326130598,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.42733068151414666,
+        "low": 0.9225162139112701,
+        "middle": 0.6877613326130598,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "affine_zero": {
+        "high": 0.27487823294654373,
+        "low": 0.9301147716762704,
+        "middle": 0.6619093371850288,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.35989117844226115,
+        "low": 0.9284355501831796,
+        "middle": 0.6887790155616944,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": 0.35989117844226115,
+        "low": 0.9284355501831796,
+        "middle": 0.6887790155616944,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.35989117844226115,
+        "low": 0.9284355501831796,
+        "middle": 0.6887790155616944,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.35989117844226115,
+        "low": 0.9284355501831796,
+        "middle": 0.6887790155616944,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_zero": {
+        "high": 0.35989117844226115,
+        "low": 0.9284355501831796,
+        "middle": 0.6887790155616944,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.41157700381258244,
+        "low": 0.8980400321674272,
+        "middle": 0.6516924620553839,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.41157700381258244,
+        "low": 0.8980400321674272,
+        "middle": 0.6516924620553839,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "published_zero": {
+        "high": 0.2630948201484458,
+        "low": 0.9080405009554234,
+        "middle": 0.6325321043002938,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20250928235954-r2": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.15322529985882036,
+        "low": 0.6277388076225634,
+        "middle": 0.3245880365423996,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": 0.06683410416804116,
+        "low": 0.6057711116925701,
+        "middle": 0.23329656008062893,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.20962132843260806,
+        "low": 0.6343036671835707,
+        "middle": 0.35975144828394917,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.20962132843260806,
+        "low": 0.6343036671835707,
+        "middle": 0.35975144828394917,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "affine_zero": {
+        "high": 0.17244688369543656,
+        "low": 0.6554142205727166,
+        "middle": 0.36204941350835274,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.21575820167087464,
+        "low": 0.8881421164414139,
+        "middle": 0.5526046287429367,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": 0.17449764671935994,
+        "low": 0.9035255240660431,
+        "middle": 0.5147574057380357,
+        "shift": [
+          -1,
+          -1
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.21575820167087464,
+        "low": 0.8881421164414139,
+        "middle": 0.5526046287429367,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.21575820167087464,
+        "low": 0.8881421164414139,
+        "middle": 0.5526046287429367,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "deform_zero": {
+        "high": 0.12498618577757431,
+        "low": 0.8856260795774905,
+        "middle": 0.4898935200608956,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.15428616995209699,
+        "low": 0.6021789447105796,
+        "middle": 0.3142576043438998,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": 0.0669829128593793,
+        "low": 0.5780134278299977,
+        "middle": 0.22464559126694542,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.20993453814704516,
+        "low": 0.6118396813652065,
+        "middle": 0.35143748355702786,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.20993453814704516,
+        "low": 0.6118396813652065,
+        "middle": 0.35143748355702786,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "published_zero": {
+        "high": 0.17280036111486424,
+        "low": 0.6317126781235632,
+        "middle": 0.3513170131244181,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20250928235954-r3": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.15923449593072558,
+        "low": 0.8971548091826693,
+        "middle": 0.5373018457943743,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": 0.28502886218447737,
+        "low": 0.9086941889362226,
+        "middle": 0.6267387548727019,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.28502886218447737,
+        "low": 0.9086941889362226,
+        "middle": 0.6267387548727019,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.28502886218447737,
+        "low": 0.9086941889362226,
+        "middle": 0.6267387548727019,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "affine_zero": {
+        "high": 0.03204166262312535,
+        "low": 0.8029995020856946,
+        "middle": 0.3696195973686849,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.27346723821577423,
+        "low": 0.8780284391401751,
+        "middle": 0.5837180983125363,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": 0.20867388503727308,
+        "low": 0.902560341201881,
+        "middle": 0.5692805769373821,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.27346723821577423,
+        "low": 0.8780284391401751,
+        "middle": 0.5837180983125363,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.27346723821577423,
+        "low": 0.8780284391401751,
+        "middle": 0.5837180983125363,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "deform_zero": {
+        "high": 0.20867388503727308,
+        "low": 0.902560341201881,
+        "middle": 0.5692805769373821,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.16372095877305853,
+        "low": 0.8940091615681682,
+        "middle": 0.5418870337518382,
+        "shift": [
+          2,
+          -2
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.293416787408462,
+        "low": 0.9058536451899055,
+        "middle": 0.6301486352093562,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "published_zero": {
+        "high": 0.027591714920492543,
+        "low": 0.801487760091562,
+        "middle": 0.3672679370691442,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r1": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.08518947969996202,
+        "low": 0.5635713588876012,
+        "middle": 0.37682110446265293,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": 0.08518947969996202,
+        "low": 0.5635713588876012,
+        "middle": 0.37682110446265293,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.301504921543565,
+        "low": 0.5240655292399159,
+        "middle": 0.4227417362854731,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.301504921543565,
+        "low": 0.5240655292399159,
+        "middle": 0.4227417362854731,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "affine_zero": {
+        "high": 0.2386964875853888,
+        "low": 0.5438358402478014,
+        "middle": 0.40188046937909905,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.25378829961781973,
+        "low": 0.8008527418975979,
+        "middle": 0.5818402418027695,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": 0.1644439789177938,
+        "low": 0.8136406091496627,
+        "middle": 0.5527630031592619,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.2415870441025123,
+        "low": 0.7731676240753456,
+        "middle": 0.5373433787670676,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.2415870441025123,
+        "low": 0.7731676240753456,
+        "middle": 0.5373433787670676,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "deform_zero": {
+        "high": 0.1644439789177938,
+        "low": 0.8136406091496627,
+        "middle": 0.5527630031592619,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.0833685855365427,
+        "low": 0.5632721914514988,
+        "middle": 0.3751544467678174,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": -0.1417151897131647,
+        "low": 0.5604643413857866,
+        "middle": 0.235596813668791,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.2994514611701634,
+        "low": 0.5236488030556623,
+        "middle": 0.4220419740805997,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.2994514611701634,
+        "low": 0.5236488030556623,
+        "middle": 0.4220419740805997,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "published_zero": {
+        "high": 0.23592070986498168,
+        "low": 0.5435023430783809,
+        "middle": 0.4008567654393732,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r2": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.0845555471600681,
+        "low": 0.7832132170409998,
+        "middle": 0.2570762451218366,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": -0.07654172110723911,
+        "low": 0.8025069558444439,
+        "middle": 0.33661783543331625,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.19738970465949737,
+        "low": 0.7491373242784161,
+        "middle": 0.34747288863546644,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.19738970465949737,
+        "low": 0.7491373242784161,
+        "middle": 0.34747288863546644,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "affine_zero": {
+        "high": -0.01645498577387082,
+        "low": 0.7910672962920513,
+        "middle": 0.3753496642667132,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.10092062347617908,
+        "low": 0.772836415092951,
+        "middle": 0.25327981658424914,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": -0.0603931066471126,
+        "low": 0.796707730625444,
+        "middle": 0.34055838405821093,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.1725518195225158,
+        "low": 0.7516938094847867,
+        "middle": 0.35565095078402686,
+        "shift": [
+          0,
+          2
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.1725518195225158,
+        "low": 0.7516938094847867,
+        "middle": 0.35565095078402686,
+        "shift": [
+          0,
+          2
+        ]
+      },
+      "deform_zero": {
+        "high": -0.0603931066471126,
+        "low": 0.796707730625444,
+        "middle": 0.34055838405821093,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.08069288675347074,
+        "low": 0.7794301649973574,
+        "middle": 0.2575777045359216,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": -0.07483417629611763,
+        "low": 0.7990443004031003,
+        "middle": 0.33794159176853433,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.19999910039331553,
+        "low": 0.7459119252862565,
+        "middle": 0.34606490469469725,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.19999910039331553,
+        "low": 0.7459119252862565,
+        "middle": 0.34606490469469725,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "published_zero": {
+        "high": -0.011890877434958173,
+        "low": 0.787814252091289,
+        "middle": 0.375888607641082,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260225160055-r3": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.32280075715917905,
+        "low": 0.9105126790742141,
+        "middle": 0.6290705480289482,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": 0.21745235756068837,
+        "low": 0.9074239390725123,
+        "middle": 0.5547141063433413,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.32280075715917905,
+        "low": 0.9105126790742141,
+        "middle": 0.6290705480289482,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.32280075715917905,
+        "low": 0.9105126790742141,
+        "middle": 0.6290705480289482,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "affine_zero": {
+        "high": 0.20743838915851184,
+        "low": 0.8134511956074525,
+        "middle": 0.23622622801077892,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.19752981374109072,
+        "low": 0.8364205188644518,
+        "middle": 0.5895008773299485,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": 0.30937120637046356,
+        "low": 0.8416302642510508,
+        "middle": 0.613917565796027,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.30937120637046356,
+        "low": 0.8416302642510508,
+        "middle": 0.613917565796027,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.30937120637046356,
+        "low": 0.8416302642510508,
+        "middle": 0.613917565796027,
+        "shift": [
+          -1,
+          0
+        ]
+      },
+      "deform_zero": {
+        "high": 0.19752981374109072,
+        "low": 0.8364205188644518,
+        "middle": 0.5895008773299485,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": 0.22174224437677725,
+        "low": 0.9080865817533873,
+        "middle": 0.564723600388825,
+        "shift": [
+          0,
+          -2
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.32846472974329866,
+        "low": 0.9132426066790511,
+        "middle": 0.6398256105032893,
+        "shift": [
+          0,
+          -3
+        ]
+      },
+      "published_zero": {
+        "high": 0.20436811537504113,
+        "low": 0.8086121513477307,
+        "middle": 0.2346957194885861,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226110425-r1": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.15782244983650126,
+        "low": 0.7413475277907633,
+        "middle": 0.41929566030491794,
+        "shift": [
+          1,
+          2
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": 0.12885653095928545,
+        "low": 0.7679885853445569,
+        "middle": 0.49408901397831273,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.12885653095928545,
+        "low": 0.7679885853445569,
+        "middle": 0.49408901397831273,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.12885653095928545,
+        "low": 0.7679885853445569,
+        "middle": 0.49408901397831273,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "affine_zero": {
+        "high": -0.05864402262625862,
+        "low": 0.7403176120206101,
+        "middle": 0.3440434958508012,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.13823449613379307,
+        "low": 0.8616620408108335,
+        "middle": 0.36577235609830927,
+        "shift": [
+          0,
+          1
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": 0.06335345849453897,
+        "low": 0.8869484896014888,
+        "middle": 0.4109874826255221,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.09007522268825716,
+        "low": 0.8684500674562494,
+        "middle": 0.3523040124535181,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.09007522268825716,
+        "low": 0.8684500674562494,
+        "middle": 0.3523040124535181,
+        "shift": [
+          0,
+          -1
+        ]
+      },
+      "deform_zero": {
+        "high": 0.06335345849453897,
+        "low": 0.8869484896014888,
+        "middle": 0.4109874826255221,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.15773096368244205,
+        "low": 0.7378718742888375,
+        "middle": 0.42078973087992233,
+        "shift": [
+          1,
+          2
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.12953867158960564,
+        "low": 0.7632926270558847,
+        "middle": 0.4935467723351699,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "published_zero": {
+        "high": -0.05652305121675211,
+        "low": 0.7352017095077082,
+        "middle": 0.34220400841614845,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226113324-r1": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.3020990701697107,
+        "low": 0.9098008690655652,
+        "middle": 0.6190417276223931,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": 0.3020990701697107,
+        "low": 0.9098008690655652,
+        "middle": 0.6190417276223931,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.3020990701697107,
+        "low": 0.9098008690655652,
+        "middle": 0.6190417276223931,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.3020990701697107,
+        "low": 0.9098008690655652,
+        "middle": 0.6190417276223931,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "affine_zero": {
+        "high": 0.19475872027104918,
+        "low": 0.8833099946600084,
+        "middle": 0.5607939247702369,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.31443369469828375,
+        "low": 0.9099131316958218,
+        "middle": 0.6473539541840628,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": 0.31443369469828375,
+        "low": 0.9099131316958218,
+        "middle": 0.6473539541840628,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.31443369469828375,
+        "low": 0.9099131316958218,
+        "middle": 0.6473539541840628,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.31443369469828375,
+        "low": 0.9099131316958218,
+        "middle": 0.6473539541840628,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_zero": {
+        "high": 0.31443369469828375,
+        "low": 0.9099131316958218,
+        "middle": 0.6473539541840628,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": 0.1994535052819771,
+        "low": 0.9072697180124556,
+        "middle": 0.5458271010157523,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.30127340735398234,
+        "low": 0.9091094986938406,
+        "middle": 0.6166863314089006,
+        "shift": [
+          1,
+          -1
+        ]
+      },
+      "published_zero": {
+        "high": 0.19517404093291493,
+        "low": 0.8829576351927257,
+        "middle": 0.5597156382580246,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    },
+    "20260226121302-r1": {
+      "affine_outer_cubic_balanced": {
+        "high": 0.20553279994549545,
+        "low": 0.9162603537421923,
+        "middle": 0.44355428838456346,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "affine_outer_cubic_low": {
+        "high": 0.11356245459494585,
+        "low": 0.935274893132814,
+        "middle": 0.5803025174654819,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "affine_outer_direct_balanced": {
+        "high": 0.20553279994549545,
+        "low": 0.9162603537421923,
+        "middle": 0.44355428838456346,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "affine_outer_fresh_balanced": {
+        "high": 0.20553279994549545,
+        "low": 0.9162603537421923,
+        "middle": 0.44355428838456346,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "affine_zero": {
+        "high": -0.026836048845651425,
+        "low": 0.8639849040810545,
+        "middle": 0.39982515036570365,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "deform_outer_cubic_balanced": {
+        "high": 0.18491465846897043,
+        "low": 0.9081163530241922,
+        "middle": 0.47886416261454007,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "deform_outer_cubic_low": {
+        "high": 0.19608678284610292,
+        "low": 0.9301198322080746,
+        "middle": 0.5477655511818507,
+        "shift": [
+          1,
+          0
+        ]
+      },
+      "deform_outer_direct_balanced": {
+        "high": 0.18491465846897043,
+        "low": 0.9081163530241922,
+        "middle": 0.47886416261454007,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "deform_outer_fresh_balanced": {
+        "high": 0.18491465846897043,
+        "low": 0.9081163530241922,
+        "middle": 0.47886416261454007,
+        "shift": [
+          1,
+          1
+        ]
+      },
+      "deform_zero": {
+        "high": 0.10423958730880135,
+        "low": 0.9264265607282062,
+        "middle": 0.5909141251824057,
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "published_outer_cubic_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "published_outer_cubic_low": {
+        "high": 0.11219134738289768,
+        "low": 0.9353641152117752,
+        "middle": 0.5803156595991057,
+        "shift": [
+          1,
+          -2
+        ]
+      },
+      "published_outer_direct_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "published_outer_fresh_balanced": {
+        "high": 0.20628322420090012,
+        "low": 0.9169413791583545,
+        "middle": 0.4417846174687981,
+        "shift": [
+          2,
+          -1
+        ]
+      },
+      "published_zero": {
+        "high": -0.030769760980582265,
+        "low": 0.8633982039872575,
+        "middle": 0.39479085073178366,
+        "shift": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "test": "CPU arithmetic sensitivity, 0139-w044 core 0, same inputs and weights",
+  "requested_environment": {
+    "ATEN_CPU_CAPABILITY": "default",
+    "ONEDNN_MAX_CPU_ISA": "AVX",
+    "DNNL_MAX_CPU_ISA": "AVX"
+  },
+  "reported_cpu_capability": "DEFAULT",
+  "software": {
+    "torch": "2.9.1+cpu",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "rebuild_followup_sha256": "366d732652b26200415949fb1e423e1be4ae137b29f570d389609df1dd901a16",
+  "reference": "Sealed two-thread CPU predictions with default environment",
+  "result": {
+    "blocks": 25,
+    "chart": "0139-w044",
+    "cores": [
+      0
+    ],
+    "modes": {
+      "antialias": {
+        "changed_calls": 0,
+        "different": 9709,
+        "max_difference": 5.960464477539063e-8,
+        "mean_difference": 1.0177700460189953e-8,
+        "positions": 16384,
+        "reference_sha256": "52606f5de4328e1b7845f440ec86b112f6dcbd3f5a83f8096464b8660a7a86b6",
+        "score_sha256": "6c39d46c679d4631247b5d19e3278e8be563bd823af738d61daca1ae6c67af12",
+        "to_negative": 0,
+        "to_positive": 0,
+        "verified_inputs": 4
+      },
+      "native": {
+        "changed_calls": 0,
+        "different": 10806,
+        "max_difference": 6.705522537231445e-8,
+        "mean_difference": 1.025136953103356e-8,
+        "positions": 16384,
+        "reference_sha256": "d4ef804a01b3a5591339103a72488502f53b7c9c7cf200cd38ca0a047a6f2981",
+        "score_sha256": "4654ce531a2fa0792263051dc8db1c3635754af0d3be660a682504cf48f4d37e",
+        "to_negative": 0,
+        "to_positive": 0,
+        "verified_inputs": 4
+      },
+      "smooth": {
+        "changed_calls": 0,
+        "different": 10958,
+        "max_difference": 5.960464477539063e-8,
+        "mean_difference": 1.0616076906444505e-8,
+        "positions": 16384,
+        "reference_sha256": "a5e0662b73bf2cf3fed3638d66add5a26106d6aabbe55219ac9395ad169db2e0",
+        "score_sha256": "57a9c7b85ffa5a43db34a98b32a4d2444c7fc02121f67818731767ddbb9bc6d2",
+        "to_negative": 0,
+        "to_positive": 0,
+        "verified_inputs": 4
+      }
+    },
+    "raw_bytes": 44646400,
+    "seconds": 222.687,
+    "start": [
+      12672,
+      17920
+    ]
+  }
+}

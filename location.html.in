@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>PHerc. 0814 · Across scans</title>
+<style>%STYLE%</style>
+</head>
+<body>
+<header>
+<div class="rail"><span>PHerc. 0814 &nbsp; / &nbsp; CT comparison</span><span id="site"></span></div>
+<div class="intro"><h1>Across scans</h1><p id="subtitle"></p></div>
+</header>
+<main>
+<section class="studio" aria-label="Registered CT images">
+  <div class="tools">
+    <div role="group" aria-label="May placement" class="switch" id="place">
+      <button value="zero" id="baseline" aria-pressed="true">Original</button><button value="shifted" aria-pressed="false">Local candidate</button>
+    </div>
+    <div role="group" aria-label="Display mode" class="switch" id="mode">
+      <button value="raw" aria-pressed="true">CT</button><button value="fine" aria-pressed="false">Detail</button><button value="color" aria-pressed="false">Overlay</button>
+    </div>
+    <div role="group" aria-label="Magnification" class="switch" id="zoom">
+      <button value="1" aria-pressed="true">1×</button><button value="2" aria-pressed="false">2×</button><button value="4" aria-pressed="false">4×</button>
+    </div>
+  </div>
+  <div class="pair">
+    <figure><figcaption><span>March · L0</span><span id="ma"></span></figcaption>
+      <canvas tabindex="0" id="march" width="384" height="384" aria-label="March surface. Select a point or use arrow keys to inspect both scans."></canvas>
+      <div class="foot"><span>09 Mar 2026</span><span id="chart">Fixed chart</span></div></figure>
+    <figure><figcaption><span id="other">May · L1</span><span id="mb"></span></figcaption>
+      <canvas tabindex="0" id="may" width="384" height="384" aria-label="May surface. Select a point or use arrow keys to inspect both scans."></canvas>
+      <div class="foot"><span>21 May 2026</span><span id="delta"></span></div></figure>
+  </div>
+  <div class="legend"><span id="caption"></span><span id="scale"></span></div>
+  <p class="hint">Select a point on either image. Use the arrow keys to move and Shift for ten pixels. Press Space on an image to switch positions.</p>
+  <section class="neighborhood" aria-label="Local comparison">
+    <div>
+      <h2>Near the cursor</h2>
+      <label><input id="showfield" type="checkbox"> Outline the 64 × 64 area</label>
+      <p class="small" id="area"></p>
+      <p class="small" id="note"></p>
+    </div>
+    <table aria-label="Local agreement"><thead><tr><th scope="col">Band</th><th class="start" scope="col">Original</th><th scope="col">Candidate</th><th scope="col">Change</th></tr></thead><tbody id="near"></tbody></table>
+  </section>
+</section>
+<aside aria-label="Inspection readout">
+  <section class="address">
+    <div class="section"><h2>Scanner position</h2><button id="reset">Recenter</button></div>
+    <div class="read">
+      <div class="spot"><span>March row, column</span><b id="yx"></b></div>
+      <div class="description">Level 0 voxels · X, Y, Z</div>
+      <dl>
+        <dt>March</dt><dd id="a"></dd>
+        <dt>May</dt><dd id="b"></dd>
+        <dt>August</dt><dd id="c"></dd>
+      </dl>
+      <div class="scanLinks" aria-label="Open original CT online">
+        <a id="ct-march" target="_blank" rel="noopener noreferrer" hidden>March CT <span aria-hidden="true">↗</span></a>
+        <a id="ct-may" target="_blank" rel="noopener noreferrer" hidden>May CT <span aria-hidden="true">↗</span></a>
+        <a id="ct-august" target="_blank" rel="noopener noreferrer" hidden>August CT <span aria-hidden="true">↗</span></a>
+      </div>
+      <div id="announce" class="sr" aria-live="polite"></div>
+    </div>
+    <p class="small">March uses 2.399 µm voxels. May samples 2.258 µm voxels at level 1. Its XYZ values refer to 1.129 µm voxels at level 0. August 2025 uses the paired surface. Links open the selected point online and may fetch multiple scanner blocks. The May link follows the selected alignment.</p>
+  </section>
+  <section class="measure">
+    <h2>Whole patch</h2>
+    <p class="small">Signed similarity over the whole 384 × 384 center. Only the perimeter determined the shift.</p>
+    <table aria-label="Patch agreement"><thead><tr><th scope="col">Band</th><th class="start" scope="col">Original</th><th scope="col">Candidate</th><th scope="col">Change</th></tr></thead><tbody id="metrics"></tbody></table>
+    <p id="method" class="small"></p>
+    <div class="caution"><strong>Inspect before using</strong><p>One shift applies to the whole patch. The selected point can still lie at a different depth. Check both scans.</p><ul id="alerts"></ul></div>
+  </section>
+</aside>
+</main>
+<footer><span id="meta"></span><span>Geometric inspection only · No ink labels</span>
+<p>G. Angelotti, S. Parsons, S. Johnson, E. R. Dal Prà, J. Rudolph, P. Tafforeau, A. Mirone, P. Henderson, H. Schilling, F. McDonald, D. Josey, Y. Nader, C. S. Parker and W. B. Seales. <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge — CT Scans of Herculaneum Papyri</a>. Vesuvius Challenge. <a href="https://scrollprize.org/data#licenses">Data terms</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified. PHerc0814. Cropped, resampled and aligned for comparison.</p></footer>
+<noscript>Open this file with JavaScript enabled for the local data viewer.</noscript>
+<script id="data" type="application/json">%DATA%</script>
+<script>%SCRIPT%</script>
+</body>
+</html>

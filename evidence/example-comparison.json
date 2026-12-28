@@ -1,0 +1,87 @@
+{
+  "description": "March examples compared with positions in the complete CT stacks and score maps. Per chart, changed counts unequal floats, bytes counts unequal 8-bit codes and calls counts different decisions at scores >= 0.5. Reader comparisons use nearest August pixels including repeats.",
+  "examples": [
+    {
+      "filename": "PHerc0814-20260225160055-sample.zip",
+      "sha256": "716d1efb6db398e976aa015468b6f8a0094c44d46b884e26124c6c157d1fe23a",
+      "bytes": 19542263,
+      "chart": {
+        "bytes": 0,
+        "calls": 0,
+        "center": 147456,
+        "changed": 11734,
+        "geometry_files": 8,
+        "max_difference": 2.682209014892578e-7,
+        "mean_difference": 2.5890130928019062e-8,
+        "positions": 16384
+      },
+      "depth": {
+        "blocks": 9,
+        "blocks_sha256": "141023f9ae9540344877957cfa5fd8e2da6891aba85edfc8ed3907d001541eed",
+        "same_encoded": 9,
+        "sha256": "ebfc3a50f3b60569f905c25dde80a85502d850880204163dd90362eb5ac4a130",
+        "stack": "PHerc0814-20260225160055-depth109.zip",
+        "volume_sha256": "164892d64bcb451ce5d3707441561eb4612d14be175e37b6ece16b9faa7c16ae",
+        "voxel_count": 16072704
+      },
+      "origin_yx": [
+        7040,
+        5376
+      ],
+      "registration": {
+        "reader28": {
+          "compared": 4225,
+          "distinct": 306,
+          "start_code": 20762
+        },
+        "reader29": {
+          "compared": 4225,
+          "distinct": 306,
+          "start_code": 20216
+        }
+      },
+      "segment": "20260225160055"
+    },
+    {
+      "filename": "PHerc0814-20260226123353-sample.zip",
+      "sha256": "feef287b82333ea10db9f50a89f22eef3a1e9ea89f2eae9e73eeef47682fdb74",
+      "bytes": 18931289,
+      "chart": {
+        "bytes": 0,
+        "calls": 0,
+        "center": 147456,
+        "changed": 9896,
+        "geometry_files": 8,
+        "max_difference": 8.940696716308594e-8,
+        "mean_difference": 1.2199507182231173e-8,
+        "positions": 16384
+      },
+      "depth": {
+        "blocks": 9,
+        "blocks_sha256": "2b85df2d20b1f5c97d2286592a61eea8fe981bbae035f3adb2e65c1f8fcab20c",
+        "same_encoded": 9,
+        "sha256": "a888d673fba79640d852dd1711591f1a76e136dfdae953142848b351bc550e32",
+        "stack": "PHerc0814-20260226123353-depth109.zip",
+        "volume_sha256": "f5b3ed7660486b5062483edd2f94b32089100d24b858adc5ef6e244b58975bfa",
+        "voxel_count": 16072704
+      },
+      "origin_yx": [
+        3072,
+        2176
+      ],
+      "registration": {
+        "reader28": {
+          "compared": 4225,
+          "distinct": 306,
+          "start_code": 20816
+        },
+        "reader29": {
+          "compared": 4225,
+          "distinct": 306,
+          "start_code": 18932
+        }
+      },
+      "segment": "20260226123353"
+    }
+  ]
+}

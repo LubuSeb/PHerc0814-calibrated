@@ -1,0 +1,924 @@
+{
+  "analytic_plan": "06475359164cedaf84fe94776722b1ea13fbaf13504ebb749b0cdcce804a231e",
+  "arrays": "e79ffec5ef95dc1b74e036591859f4c8fdb8dbbe6c6ea772dff25900d9a2f87c",
+  "changes": [
+    {
+      "changed": 182,
+      "changed_voxels": 162544,
+      "compared_voxels": 213319680,
+      "draw": 1,
+      "max_error": 1,
+      "missing_blocks": 1,
+      "n": 182,
+      "n_tiles": 210,
+      "signal_switches": 0
+    },
+    {
+      "changed": 196,
+      "changed_voxels": 201366,
+      "compared_voxels": 228556800,
+      "draw": 2,
+      "max_error": 1,
+      "missing_blocks": 3,
+      "n": 196,
+      "n_tiles": 225,
+      "signal_switches": 0
+    }
+  ],
+  "raster_plan": "178496dd13716194b7f757ae54dc072016a07927256225bd274205edcdae52fb",
+  "records": [
+    {
+      "alternative": {
+        "different": 102679,
+        "maximum": 0.5951678305864334,
+        "mean": 0.019486103106626414,
+        "switches": 3438
+      },
+      "diagnostics": {
+        "activity": 3723,
+        "changed": 38,
+        "context": 147456,
+        "decision_pixels_changed": 0,
+        "exact": false,
+        "maximum": 0.00024515390396118164,
+        "mean": 4.037095398719733e-08,
+        "official_sha256": "c43ef47d64f9b775bbc8dd7e029d0f39f13f3265a4232d529d821f96601f9065",
+        "support": 147456
+      },
+      "difference": {
+        "different": 102691,
+        "maximum": 0.594922736287117,
+        "mean": 0.019497546782481043,
+        "switches": 3439
+      },
+      "draw": 1,
+      "hashes": {
+        "archive": "da254a37f3c6da2f669eec4e15e05d812f89cd99759c85640f844c4c44c941cb",
+        "delivered": "c43ef47d64f9b775bbc8dd7e029d0f39f13f3265a4232d529d821f96601f9065",
+        "earlier": "df6b992ced792aba2a82254b19dd737106f984ffa4117eec801933338acd6ec5",
+        "native": "3a1f2e3d2bd9b2faacde695a31c61f2cb52121d0886d03bcadb10f1204075108",
+        "rounded": "2c671498ae4350f4fab18ef803fde44bb540c68cf2aa86ee438b74e769d26fcd"
+      },
+      "origin": [
+        1180,
+        1680
+      ],
+      "panels": {
+        "basic": {
+          "available": 147456,
+          "core": 102400,
+          "denominator": 147456,
+          "same_model": {
+            "pearson": 0.8947679021019707,
+            "samples": 102400
+          },
+          "values": {
+            "archive": {
+              "active": 316,
+              "external": {
+                "carried": {
+                  "pearson": 0.34808769482384905,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.48175292828889216,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.11236832023857322,
+                  "samples": 102400
+                }
+              }
+            },
+            "delivered": {
+              "active": 3723,
+              "external": {
+                "carried": {
+                  "pearson": 0.3918015980142608,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.5541513453270122,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.13128126670932055,
+                  "samples": 102400
+                }
+              }
+            },
+            "earlier": {
+              "active": 0,
+              "external": {
+                "carried": {
+                  "pearson": -0.07884652995322626,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": -0.053706817551022544,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.09694569146247133,
+                  "samples": 102400
+                }
+              }
+            },
+            "native": {
+              "active": 3723,
+              "external": {
+                "carried": {
+                  "pearson": 0.39180164210549034,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.554151390510588,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.13128123841379058,
+                  "samples": 102400
+                }
+              }
+            },
+            "rounded": {
+              "active": 319,
+              "external": {
+                "carried": {
+                  "pearson": 0.34816381169523664,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4818876561703543,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.11232000606312934,
+                  "samples": 102400
+                }
+              }
+            }
+          }
+        },
+        "common": {
+          "available": 147456,
+          "core": 102400,
+          "denominator": 147456,
+          "same_model": {
+            "pearson": 0.8947679021019707,
+            "samples": 102400
+          },
+          "values": {
+            "archive": {
+              "active": 316,
+              "external": {
+                "carried": {
+                  "pearson": 0.34808769482384905,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.48175292828889216,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.11236832023857322,
+                  "samples": 102400
+                }
+              }
+            },
+            "delivered": {
+              "active": 3723,
+              "external": {
+                "carried": {
+                  "pearson": 0.3918015980142608,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.5541513453270122,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.13128126670932055,
+                  "samples": 102400
+                }
+              }
+            },
+            "earlier": {
+              "active": 0,
+              "external": {
+                "carried": {
+                  "pearson": -0.07884652995322626,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": -0.053706817551022544,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.09694569146247133,
+                  "samples": 102400
+                }
+              }
+            },
+            "native": {
+              "active": 3723,
+              "external": {
+                "carried": {
+                  "pearson": 0.39180164210549034,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.554151390510588,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.13128123841379058,
+                  "samples": 102400
+                }
+              }
+            },
+            "rounded": {
+              "active": 319,
+              "external": {
+                "carried": {
+                  "pearson": 0.34816381169523664,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4818876561703543,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.11232000606312934,
+                  "samples": 102400
+                }
+              }
+            }
+          }
+        },
+        "conservative": {
+          "available": 146743,
+          "core": 102400,
+          "denominator": 147456,
+          "same_model": {
+            "pearson": 0.8947679021019707,
+            "samples": 102400
+          },
+          "values": {
+            "archive": {
+              "active": 316,
+              "external": {
+                "carried": {
+                  "pearson": 0.34808769482384905,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.48175292828889216,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.11236832023857322,
+                  "samples": 102400
+                }
+              }
+            },
+            "delivered": {
+              "active": 3723,
+              "external": {
+                "carried": {
+                  "pearson": 0.3918015980142608,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.5541513453270122,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.13128126670932055,
+                  "samples": 102400
+                }
+              }
+            },
+            "earlier": {
+              "active": 0,
+              "external": {
+                "carried": {
+                  "pearson": -0.07884652995322626,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": -0.053706817551022544,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.09694569146247133,
+                  "samples": 102400
+                }
+              }
+            },
+            "native": {
+              "active": 3723,
+              "external": {
+                "carried": {
+                  "pearson": 0.39180164210549034,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.554151390510588,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.13128123841379058,
+                  "samples": 102400
+                }
+              }
+            },
+            "rounded": {
+              "active": 319,
+              "external": {
+                "carried": {
+                  "pearson": 0.34816381169523664,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4818876561703543,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.11232000606312934,
+                  "samples": 102400
+                }
+              }
+            }
+          }
+        },
+        "full": {
+          "available": 147456,
+          "core": 102400,
+          "denominator": 147456,
+          "same_model": {
+            "pearson": 0.8947679021019707,
+            "samples": 102400
+          },
+          "values": {
+            "archive": {
+              "active": 316,
+              "external": {
+                "carried": {
+                  "pearson": 0.34808769482384905,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.48175292828889216,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.11236832023857322,
+                  "samples": 102400
+                }
+              }
+            },
+            "delivered": {
+              "active": 3723,
+              "external": {
+                "carried": {
+                  "pearson": 0.3918015980142608,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.5541513453270122,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.13128126670932055,
+                  "samples": 102400
+                }
+              }
+            },
+            "earlier": {
+              "active": 0,
+              "external": {
+                "carried": {
+                  "pearson": -0.07884652995322626,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": -0.053706817551022544,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.09694569146247133,
+                  "samples": 102400
+                }
+              }
+            },
+            "native": {
+              "active": 3723,
+              "external": {
+                "carried": {
+                  "pearson": 0.39180164210549034,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.554151390510588,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.13128123841379058,
+                  "samples": 102400
+                }
+              }
+            },
+            "rounded": {
+              "active": 319,
+              "external": {
+                "carried": {
+                  "pearson": 0.34816381169523664,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4818876561703543,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.11232000606312934,
+                  "samples": 102400
+                }
+              }
+            }
+          }
+        }
+      },
+      "precision": {
+        "different": 12416,
+        "maximum": 0.003384113311767578,
+        "mean": 2.6929083408807248e-05,
+        "switches": 3
+      },
+      "tiles_failing_strict": [
+        [
+          6016,
+          7936
+        ]
+      ],
+      "windows": {
+        "archive": 0,
+        "native": 0,
+        "padded_archive": 1,
+        "stencil": 0
+      }
+    },
+    {
+      "alternative": {
+        "different": 130932,
+        "maximum": 0.6899438053369522,
+        "mean": 0.05642141213896442,
+        "switches": 10561
+      },
+      "diagnostics": {
+        "activity": 36779,
+        "changed": 96,
+        "context": 147336,
+        "decision_pixels_changed": 0,
+        "exact": false,
+        "maximum": 0.00024515390396118164,
+        "mean": 1.0775587118890446e-07,
+        "official_sha256": "79a67a945e8f95593e7b46c3bce60e3d70405a637cae8c787f22c041e33678d1",
+        "support": 147456
+      },
+      "difference": {
+        "different": 130938,
+        "maximum": 0.6899968832731247,
+        "mean": 0.05640401846696679,
+        "switches": 10556
+      },
+      "draw": 2,
+      "hashes": {
+        "archive": "2b024fcfe8ea0f6b065959ba55abadd853bd412afb40c2f089427b2dc51aa164",
+        "delivered": "79a67a945e8f95593e7b46c3bce60e3d70405a637cae8c787f22c041e33678d1",
+        "earlier": "38f169300f2a946bcba459832015b07714d7b6c78b1b667a11cd2fbacf0403de",
+        "native": "80b75065f7793b367e9f8422b31c17fee18ed623f6257f03e9d9355c83af1ddc",
+        "rounded": "8c432e68a54cd9ea0add78a33d8ff67888a15f28f4c0848c8234254911a91f55"
+      },
+      "origin": [
+        1800,
+        1360
+      ],
+      "panels": {
+        "basic": {
+          "available": 147456,
+          "core": 102400,
+          "denominator": 147456,
+          "same_model": {
+            "pearson": 0.9204229696051913,
+            "samples": 102400
+          },
+          "values": {
+            "archive": {
+              "active": 26575,
+              "external": {
+                "carried": {
+                  "pearson": 0.45368820512599844,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4169694729983641,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34817449851180415,
+                  "samples": 102400
+                }
+              }
+            },
+            "delivered": {
+              "active": 36779,
+              "external": {
+                "carried": {
+                  "pearson": 0.4793844758720131,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4199272768587034,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34046865515758085,
+                  "samples": 102400
+                }
+              }
+            },
+            "earlier": {
+              "active": 0,
+              "external": {
+                "carried": {
+                  "pearson": -0.47731142724116943,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": -0.4962992393725808,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.5424799870384693,
+                  "samples": 102400
+                }
+              }
+            },
+            "native": {
+              "active": 36779,
+              "external": {
+                "carried": {
+                  "pearson": 0.47938445333276186,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.41992724883404464,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34046862500117603,
+                  "samples": 102400
+                }
+              }
+            },
+            "rounded": {
+              "active": 26570,
+              "external": {
+                "carried": {
+                  "pearson": 0.4536728893263758,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.416983831044946,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.3482225434130199,
+                  "samples": 102400
+                }
+              }
+            }
+          }
+        },
+        "common": {
+          "available": 147336,
+          "core": 102400,
+          "denominator": 147456,
+          "same_model": {
+            "pearson": 0.9204229696051913,
+            "samples": 102400
+          },
+          "values": {
+            "archive": {
+              "active": 26575,
+              "external": {
+                "carried": {
+                  "pearson": 0.45368820512599844,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4169694729983641,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34817449851180415,
+                  "samples": 102400
+                }
+              }
+            },
+            "delivered": {
+              "active": 36779,
+              "external": {
+                "carried": {
+                  "pearson": 0.4793844758720131,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4199272768587034,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34046865515758085,
+                  "samples": 102400
+                }
+              }
+            },
+            "earlier": {
+              "active": 0,
+              "external": {
+                "carried": {
+                  "pearson": -0.47731142724116943,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": -0.4962992393725808,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.5424799870384693,
+                  "samples": 102400
+                }
+              }
+            },
+            "native": {
+              "active": 36779,
+              "external": {
+                "carried": {
+                  "pearson": 0.47938445333276186,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.41992724883404464,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34046862500117603,
+                  "samples": 102400
+                }
+              }
+            },
+            "rounded": {
+              "active": 26570,
+              "external": {
+                "carried": {
+                  "pearson": 0.4536728893263758,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.416983831044946,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.3482225434130199,
+                  "samples": 102400
+                }
+              }
+            }
+          }
+        },
+        "conservative": {
+          "available": 146946,
+          "core": 102400,
+          "denominator": 147456,
+          "same_model": {
+            "pearson": 0.9204229696051913,
+            "samples": 102400
+          },
+          "values": {
+            "archive": {
+              "active": 26575,
+              "external": {
+                "carried": {
+                  "pearson": 0.45368820512599844,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4169694729983641,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34817449851180415,
+                  "samples": 102400
+                }
+              }
+            },
+            "delivered": {
+              "active": 36779,
+              "external": {
+                "carried": {
+                  "pearson": 0.4793844758720131,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4199272768587034,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34046865515758085,
+                  "samples": 102400
+                }
+              }
+            },
+            "earlier": {
+              "active": 0,
+              "external": {
+                "carried": {
+                  "pearson": -0.47731142724116943,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": -0.4962992393725808,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.5424799870384693,
+                  "samples": 102400
+                }
+              }
+            },
+            "native": {
+              "active": 36779,
+              "external": {
+                "carried": {
+                  "pearson": 0.47938445333276186,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.41992724883404464,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34046862500117603,
+                  "samples": 102400
+                }
+              }
+            },
+            "rounded": {
+              "active": 26570,
+              "external": {
+                "carried": {
+                  "pearson": 0.4536728893263758,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.416983831044946,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.3482225434130199,
+                  "samples": 102400
+                }
+              }
+            }
+          }
+        },
+        "full": {
+          "available": 147456,
+          "core": 102400,
+          "denominator": 147456,
+          "same_model": {
+            "pearson": 0.9204229696051913,
+            "samples": 102400
+          },
+          "values": {
+            "archive": {
+              "active": 26575,
+              "external": {
+                "carried": {
+                  "pearson": 0.45368820512599844,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4169694729983641,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34817449851180415,
+                  "samples": 102400
+                }
+              }
+            },
+            "delivered": {
+              "active": 36779,
+              "external": {
+                "carried": {
+                  "pearson": 0.4793844758720131,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.4199272768587034,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34046865515758085,
+                  "samples": 102400
+                }
+              }
+            },
+            "earlier": {
+              "active": 0,
+              "external": {
+                "carried": {
+                  "pearson": -0.47731142724116943,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": -0.4962992393725808,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": -0.5424799870384693,
+                  "samples": 102400
+                }
+              }
+            },
+            "native": {
+              "active": 36779,
+              "external": {
+                "carried": {
+                  "pearson": 0.47938445333276186,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.41992724883404464,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.34046862500117603,
+                  "samples": 102400
+                }
+              }
+            },
+            "rounded": {
+              "active": 26570,
+              "external": {
+                "carried": {
+                  "pearson": 0.4536728893263758,
+                  "samples": 102400
+                },
+                "older": {
+                  "pearson": 0.416983831044946,
+                  "samples": 102400
+                },
+                "same": {
+                  "pearson": 0.3482225434130199,
+                  "samples": 102400
+                }
+              }
+            }
+          }
+        }
+      },
+      "precision": {
+        "different": 40082,
+        "maximum": 0.0039023160934448242,
+        "mean": 0.00011712356935176003,
+        "switches": 23
+      },
+      "tiles_failing_strict": [
+        [
+          8192,
+          6784
+        ],
+        [
+          8320,
+          6784
+        ],
+        [
+          8448,
+          6784
+        ]
+      ],
+      "windows": {
+        "archive": 1,
+        "native": 1,
+        "padded_archive": 3,
+        "stencil": 1
+      }
+    }
+  ],
+  "replay_inputs": "3e4fa93c79231e9a3885acf3b415130190b1573ac20e739910ba290a0a1f157e",
+  "rounded_inputs": "4d9eb1842ea3eedc96ac39a7d4cc80134c181e459b96de1415b81a750faf1d16",
+  "segment": "20260225160055"
+}

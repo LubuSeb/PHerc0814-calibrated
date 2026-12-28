@@ -1,0 +1,63 @@
+{
+  "parity": {
+    "20260225160055": {
+      "received": {
+        "file-win-1": {
+          "fields": 31,
+          "coordinates": 8,
+          "paired": 294912
+        },
+        "file-linux-1": {
+          "fields": 31,
+          "coordinates": 8,
+          "paired": 294912
+        }
+      },
+      "coordinates": [
+        4225,
+        4
+      ],
+      "segment": "20260225160055"
+    },
+    "20260226123353": {
+      "received": {
+        "file-win-1": {
+          "fields": 31,
+          "coordinates": 8,
+          "paired": 294912
+        },
+        "file-linux-1": {
+          "fields": 31,
+          "coordinates": 8,
+          "paired": 294912
+        }
+      },
+      "coordinates": [
+        4225,
+        4
+      ],
+      "segment": "20260226123353"
+    }
+  },
+  "failures": {
+    "duplicate": "ValueError Repeated channel reader28_prob",
+    "other_segment": "ValueError Expected an included surface and a complete Reader output",
+    "mode": "ValueError Misregistered Reader input",
+    "direction": "ValueError Check phase and model in",
+    "positive_axis": "ValueError Misregistered Reader input",
+    "input_center_index": "ValueError Check phase and model in",
+    "stack_center_index": "ValueError Check phase and model in",
+    "input_center_offset_um": "ValueError Check phase and model in",
+    "zero_based_mesh": "ValueError Misregistered Reader input",
+    "layers": "ValueError Misregistered Reader input",
+    "volume": "ValueError Check phase and model in",
+    "planes": "ValueError Check phase and model in",
+    "window": "ValueError Misregistered Reader input",
+    "model": "ValueError Misregistered Reader input",
+    "revision": "ValueError Misregistered Reader input",
+    "nominal_pitch_um": "ValueError Check phase and model in",
+    "wrong-phase-file": "ValueError Changed raster",
+    "two swapped mask pixels and recalculated file hashes": "ValueError Wrong registered support"
+  },
+  "program": "2c05f020db7deb99f3a098f7910eb48599f69cf723faed3668814ec3141e9966"
+}

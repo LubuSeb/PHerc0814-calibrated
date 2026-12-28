@@ -1,0 +1,12 @@
+{
+  "segment": "20260225160055",
+  "example": "f7812a454c723a5fb3a356672e107d90d46d2039309677e52ddc96db53eddddd",
+  "full": "93db347336f890f7dcb9c596b975471a5262ac76f5277a141c866348e31e11a6",
+  "planes": [
+    23,
+    85
+  ],
+  "normal": "flipped",
+  "interpolation": "linear",
+  "volume": "PHerc0814/volumes/20260309142202-2.399um-0.2m-78keV-masked.zarr/"
+}

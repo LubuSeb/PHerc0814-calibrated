@@ -1,0 +1,94 @@
+{
+  "from_segment": "20250928235954",
+  "to_segment": "20260226000000-46527_2um_try2",
+  "publication": "20260918",
+  "scan": "20260309142202",
+  "protocol_sha256": "7f7320b580d3ddf8ed1be16f1717c5ee69bafc8ae4321c6a77405eb00738d0c1",
+  "indices_sha256": "84b36251c405139df0d6429f02748e557d926849a2435cd7035a3ac46f8e9111",
+  "geometry_input_sha256": "b1670f7a99e15d4a687114485e785c34c8d338fe3b3518b80114bf2ca31c1350",
+  "transferred_sha256": "2a88c6300dfe67abee11dadf244c364f890b8d97946bfe769b45400420621e22",
+  "masks": [
+    "inklabels",
+    "supervision",
+    "validation"
+  ],
+  "native_shape": [
+    8520,
+    13820
+  ],
+  "nearest": "floor(20 * target mesh row and column)",
+  "groups": {
+    "primary_held": {
+      "positions": 128,
+      "parents": 2,
+      "regions": 1,
+      "active": 0,
+      "ink": 0,
+      "background": 0
+    },
+    "primary_all": {
+      "positions": 433,
+      "parents": 8,
+      "regions": 4,
+      "active": 0,
+      "ink": 0,
+      "background": 0
+    },
+    "primary_ultra_all": {
+      "positions": 84,
+      "parents": 6,
+      "regions": 3,
+      "active": 0,
+      "ink": 0,
+      "background": 0
+    },
+    "primary_held_ultra": {
+      "positions": 48,
+      "parents": 2,
+      "regions": 1,
+      "active": 0,
+      "ink": 0,
+      "background": 0
+    },
+    "exploratory_held": {
+      "positions": 3336,
+      "parents": 67,
+      "regions": 4,
+      "active": 0,
+      "ink": 0,
+      "background": 0
+    },
+    "exploratory_all": {
+      "positions": 14703,
+      "parents": 255,
+      "regions": 9,
+      "active": 0,
+      "ink": 0,
+      "background": 0
+    },
+    "secondary_only_held": {
+      "positions": 3208,
+      "parents": 65,
+      "regions": 4,
+      "active": 0,
+      "ink": 0,
+      "background": 0
+    },
+    "secondary_only": {
+      "positions": 14270,
+      "parents": 247,
+      "regions": 9,
+      "active": 0,
+      "ink": 0,
+      "background": 0
+    }
+  },
+  "distinct_chunks_per_role": 23,
+  "mask_values": 44109,
+  "all_fill": true,
+  "independent_readers": [
+    "Zarr Python 3.5.0",
+    "shard index and CRC32C"
+  ],
+  "note": "All sampled positions were outside supervision. No positive or negative observations. Transfer between charts does not provide a test of ink accuracy here."
+}

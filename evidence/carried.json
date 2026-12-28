@@ -1,0 +1,93 @@
+{
+  "charts": {
+    "20250928235954": {
+      "live": 13235,
+      "max_roundtrip_voxels": 0.00024334848330909153,
+      "scale": [
+        0.049999999999999996,
+        0.049999999999999996
+      ],
+      "shape": [
+        117,
+        174
+      ],
+      "support": "0d27f8198f9cc87c0e133b1dd2b582aaa6314a4161e282452493e600e86b0811",
+      "xyz": "1d1ebfde3dad7aa25a082363ff2fede79afd48399aa71c3736d0e6a0833301b3"
+    },
+    "20260225160055": {
+      "live": 8891,
+      "max_roundtrip_voxels": 0.00024347407634195406,
+      "scale": [
+        0.049999999999999996,
+        0.049999999999999996
+      ],
+      "shape": [
+        128,
+        127
+      ],
+      "support": "195416e455204f1a5e4899003090e57ec18b9bf64276ebbec5c51fdbb619f670",
+      "xyz": "0accd5b6572f9e950eebba2760033a434114163b2b9e13ec47874db4074f6160"
+    },
+    "20260226110425": {
+      "live": 13206,
+      "max_roundtrip_voxels": 0.00024336613751074765,
+      "scale": [
+        0.049999999999999996,
+        0.049999999999999996
+      ],
+      "shape": [
+        115,
+        186
+      ],
+      "support": "ee5c940da087c700aae8444453d484d740b57af39f2cf5920d0b3a7fcf087ca4",
+      "xyz": "02beaf407b0fab1f1eeeaf94b6303815020bcf20302f6616d0e5aa1012679bac"
+    },
+    "20260226113324": {
+      "live": 13634,
+      "max_roundtrip_voxels": 0.00024295393905049423,
+      "scale": [
+        0.049999999999999996,
+        0.049999999999999996
+      ],
+      "shape": [
+        116,
+        192
+      ],
+      "support": "420c3a72e3718c8b202251578a4bca7c2807047d69b79960c32dce9900fa804e",
+      "xyz": "fdbf9615e859dfd10dfe197f5b5cc435d7f6aad5a15abef19367a0965368a47e"
+    },
+    "20260226121302": {
+      "live": 13742,
+      "max_roundtrip_voxels": 0.0002434361877021729,
+      "scale": [
+        0.049999999999999996,
+        0.049999999999999996
+      ],
+      "shape": [
+        118,
+        192
+      ],
+      "support": "007000c81f35a4d74c8cda15423327b37f8714cec2ec6cafe396c359eaea454a",
+      "xyz": "c0696f0e3f8ce6208c716912de4181364b960d8c565d48dc6a1244de4e580880"
+    },
+    "20260226123353": {
+      "live": 13711,
+      "max_roundtrip_voxels": 0.00012200609353385516,
+      "scale": [
+        0.049999999999999996,
+        0.049999999999999996
+      ],
+      "shape": [
+        91,
+        217
+      ],
+      "support": "dfe3e10e5f549a2ce88bd30e4f715052c7ab372dfa68ab36d0c9b56e471cb0f6",
+      "xyz": "fbffba78e0c7acf8fb16558d94137c47761686c4e6a1b6a6c05affdf5fde4f13"
+    }
+  },
+  "command_sha256": "96f525ef121a49bc4dc3844d30feeb0cec0df7857baeb5ec83750588a7eabb65",
+  "revision": "905cedad15d5da4b8fe1e33d23d266efceb9abbb",
+  "source": "20250804134230-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "target": "20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "64f9cc99884c171c778d6afa5a4a177438a1d848896d984a5b3513097075fd85"
+}

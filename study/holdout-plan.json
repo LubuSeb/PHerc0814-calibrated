@@ -1,0 +1,162 @@
+{
+  "utc": "2026-12-26T21:43:26.980560+00:00",
+  "sites": "c4fb461bc3f1a474f5002b70727cce91eeb1a19439b254fb873a6c52dabe26e8",
+  "blocks": "97f18d8e7f32c4b063ad318af5c3b8d1155938e090711531a65dd9fd0bd2384d",
+  "source": "074bc386227f60c38598c0b383bb054c07076515e5db77b3f734c6c47227d2b9",
+  "status": "Fixed before any target intensities for these locations. All archive and fine CT data exist from previously pinned campaigns. No recipient values, extrema, scores, model predictions or appearance entered site selection. The five source charts and the protocol have been studied elsewhere.",
+  "study": "PHerc0814. Does detail above both old Nyquist squares from a fresh native 2.399 micrometer render recur in a separate acquisition after one local XY alignment derived only from old and external data?",
+  "prior": "Nominal alignment did not demonstrate an average advantage on eight fields. A separate collar fit on those fields favored the fresh render over cubic in seven. The less restrictive missing-data check applies only to those earlier pilot results.",
+  "cases": {
+    "20260225160055": [
+      "20260225160055-h1",
+      "20260225160055-h2",
+      "20260225160055-h3"
+    ],
+    "20260226110425": [
+      "20260226110425-h1",
+      "20260226110425-h2",
+      "20260226110425-h3"
+    ],
+    "20260226113324": [
+      "20260226113324-h1",
+      "20260226113324-h2",
+      "20260226113324-h3"
+    ],
+    "20260226121302": [
+      "20260226121302-h1",
+      "20260226121302-h2",
+      "20260226121302-h3"
+    ],
+    "20250928235954": [
+      "20250928235954-h1",
+      "20250928235954-h2",
+      "20250928235954-h3"
+    ]
+  },
+  "blocks_by_case": {
+    "20260225160055-h1": [
+      76,
+      65,
+      6
+    ],
+    "20260226110425-h1": [
+      53,
+      46,
+      4
+    ],
+    "20260226113324-h1": [
+      67,
+      59,
+      4
+    ],
+    "20260226121302-h1": [
+      62,
+      48,
+      9
+    ],
+    "20250928235954-h1": [
+      65,
+      57,
+      9
+    ],
+    "20260226110425-h2": [
+      63,
+      54,
+      9
+    ],
+    "20260226113324-h2": [
+      60,
+      59,
+      9
+    ],
+    "20260226121302-h2": [
+      75,
+      62,
+      6
+    ],
+    "20250928235954-h2": [
+      71,
+      61,
+      9
+    ],
+    "20260225160055-h2": [
+      63,
+      49,
+      6
+    ],
+    "20260226110425-h3": [
+      71,
+      53,
+      6
+    ],
+    "20260226121302-h3": [
+      52,
+      54,
+      6
+    ],
+    "20260226113324-h3": [
+      68,
+      61,
+      6
+    ],
+    "20250928235954-h3": [
+      59,
+      52,
+      6
+    ],
+    "20260225160055-h3": [
+      66,
+      59,
+      6
+    ]
+  },
+  "shared_archive_containers": [
+    {
+      "first": "20260226113324-1",
+      "next": "20260226113324-h2",
+      "gap_yx": [
+        -6.0,
+        94.0
+      ],
+      "distinct_region_same_container": [
+        "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/8/3",
+        "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/9/3"
+      ]
+    },
+    {
+      "first": "20250928235954-1",
+      "next": "20250928235954-h2",
+      "gap_yx": [
+        34.0,
+        34.0
+      ],
+      "distinct_region_same_container": [
+        "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/15/3"
+      ]
+    }
+  ],
+  "selection": "Three complete 640 squares per chart, no substitution. Require a disjoint set of trilinear CT blocks on each acquisition versus one another and the earlier matched development study including ten fields, first high illustration and eight fine crops and demos. Exclude centers within 1.5 mm of the broad views on the 2.399 chart. The target blocks must be listed on S3. Geometry masks and spread ranking are frozen. Other uses of these charts may cover some of the fine source positions. For two cases, published historical surface containers also contain other, disjoint slices tested earlier. The actual interpolation neighborhoods including halos are disjoint. Spatially separated examples do not imply independence by chart, specimen or scanner.",
+  "inputs": "All selected blocks must exist and match their registration and hashes. If any target block is unavailable, state that the full criterion was not met. Verify the one-plane Villa run against raw trilinear CT within a single gray level and cross-check against the full 109 stack when available. Stop on coordinate, sign or source mismatch. A degenerate field with undefined primary agreement invalidates the complete criterion. Do not select or exclude fields by visual appearance, edge response, agreement or fitted shift.",
+  "measurements": "Retain signed real cosine similarity of the concatenated real and imaginary Hann-windowed demeaned 64-square orthonormal spectra. Frequencies with max(abs(fx),abs(fy)) at least 12/64 and radial magnitude up to .29 per chart pixel. Report separate view, archive and residual components. No absolute phase or magnitude-only optimization.",
+  "fit": "Fit only the archive cubic enlargement and target L1 raw trilinear sample. Frozen collar_fit on 28 outer 64 squares in the 2/64 to .10 low band, integer [-4,4]^2 and one shift per field. Save all shifts and their provenance before center scoring. Compare on the central [128,512) square, 36 tiles. No later search or method choice on these centers. Site weighting is equal.",
+  "primary": "For each site compute agreement of new V with matched external T minus agreement of historic A (cubic with old half-level quantization allowance) with the same T. Show uncorrected and with fitted shift. Also report raw agreement V, V residual out of the span of five controls, and improvement of matched over nominal and mismatched shifts.",
+  "criterion": "Require all fifteen. Fitted V minus cubic >0 overall, at >=11 individual sites and in >=4 of 5 chart means, positive after dropping any chart and any one field. Mean V signed agreement must be positive, exceed the mean square-band leakage bound, and exceed every large (>=8 pixel) mean control. Mean extra signed contribution beyond the archived span must be positive after dropping any chart. Mean V minus cubic must beat the nominal fit and average unmatched shifts of the same and other charts, and stay positive in midpoint, axes removed, 32 stride and coordinate-projection checks. No p-values or claim of improved ink. If checks disagree report all failures.",
+  "sensitivity": "Same fit for V, archive and alternatives. Twenty preexisting offsets around fitted and nominal for each field. Include archive vs direct ideal old lattice, five-predictor projection norm, highest tile energy and omit top tile (largest fraction of summed normalized V and T energies), median per-tile normalized effect, and 121 half-overlapping windows at stride 32 on the same center only. Each site still counts once. Use fixed shifts from all other sites. Check target XYZ stencil intersections. Guard saturated or zero samples with 4-pixel dilation of the existing flags plus extreme values of either half slab on both fitted and nominal primary positions. Show counts even if none clean.",
+  "geometry": "On each fitted tile project out the real spectral span of the three 2.399 surface coordinates and three external shifted surface coordinates (same taper, band, demeaning and relative singular value tolerance 1e-8), then pool and normalize residuals for both methods and target. This checks repeatable contrast induced by mapping locally affine volumes over shared chart geometry. It cannot remove all registration dependence or scanner artifacts.",
+  "limits": "A single specimen and a single pair of scans. Uses the public registration and related meshes. No physical registration, optical, text or detection claims. Fine-scale chart contrast can originate in warp, interpolation and texture as well as tissue. Retain all nominal and prior negative results.",
+  "old": "b51084a06797dad0e336793db142f3faebe0f28f8856c1767633e30ff5086687",
+  "development": "7c102e758b4ade398c7fc1cd9189b91380101cd546cdb2a9674fb579bf908454",
+  "code": {
+    "choose_reserved.py": "f8ccbe83aaba9799f2bdc4e1ce137adf82b0f957d6c4c6ed50a2cb8d40e3c1aa",
+    "eligible.py": "114b6485e31f514ffed50ecaf364a5d4c9e67bf559e71b6ef72d5416b369d6b8",
+    "choose.py": "614cd89f9848d9f9528a26b1d496b6ff49dee090d8042dd09edc1b163fad9a7e",
+    "outside.py": "b847f070e9d62b8fdfea86cafc81223e972035071fa8922d466293422e99ceb8",
+    "outside_blocks.py": "df7c02931640964ca94b905255de55732cc8e765aa492440ce7a9007fd69043a",
+    "collar_fit.py": "d96d13bd7ab659873f055dc72f7a22f702b4629488f40fa70bbb2823d75bc775",
+    "collar_score.py": "56bdd4313bbb1f1fa45608f2fd537a6ffe0ffd6f9623f857650f351817fd122c",
+    "spectral_available.py": "25132f7a213cb9efe24d5ef9d01e962f058e29ed6ee7ed82f6c5a7e21fca0676",
+    "pair_inputs.py": "c0df2405178039af99e69dab24bf6000bdcb2c07f03bde80582a36b48ed51f76",
+    "pair_available.py": "5d4b73d2b7c37cacb71d4ecf14cdb486e67908bb5fd1cedbbb203a871e324030",
+    "reserve_lock.py": "78ff83d0ab37bd873985235a478bb9b98b0842700314d0fce0e3f90a370455e7"
+  }
+}

@@ -1,0 +1,3 @@
+# Keep the released bytes intact on every platform. Several data, source
+# and reference checks intentionally bind exact file bytes.
+* -text

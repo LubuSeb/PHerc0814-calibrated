@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two acquisitions · 24 published sites · PHerc0814</title>
+<link rel="icon" href="data:,">
+<style>__STYLE__</style>
+</head><body>
+<header><div class="brand"><svg width="37" height="32" viewBox="0 0 42 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 14C12 13 14 2 24 6S33 9 40 6M2 21C12 20 14 9 24 13S33 16 40 13M2 28C12 27 14 16 24 20S33 23 40 20"/><path stroke="#b94d2f" d="M19 2l5 31"/></g></svg>PHerc0814</div><div class="counter">20260225160055<span> · </span><b>March &amp; May 2026</b></div></header>
+<main>
+<section class="intro">
+  <div><h1>Does the fine texture recur?</h1>
+    <p>Compare two ways of sampling the March scan against a separate May acquisition.</p></div>
+  <div class="options">
+    <div><span>Starting point</span><div class="choice" role="group" aria-label="Starting point"><button id="fromOld" aria-pressed="true">Image pixel</button><button id="fromPaper" aria-pressed="false">Published fraction</button></div></div>
+    <div><span>May reference</span><div class="choice" role="group" aria-label="Alignment of the May reference"><button id="zero" aria-pressed="false">Original position</button><button id="fitted" aria-pressed="true">Perimeter fit</button></div></div>
+  </div>
+</section>
+<section class="overview" aria-label="Texture checks on published sites">
+  <div class="readings"><div class="small">Fresh closer at separated sites</div>
+    <div class="metric" id="wins"></div><p class="meta" id="means"></p>
+    <p class="meta" id="separate"></p></div>
+  <div class="distribution">
+    <div class="line"><strong>Change in agreement</strong><span class="legend"><i></i>Fresh closer<i></i>Archive closer</span></div>
+    <div id="chart" role="group" aria-label="Choose from 24 sites in published order"></div>
+    <div class="line micro"><span>Choose a site. Dark bars mark the 13 separated sites.</span><button id="loss">Inspect a loss</button></div>
+  </div>
+</section>
+<section class="display" aria-label="Details at one location">
+  <div class="toolbar">
+    <div class="controls"><div class="choice nav">
+      <button id="prev" aria-label="Previous site">←</button>
+      <select id="site" aria-label="Location"></select>
+      <button id="next" aria-label="Next site">→</button>
+    </div><span id="gain"></span></div>
+    <div class="controls"><div class="choice" role="group" aria-label="Signal">
+      <button id="raw" aria-pressed="true">CT</button><button id="band" aria-pressed="false">Fine detail</button>
+    </div><button id="zoom" aria-label="Zoom into the center" aria-pressed="false">2×</button></div>
+  </div>
+  <p id="error" role="alert" hidden></p>
+  <div class="frames" id="frames">
+    <figure><figcaption>Enlarged archive <small>March</small></figcaption><canvas width="384" height="384" aria-label="Cubic enlargement of the original center plane"></canvas><div class="detail">Agreement with May <b id="aScore"></b></div></figure>
+    <figure><figcaption>Fresh render <small>March</small></figcaption><canvas width="384" height="384" aria-label="Calibrated center plane from the original CT"></canvas><div class="detail">Agreement with May <b id="fScore"></b></div></figure>
+    <figure><figcaption>Second scan <small>May</small></figcaption><canvas width="384" height="384" aria-label="Independent scan sampled in the March chart"></canvas><div class="detail">Row, column shift <b id="shift"></b></div></figure>
+  </div>
+  <div class="caption"><div id="interpretation"></div><span id="status" role="status"></span></div>
+</section>
+<section class="marks">
+  <div class="anchor">
+    <h2>Follow this mark</h2>
+    <p id="notice"></p>
+    <div class="links"><a id="open" target="_blank" rel="noopener">Open full chart ↗</a><a id="locator" target="_blank" rel="noopener">Find original pixel ↗</a></div>
+  </div>
+  <div>
+    <p id="address" class="coords"></p><p id="ct"></p>
+    <pre id="command" tabindex="0"></pre>
+    <p class="meta">Run from the kit. The limit covers raw scanner blocks. Use a new output directory. Both companion HTML files belong beside this page.</p>
+  </div>
+</section>
+<details><summary>How the comparison works</summary>
+  <div class="explain">
+    <div><h3>Locations chosen elsewhere</h3><p>All 24 published locations for this surface come from a <a href="https://github.com/ChaseHendrick/Scrolls/blob/c1361e4224bd7749d63ba94d5155e055f5003763/docs/data/mesh-hypothesis/shift.json#L3421-L3465">separate registration study</a>. Each site starts at the nearest full-size March archive pixel. Use <b>Published fraction</b> to compare a second calculation that keeps the printed coordinates until the last step. That choice changes the outcome at site 19.</p><p>Some images overlap. The 13-site subset omits areas touching our earlier tests on this chart, then takes non-overlapping rectangles in source order. The subset is a sensitivity check. All locations are on one surface. The two starting points use the same site IDs. Site 04 has a rounding alternative on the original image, excluded from the counts.</p></div>
+    <div><h3>What the numbers mean</h3><p>We compare signed fine texture in a 384 × 384 center. Agreement ranges from −1 to +1. A longer teal bar means the fresh render agrees more closely with May. The orange bars show losses. Shifting May uses only the low-frequency border around the original archive image. The fit increases the win count on the image-pixel test, but lowers mean agreement. It can move a mark in the wrong direction. Switch to <b>Original position</b> to see the effect.</p><p>One pixel represents 2.399 µm on the March grid. May is interpolated from 2.258 µm data. This tests CT sampling. No characters or ink labels are identified.</p></div>
+  </div>
+</details>
+</main>
+<footer><span>PHerc0814 · March archive</span><div>G. Angelotti, S. Parsons, S. Johnson, E. R. Dal Prà, J. Rudolph, P. Tafforeau, A. Mirone, P. Henderson, H. Schilling, F. McDonald, D. Josey, Y. Nader, C. S. Parker and W. B. Seales. <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge — CT Scans of Herculaneum Papyri</a>. Vesuvius Challenge. <a href="https://scrollprize.org/data#licenses">Data terms</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified. Derived views compare archived and newly sampled data. <a href="https://github.com/ScrollPrize/villa/issues/3153">Original spacing report</a>.</div></footer>
+<script type="application/json" id="dataset">__DATA__</script>
+<script>__PROGRAM__</script></body></html>

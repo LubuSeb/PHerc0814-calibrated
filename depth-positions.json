@@ -1,0 +1,396 @@
+{
+  "historical_files": "5010423e283d03d5f07b86af801ee6180e55c10a74e6e448ff5ca0de36911d42",
+  "pilot_hash": "0cf964caf9a7701f1fe62aca553149c5ff7a42083d0a779183866be74b0bbf91",
+  "question": "How closely does March layer order match the historical stack at registered locations? Supplementary, after previous CT, model comparison and direction work. No inference about face, layer identity or physical exactness.",
+  "records": {
+    "20250928235954-match": {
+      "canvas": [
+        9132,
+        13581
+      ],
+      "id": "20250928235954",
+      "offset": [
+        0.37744140625,
+        0.279296875
+      ],
+      "old_ranges": [
+        [
+          529,
+          791
+        ],
+        [
+          689,
+          951
+        ]
+      ],
+      "origin": [
+        2064,
+        2688
+      ],
+      "prefix": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "f7395a37f5d17b7487ed2bc350395859ba28feb272c932df17c51974b8e8aa38",
+        "0/0/4/5": "14fe8f8a017ee3f546b65d0023814aacb64206676fc2f0da54c9e3be0210d388",
+        "0/0/4/6": "d4d27aaae07cd64b064ac2c2bd12bd0e5f44c72d34da6f6fd0fe8e1ea6ed7234",
+        "0/0/4/7": "7982fedd640327af7ffa4d9c4515be8821ef02e5595bec5005e6381fccf1e21c",
+        "0/0/5/5": "7963528d7b0ed0430cf244789badb96a9cc08106f09e2646d230fc0ae980be17",
+        "0/0/5/6": "fe8b5906ffe78f3ba6cdfd789c15df76d97e7d2c6ee0c6cb8ce41915efff9b2c",
+        "0/0/5/7": "40f7bcf437f687d1ba56919e0b606e5db159bfc98f71211a632abe8c78bc1b36",
+        "0/0/6/5": "d4ce38b680f2ad09f9e6bc6f8b8c5a887718b032186ef4fe702c0059fdc80e56",
+        "0/0/6/6": "9f9009be6a9db5f706ebd3850dde30e3fd7ce309c1d24d6ef59b0f37928f8624",
+        "0/0/6/7": "b45da41cd73ecd18ff59943de79e3b4fd68615b228c25bf240c8440ab1e00286"
+      },
+      "size": 1024,
+      "step": 0.012812432833015919
+    },
+    "20260225160055-example": {
+      "canvas": [
+        9990,
+        9912
+      ],
+      "id": "20260225160055",
+      "offset": [
+        0.64794921875,
+        0.62353515625
+      ],
+      "old_ranges": [
+        [
+          1804,
+          1902
+        ],
+        [
+          1378,
+          1476
+        ]
+      ],
+      "origin": [
+        7040,
+        5376
+      ],
+      "prefix": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "ec269afabe9ace562ae92a8b0c6925797067e17ad6501215bf611dcda23848e0",
+        "0/0/14/10": "85938d0782e37fc1b9bdd3eaa3bccc551eca01889f9c073d81a57a9ed4211b22",
+        "0/0/14/11": "7f86b730fe287d4c7f5f5c79920c98159a2f8cd13f3a39655a7857ec8fb0f13b"
+      },
+      "size": 384,
+      "step": 0.012812432833015919
+    },
+    "20260225160055-match": {
+      "canvas": [
+        9990,
+        9912
+      ],
+      "id": "20260225160055",
+      "offset": [
+        0.64794921875,
+        0.62353515625
+      ],
+      "old_ranges": [
+        [
+          709,
+          971
+        ],
+        [
+          1969,
+          2231
+        ]
+      ],
+      "origin": [
+        2766,
+        7683
+      ],
+      "prefix": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "ec269afabe9ace562ae92a8b0c6925797067e17ad6501215bf611dcda23848e0",
+        "0/0/5/15": "4abe654310fe3dc11736b6e93155ded30f84545ffca51f1e2f1371ceeaf8ff82",
+        "0/0/5/16": "5f57eb8452090feb85e370949f9a4bd0f94532f15e9c4da0e9a21bc8bd445386",
+        "0/0/5/17": "fd376fc3ae6fb44f1a553f2a559b6e9e57abb8bbe1f4b9f033efd6ea446bb346",
+        "0/0/6/15": "1f681e3c19068793b0283fab56c69c9deb71a65df5e4c490868afb4962e2cd80",
+        "0/0/6/16": "9b22a2987abab8f9ad5f99d5321287317989647d2fa24cd4178feeb242cc9406",
+        "0/0/6/17": "5355a97f1f3a9efeb2528ad115c4024f40aa7fa18622d59395ada61e5e403eb5",
+        "0/0/7/15": "62d0904657e3f275c06625722c999198c2c778dee72de456365d086961533f0d",
+        "0/0/7/16": "46f81bc0144baad87f9520b596fa18e120478fc311ef0970dbb4dbcee3436679",
+        "0/0/7/17": "b82c7c91b6002a516773311a93dec364fe8ee6d24e102e1c1dfec46f18153e00"
+      },
+      "size": 1024,
+      "step": 0.012812432833015919
+    },
+    "20260225160055-uncovered": {
+      "canvas": [
+        9990,
+        9912
+      ],
+      "id": "20260225160055",
+      "offset": [
+        0.64794921875,
+        0.62353515625
+      ],
+      "old_ranges": [
+        [
+          889,
+          1151
+        ],
+        [
+          1969,
+          2231
+        ]
+      ],
+      "origin": [
+        3468,
+        7683
+      ],
+      "prefix": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "ec269afabe9ace562ae92a8b0c6925797067e17ad6501215bf611dcda23848e0",
+        "0/0/6/15": "1f681e3c19068793b0283fab56c69c9deb71a65df5e4c490868afb4962e2cd80",
+        "0/0/6/16": "9b22a2987abab8f9ad5f99d5321287317989647d2fa24cd4178feeb242cc9406",
+        "0/0/6/17": "5355a97f1f3a9efeb2528ad115c4024f40aa7fa18622d59395ada61e5e403eb5",
+        "0/0/7/15": "62d0904657e3f275c06625722c999198c2c778dee72de456365d086961533f0d",
+        "0/0/7/16": "46f81bc0144baad87f9520b596fa18e120478fc311ef0970dbb4dbcee3436679",
+        "0/0/7/17": "b82c7c91b6002a516773311a93dec364fe8ee6d24e102e1c1dfec46f18153e00",
+        "0/0/8/15": "bd4957931012fef65bd8f5df9dac9569a9757627f3a1f1cc63dd23580f867d2a",
+        "0/0/8/16": "af3084a1716976f53e6c74daacb0e5eb9da9daa550b8fae8d80cab700e6ff06b",
+        "0/0/8/17": "f037efc5ee85f4abb523b22baa0243b8cab6927b2fb6d527f1caf709d5afcdf6"
+      },
+      "size": 1024,
+      "step": 0.012812432833015919
+    },
+    "20260226110425-match": {
+      "canvas": [
+        8976,
+        14517
+      ],
+      "id": "20260226110425",
+      "offset": [
+        0.32861328125,
+        0.57470703125
+      ],
+      "old_ranges": [
+        [
+          1189,
+          1451
+        ],
+        [
+          1849,
+          2111
+        ]
+      ],
+      "origin": [
+        4639,
+        7215
+      ],
+      "prefix": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "9e4689caef9fdb701bc58783c443512eb80547b4989a109fabfae9d996e8107a",
+        "0/0/10/14": "05e18c555dc32066c9f0c3d7cf1b57104ee9528c335413acdfc01b7cfe1023fb",
+        "0/0/10/15": "fdf1a859420d06c00f460707251a17393faafbef18eead9650b0a3f6b0a6c17c",
+        "0/0/10/16": "54aef4b9f2a1aadf69285aa3500349e5607a694fe4e3f51200cba767969a09f3",
+        "0/0/11/14": "53cae0b69bce735cd7282b6b3f284196fa8cdc227a28cf6736431d88ebeb8ded",
+        "0/0/11/15": "30e3ed45407f560deeb146883cb912db9f6e80b99a52a3f90fcdb33b5f50b8f1",
+        "0/0/11/16": "355e4e5cb08450c321a6ebb6fad4b2ff7e3c308f57fa8f772ee9763fc130c1b5",
+        "0/0/9/14": "e7c997ceda1c33030a23dc749c7ae157b5579af88613d4858ef56ec3d1d7ca02",
+        "0/0/9/15": "4b42aac349707f4e32f5f6074110482c862926706159ba4b7ef9dc26e1c9191a",
+        "0/0/9/16": "73e0b2b57be48140fdca6ea30166a2b65ed0a10a049df47a3cb76f951795f41f"
+      },
+      "size": 1024,
+      "step": 0.012812432833015919
+    },
+    "20260226113324-match": {
+      "canvas": [
+        9054,
+        14985
+      ],
+      "id": "20260226113324",
+      "offset": [
+        0.35302734375,
+        0.72216796875
+      ],
+      "old_ranges": [
+        [
+          1289,
+          1551
+        ],
+        [
+          2289,
+          2551
+        ]
+      ],
+      "origin": [
+        5030,
+        8932
+      ],
+      "prefix": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "fbdf684c4d47c78a43655c685b25a920b7fb3a2a99336e4b3eeb67fead1f62fd",
+        "0/0/10/17": "7378e92d0aa76fe49be04495ab5797330f6f381c435a6b7a6850cef090af31a0",
+        "0/0/10/18": "12477dea96a2c60d04fb6a7373791a42d3afd5a1f509dc475bb5ede9d32d0139",
+        "0/0/10/19": "103e25ac18ee62e34a6fa33cdcb2f52f0d463e555aacf9727a4e5819683954cb",
+        "0/0/11/17": "ae1a3f5b9f8f5026e209790af6e975d3c2f9fbfde4eb9eb97776ac92a1a852de",
+        "0/0/11/18": "9392e0275dea2be9b6ba3230365c4cf508a319e7a8c7d16ca249ded2762b460f",
+        "0/0/11/19": "b3f5e588b309d796cc46498ac997d6ec36afd9f84388a57aef4ab4105a26c24a",
+        "0/0/12/17": "466a6a64f14c8d8c6611552f22e8ea80160998afa5fcee3a83ed8f818ee25d59",
+        "0/0/12/18": "707dffdd8bd7dfc482f9ea99a1bae50c221ada647f73fae5c9272ae1e2e13963",
+        "0/0/12/19": "678fe01c7eab82f3fc5a8d9c5fd3e0e1c8d83b46700e6a37b24dbb34e5af6c98"
+      },
+      "size": 1024,
+      "step": 0.012812432833015919
+    },
+    "20260226121302-match": {
+      "canvas": [
+        9210,
+        14985
+      ],
+      "id": "20260226121302",
+      "offset": [
+        0.40234375,
+        0.72216796875
+      ],
+      "old_ranges": [
+        [
+          1289,
+          1551
+        ],
+        [
+          2349,
+          2611
+        ]
+      ],
+      "origin": [
+        5030,
+        9166
+      ],
+      "prefix": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "4cf9ec8639023b43b91c3c6882bfbd4dbcc49babcc83bc686bef94e8b45ee717",
+        "0/0/10/18": "fdd2c7c03748a57ecbff2bbb69659e7a2c82435952b0be1afaf75c86b80dd9a7",
+        "0/0/10/19": "5884359aadebd5fc18302b2cee54cd87563f52fa0ab6abe424595957a70038a1",
+        "0/0/10/20": "abee6d37d4a0f49fa5ebef2837f8c07d1a509e38436e2d6a9387f7bc1ed37847",
+        "0/0/11/18": "145e5f9a4e6c338fae121a7c4877378fe2d1f25ea51f8fda562cf889d07c62fe",
+        "0/0/11/19": "271721019b01e53961efc79a5949eef52782d4aaa00a7ade47416f9f909cfda7",
+        "0/0/11/20": "134f9c5d7625f56b6d7860ef804fd79772bb95474b2403ac30b1eba663f32053",
+        "0/0/12/18": "1dbb88c65df5423acc47bf893fba7737917749d40f66b29593445e0abbed1785",
+        "0/0/12/19": "9f50349e659e7ef0898e71c454db93fd8569be75463d4a2fbe5a6225d54ffc93",
+        "0/0/12/20": "8b4b994829a9b203e15b4216535fe223dba97d11d37134745783d1e58e590947"
+      },
+      "size": 1024,
+      "step": 0.012812432833015919
+    },
+    "20260226123353-example": {
+      "canvas": [
+        7102,
+        16937
+      ],
+      "id": "20260226123353",
+      "offset": [
+        0.738037109375,
+        0.3369140625
+      ],
+      "old_ranges": [
+        [
+          787,
+          886
+        ],
+        [
+          558,
+          656
+        ]
+      ],
+      "origin": [
+        3072,
+        2176
+      ],
+      "prefix": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "09696d3e1c803f040834e453936eca1603e49c6837ea8f827589971cf322a15d",
+        "0/0/6/4": "01f46489e8cde013e93063d55c4608da1fb9a9220fbaee5d52b2042deb877c43",
+        "0/0/6/5": "2ed95b75f02d69e02d414e31a44583f3b38059335d2f16a7ee7f9091375b9848"
+      },
+      "size": 384,
+      "step": 0.012812432833015919
+    },
+    "20260226123353-match": {
+      "canvas": [
+        7102,
+        16937
+      ],
+      "id": "20260226123353",
+      "offset": [
+        0.738037109375,
+        0.3369140625
+      ],
+      "old_ranges": [
+        [
+          749,
+          1011
+        ],
+        [
+          3569,
+          3831
+        ]
+      ],
+      "origin": [
+        2922,
+        13927
+      ],
+      "prefix": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "09696d3e1c803f040834e453936eca1603e49c6837ea8f827589971cf322a15d",
+        "0/0/5/27": "98316db73e7efe1cd712de89db15869f247e7ae0287d703f849268638b9344a0",
+        "0/0/5/28": "eb4a25e0263101d2c9b1719c67906504c3922c00d58695471aeb1e882ef2ee39",
+        "0/0/5/29": "fe3db03a6cc73568401b2a001ad6437abac2b58f043712b682c138b3910e55c8",
+        "0/0/6/27": "6a5f186c34df1921a038fe48fdb56d4212784d318f450b4ed7a5525787275545",
+        "0/0/6/28": "b1c7da70000f731b68bcd1ac1510e81da4121eb6ca59fc70acee977d3bf69258",
+        "0/0/6/29": "01fc2c47bd29ac781e2e3d6fa1d8a4a336fa04a7b6331bea4643766b5c503b00",
+        "0/0/7/27": "0548731b19b621ee8e344de53650411f65a8621abf33f7f2ca93cbd7d2512e0e",
+        "0/0/7/28": "3c75fe41e19de747905f379448837fb70275a0342a727b403ee2a6652817f355",
+        "0/0/7/29": "35cfb6e39b93923208aa4285f7e10e4fa0d76060c354fbf546f0b42b7e6ba8cf"
+      },
+      "size": 1024,
+      "step": 0.012812432833015919
+    },
+    "20260226123353-uncovered": {
+      "canvas": [
+        7102,
+        16937
+      ],
+      "id": "20260226123353",
+      "offset": [
+        0.738037109375,
+        0.3369140625
+      ],
+      "old_ranges": [
+        [
+          409,
+          671
+        ],
+        [
+          549,
+          811
+        ]
+      ],
+      "origin": [
+        1595,
+        2142
+      ],
+      "prefix": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "sha256": {
+        "0/.zarray": "09696d3e1c803f040834e453936eca1603e49c6837ea8f827589971cf322a15d",
+        "0/0/3/4": "554dffc137153174ee3c1047e5c7658bdd3ba3c8e8534210cb0a54b0152a0535",
+        "0/0/3/5": "312e4d303793a20836b985e3bc12b111e2e200690a7e9cf5cf3bd268d1f756e0",
+        "0/0/3/6": "776f64346312003cefc7a6909845639400b374b0f62b9f482319c18530e0bc35",
+        "0/0/4/4": "0862674e7659ab7f2c755b73fc7482ab877906fe13f44d7c82dcbfb25f283c41",
+        "0/0/4/5": "2feffd085ad2ddce5430669480e0c8d605cde34047d2f884d54295dbf36f98da",
+        "0/0/4/6": "5ee0675673815bd58064eb6a35e1ffb6b64ff262ee91881a4d94a1e5f1f73802",
+        "0/0/5/4": "96e02493e02c3b8e47dd3123741adb7abc3c2e629a3607b73ce07e0b817d762e",
+        "0/0/5/5": "37cdcdce4adb92123fb8070a1828ef87525b4bdc3e4dee1f64066e28be9a8c32",
+        "0/0/5/6": "5d8a753fab51bb891e5c00700a263d9b3c50c4bc2088f21b0111f29c53678fbb"
+      },
+      "size": 1024,
+      "step": 0.012812432833015919
+    }
+  },
+  "rule": "Use all earlier 1024 pilots (six matched and two extra), plus 384 examples. Keep every archived center whose fractional fine position has all four neighbors inside this crop and at least one nonzero voxel in the archived trace and each fine neighbor. Bilinear XY at published nominal centers. No offset adjustment. Compare the full depth and the identical Z indices in the model slab. When comparing full-stack reversal, reverse the entire 109 traces before slicing. Score correlation across all pairs before and after within-trace centering and report the fraction of strictly closer forward and reverse traces by L1. Preserve exact ties. Report each field separately, including edge cases. Any field where reversal is preferable or tied in the centered correlation precludes a common direction claim.",
+  "source": "https://vesuvius-challenge-open-data.s3.amazonaws.com/",
+  "utc": "2026-12-27 04:32 UTC"
+}

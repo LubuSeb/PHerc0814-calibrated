@@ -1,0 +1,539 @@
+{
+  "scope": "Deliberate local reproductions. Each mixed test resumed with the opposite normal direction. Counts include logical edge tiles and zeros.",
+  "format": "The rows encode level-zero blocks in increasing Y, then X. Multiply indices by 128 to get the upper-left pixel. F matches the fresh reference. R matches only after reversing Z. A dot is blank in both.",
+  "reference": "Clean 29-layer renders of the recalibrated August T2 meshes with flipped normals, linear surface interpolation and strict scale.",
+  "cases": {
+    "20250928235954": {
+      "shape_zyx": [
+        29,
+        2340,
+        3480
+      ],
+      "counts": {
+        "forward": 179,
+        "reverse": 180,
+        "symmetric": 0,
+        "blank": 173,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "already_present": 180,
+      "reverse_positions_match_preexisting": true,
+      "rows": [
+        "...........RRRRRRRRRRRR.....",
+        "........RRRRRRRRRRRRRRRRR...",
+        "......RRRRRRRRRRRRRRRRRRRR..",
+        ".....RRRRRRRRRRRRRRRRRRRRRR.",
+        "...RRRRRRRRRRRRRRRRRRRRRRRR.",
+        "..RRRRRRRRRRRRRRRRRRRRRRRRR.",
+        "RRRRRRRRRRRRRRRRRRRRRRRRRRR.",
+        "RRRRRRRRRRRRRRRRRRRRRRRRRRR.",
+        "RRRRRRFFFFFFFFFFFFFFFFFFFF..",
+        "FFFFFFFFFFFFFFFFFFFFFFFFF...",
+        "FFFFFFFFFFFFFFFFFFFFFFFF....",
+        "FFFFFFFFFFFFFFFFFFFFFFF.....",
+        "FFFFFFFFFFFFFFFFFFFFFF......",
+        "FFFFFFFFFFFFFFFFFFFF........",
+        ".FFFFFFFFFFFFFFF............",
+        "FFFFFFFFFFFFF...............",
+        "FFFFFFFFFF..................",
+        ".FFFFFFF....................",
+        "............................"
+      ],
+      "total_values": 236152800,
+      "different_values": 73134912,
+      "different_center_values": 0,
+      "unchanged_settings": {
+        "forward": 359,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 173,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "opposite_direction": {
+        "forward": 0,
+        "reverse": 359,
+        "symmetric": 0,
+        "blank": 173,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      }
+    },
+    "20260225160055": {
+      "shape_zyx": [
+        29,
+        2560,
+        2540
+      ],
+      "counts": {
+        "forward": 124,
+        "reverse": 125,
+        "symmetric": 0,
+        "blank": 151,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "already_present": 125,
+      "reverse_positions_match_preexisting": true,
+      "rows": [
+        "......RRR...........",
+        ".....RRRRRR.........",
+        ".....RRRRRRRR.......",
+        "....RRRRRRRRRRR.....",
+        "....RRRRRRRRRRRR....",
+        "...RRRRRRRRRRRRRRRR.",
+        "...RRRRRRRRRRRRRRRRR",
+        "..RRRRRRRRRRRRRRRRRR",
+        "..RRRRRRRRRRRRRRRRR.",
+        ".RRRRRRRRRRRRRRRRRF.",
+        ".FFFFFFFFFFFFFFFFF..",
+        "FFFFFFFFFFFFFFFFFF..",
+        "FFFFFFFFFFFFFFFFF...",
+        "FFFFFFFFFFFFFFFFF...",
+        ".FFFFFFFFFFFFFFF....",
+        "...FFFFFFFFFFFFF....",
+        ".....FFFFFFFFFF.....",
+        ".......FFFFFFFF.....",
+        ".........FFFFF......",
+        "...........FFF......"
+      ],
+      "total_values": 188569600,
+      "different_values": 48599760,
+      "different_center_values": 0,
+      "unchanged_settings": {
+        "forward": 249,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 151,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "opposite_direction": {
+        "forward": 0,
+        "reverse": 249,
+        "symmetric": 0,
+        "blank": 151,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      }
+    },
+    "20260226110425": {
+      "shape_zyx": [
+        29,
+        2300,
+        3720
+      ],
+      "counts": {
+        "forward": 180,
+        "reverse": 180,
+        "symmetric": 0,
+        "blank": 180,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "already_present": 180,
+      "reverse_positions_match_preexisting": true,
+      "rows": [
+        "...........RRRRRRRRRRRRR......",
+        ".........RRRRRRRRRRRRRRRR.....",
+        ".......RRRRRRRRRRRRRRRRRRRRR..",
+        ".....RRRRRRRRRRRRRRRRRRRRRRRR.",
+        "....RRRRRRRRRRRRRRRRRRRRRRRRR.",
+        "...RRRRRRRRRRRRRRRRRRRRRRRRRR.",
+        ".RRRRRRRRRRRRRRRRRRRRRRRRRRRR.",
+        "RRRRRRRRRRRRRRRRRRRRRRRRRRR...",
+        "FFFFFFFFFFFFFFFFFFFFFFFFFF....",
+        "FFFFFFFFFFFFFFFFFFFFFFFFF.....",
+        "FFFFFFFFFFFFFFFFFFFFFFF.......",
+        "FFFFFFFFFFFFFFFFFFFFFFF.......",
+        "FFFFFFFFFFFFFFFFFFFFFF........",
+        "FFFFFFFFFFFFFFFFFFF.F.........",
+        "FFFFFFFFFFFFFFFF..............",
+        ".FFFFFFFFFFF..................",
+        ".FFFFFFFFF....................",
+        ".FFFFF........................"
+      ],
+      "total_values": 248124000,
+      "different_values": 71404616,
+      "different_center_values": 0,
+      "unchanged_settings": {
+        "forward": 360,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 180,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "opposite_direction": {
+        "forward": 0,
+        "reverse": 360,
+        "symmetric": 0,
+        "blank": 180,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      }
+    },
+    "20260226113324": {
+      "shape_zyx": [
+        29,
+        2320,
+        3840
+      ],
+      "counts": {
+        "forward": 186,
+        "reverse": 186,
+        "symmetric": 0,
+        "blank": 198,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "already_present": 186,
+      "reverse_positions_match_preexisting": true,
+      "rows": [
+        "...........RRRRRRRRRRRR.......",
+        ".........RRRRRRRRRRRRRRRR.....",
+        ".......RRRRRRRRRRRRRRRRRRRRRR.",
+        "....RRRRRRRRRRRRRRRRRRRRRRRRR.",
+        "....RRRRRRRRRRRRRRRRRRRRRRRRR.",
+        "..RRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+        "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+        "RRRRRRRRRRRRRRRRRRRRRRRRRRRRF.",
+        "FFFFFFFFFFFFFFFFFFFFFFFFFF....",
+        "FFFFFFFFFFFFFFFFFFFFFFFFF.....",
+        "FFFFFFFFFFFFFFFFFFFFFFFF......",
+        "FFFFFFFFFFFFFFFFFFFFFFF.......",
+        "FFFFFFFFFFFFFFFFFFFFFFF.......",
+        "FFFFFFFFFFFFFFFFFFFFF.........",
+        "FFFFFFFFFFFFFFFF..............",
+        ".FFFFFFFFFFFF.................",
+        ".FFFFFFFFF....................",
+        ".FFFFFF.......................",
+        ".............................."
+      ],
+      "total_values": 258355200,
+      "different_values": 74362518,
+      "different_center_values": 0,
+      "unchanged_settings": {
+        "forward": 372,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 198,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "opposite_direction": {
+        "forward": 0,
+        "reverse": 372,
+        "symmetric": 0,
+        "blank": 198,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      }
+    },
+    "20260226121302": {
+      "shape_zyx": [
+        29,
+        2360,
+        3840
+      ],
+      "counts": {
+        "forward": 187,
+        "reverse": 188,
+        "symmetric": 0,
+        "blank": 195,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "already_present": 188,
+      "reverse_positions_match_preexisting": true,
+      "rows": [
+        "............RRRRRRRRRRR.......",
+        "..........RRRRRRRRRRRRRRR.....",
+        ".......RRRRRRRRRRRRRRRRRRRRRR.",
+        "......RRRRRRRRRRRRRRRRRRRRRRR.",
+        "....RRRRRRRRRRRRRRRRRRRRRRRRRR",
+        "..RRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+        ".RRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+        "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+        "RRRRFFFFFFFFFFFFFFFFFFFFFFF...",
+        "FFFFFFFFFFFFFFFFFFFFFFFFF.....",
+        "FFFFFFFFFFFFFFFFFFFFFFFF......",
+        "FFFFFFFFFFFFFFFFFFFFFFF.......",
+        "FFFFFFFFFFFFFFFFFFFFFFF.......",
+        "FFFFFFFFFFFFFFFFFFFFF.........",
+        "FFFFFFFFFFFFFFFFF.............",
+        "FFFFFFFFFFFFF.................",
+        ".FFFFFFFFF....................",
+        ".FFFFFFF......................",
+        ".FF..........................."
+      ],
+      "total_values": 262809600,
+      "different_values": 74400804,
+      "different_center_values": 0,
+      "unchanged_settings": {
+        "forward": 375,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 195,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "opposite_direction": {
+        "forward": 0,
+        "reverse": 375,
+        "symmetric": 0,
+        "blank": 195,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      }
+    },
+    "20260226123353": {
+      "shape_zyx": [
+        29,
+        1820,
+        4340
+      ],
+      "counts": {
+        "forward": 187,
+        "reverse": 188,
+        "symmetric": 0,
+        "blank": 135,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "already_present": 188,
+      "reverse_positions_match_preexisting": true,
+      "rows": [
+        ".RRRRRRR..........................",
+        ".RRRRRRRRRRR...............RR.....",
+        ".RRRRRRRRRRRRRRRR.......RRRRRR....",
+        ".RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR...",
+        ".RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR...",
+        ".RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR...",
+        "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR..",
+        "RRRRRRRRRRRRRRRRRRRRRRRRFFFFFFFFF.",
+        "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF.",
+        "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+        "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+        "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF.",
+        "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF....",
+        ".............FFFFFFFFFFFFFF.......",
+        ".................................."
+      ],
+      "total_values": 229065200,
+      "different_values": 74601818,
+      "different_center_values": 0,
+      "unchanged_settings": {
+        "forward": 375,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 135,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "opposite_direction": {
+        "forward": 0,
+        "reverse": 375,
+        "symmetric": 0,
+        "blank": 135,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      }
+    }
+  },
+  "totals": {
+    "total_values": 1423076400,
+    "different_values": 416504428,
+    "different_center_values": 0,
+    "forward": 1043,
+    "reverse": 1047,
+    "symmetric": 0,
+    "blank": 1032,
+    "unmatched": 0,
+    "missing": 0,
+    "unreadable": 0
+  },
+  "patch_controls": {
+    "flip-before": {
+      "counts": {
+        "forward": 0,
+        "reverse": 4,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        17,
+        256,
+        256
+      ]
+    },
+    "flip-partial": {
+      "counts": {
+        "forward": 2,
+        "reverse": 2,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        17,
+        256,
+        256
+      ]
+    },
+    "flip-resumed": {
+      "counts": {
+        "forward": 0,
+        "reverse": 4,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        17,
+        256,
+        256
+      ]
+    },
+    "flip-fresh": {
+      "counts": {
+        "forward": 4,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        17,
+        256,
+        256
+      ]
+    },
+    "step-before": {
+      "counts": {
+        "forward": 0,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 4,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        17,
+        256,
+        256
+      ]
+    },
+    "step-partial": {
+      "counts": {
+        "forward": 2,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 2,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        17,
+        256,
+        256
+      ]
+    },
+    "step-resumed": {
+      "counts": {
+        "forward": 0,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 4,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        17,
+        256,
+        256
+      ]
+    },
+    "step-fresh": {
+      "counts": {
+        "forward": 4,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 0,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        17,
+        256,
+        256
+      ]
+    },
+    "other-default": {
+      "counts": {
+        "forward": 0,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 64,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        28,
+        1024,
+        1024
+      ]
+    },
+    "other-retry": {
+      "counts": {
+        "forward": 32,
+        "reverse": 0,
+        "symmetric": 0,
+        "blank": 0,
+        "unmatched": 32,
+        "missing": 0,
+        "unreadable": 0
+      },
+      "shape_zyx": [
+        28,
+        1024,
+        1024
+      ]
+    }
+  },
+  "diagnostic": "32392635eb78e6ee4591d39c578310d1bf7ae05c279d9ca1f16717f391960b26",
+  "table": "278b7e52b59c6c1744f7ed51915d2cb87d93a437858cff6ea9e351c7955756f5"
+}

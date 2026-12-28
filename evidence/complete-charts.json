@@ -1,0 +1,610 @@
+{
+  "charts": [
+    {
+      "assembly_max_error": 2.590263660229297e-07,
+      "bend_flags": 0,
+      "bytes": 421052577,
+      "canvas": 124021692,
+      "context": 70418432,
+      "counts": {
+        "complete_windows": 4468,
+        "context": 70418432,
+        "max_weight": 0.00011560889834072441,
+        "mesh": 78846175,
+        "min_weight": 4.1081766539718956e-05,
+        "no_slab_signal": 0,
+        "supported": 78846175,
+        "touch_bend": 0,
+        "underweight": 0,
+        "windows": 5159
+      },
+      "cpu_comparison": "8c52b567db89456a01ae38372f16c817fe270272e22535c81d236936f5d624eb",
+      "cpu_stats": {
+        "old_supported": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 0,
+          "n": 0,
+          "threshold_changes": 0
+        },
+        "old_windows": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 0,
+          "n": 0,
+          "threshold_changes": 0
+        },
+        "selected_supported": {
+          "code_changes": 16,
+          "max_code": 1,
+          "maximum": 7.748603820800781e-07,
+          "n": 571316,
+          "threshold_changes": 0
+        },
+        "selected_windows": {
+          "code_changes": 18,
+          "max_code": 1,
+          "maximum": 7.748603820800781e-07,
+          "n": 917504,
+          "threshold_changes": 0
+        }
+      },
+      "download": "PHerc0814-20250928235954-chart.zip",
+      "earlier_center_sites": 0,
+      "end_supported": 245198,
+      "example_yx": [
+        2384,
+        3008
+      ],
+      "full_windows": 4468,
+      "grid_yx": [
+        9132,
+        13581
+      ],
+      "html": "b0407a2d8a5e2aca5ee70305171e733d4e8b6d458bc3413d93217641673efb1a",
+      "independent_check": "290e650f6e632cd1bfe914b89609790aa10a7f70d8edad411a2d10b25d4259d9",
+      "lossless": {
+        "bend": "737bdd85715c01fd77851b1f22fc59da5d92b58213504b20530b3e15dedb3171",
+        "center": "e93e76a26aebfc8d0dc7232338dd5862e6c2415daf463f0145d0db60f8f42aa0",
+        "context": "c9fe4c2cc4ed1f856e9df78acc72561a74bfd3ce2ec38009c97b37e0d58ab164",
+        "mask": "50aa1f66a4a3d5ea9e0182baaa24b8ef14c0421bd3f88f956fa27bc46e7458c1",
+        "probability": "4c980f3e39da34064dcee471b9a5744ad90b0d16f0d8dac972786f3114f48694",
+        "score": "763d8c49ada1135c61ee837241211fa1b734cb8a6e2ab51ba1238670a4293e7b"
+      },
+      "registration": "d93cdcbc957208831b38865bc41411368fe844a6a90d54c1b53cba72898000b7",
+      "segment": "20250928235954",
+      "sha256": "f52122e43f0e93660c5de0ecd9d7d235d873b28a8e6cdcce6991ab0893d8f413",
+      "supported": 78846175,
+      "windows": 5159
+    },
+    {
+      "assembly_max_error": 2.533810664617775e-07,
+      "bend_flags": 0,
+      "bytes": 289882383,
+      "canvas": 99020880,
+      "context": 45449216,
+      "counts": {
+        "complete_windows": 2918,
+        "context": 45449216,
+        "max_weight": 0.00011555047240108252,
+        "mesh": 52632002,
+        "min_weight": 4.1081766539718956e-05,
+        "no_slab_signal": 0,
+        "supported": 52632002,
+        "touch_bend": 0,
+        "underweight": 0,
+        "windows": 3519
+      },
+      "cpu_comparison": "a0e175cd72798d639766242010e744c447ed30ef4cd43da87b3d6de61d9a2d95",
+      "cpu_stats": {
+        "conservative": {
+          "code_changes": 553,
+          "local_flags": 0,
+          "max_code": 1,
+          "maximum": 3.814697265625e-06,
+          "missing_context": 0,
+          "n": 20060840,
+          "threshold_changes": 4
+        },
+        "conservative_with_complete": {
+          "code_changes": 553,
+          "local_flags": 0,
+          "max_code": 1,
+          "maximum": 3.814697265625e-06,
+          "missing_context": 0,
+          "n": 20060840,
+          "threshold_changes": 4
+        },
+        "old": {
+          "code_changes": 553,
+          "local_flags": 0,
+          "max_code": 1,
+          "maximum": 3.814697265625e-06,
+          "missing_context": 0,
+          "n": 20076050,
+          "threshold_changes": 4
+        },
+        "old_supported": {
+          "code_changes": 3020,
+          "max_code": 1,
+          "maximum": 4.410743713378906e-06,
+          "n": 104267776,
+          "threshold_changes": 11
+        },
+        "old_windows": {
+          "code_changes": 3020,
+          "max_code": 1,
+          "maximum": 4.410743713378906e-06,
+          "n": 104267776,
+          "threshold_changes": 11
+        },
+        "old_with_complete": {
+          "code_changes": 553,
+          "local_flags": 0,
+          "max_code": 1,
+          "maximum": 3.814697265625e-06,
+          "missing_context": 0,
+          "n": 20076050,
+          "threshold_changes": 4
+        },
+        "selected_supported": {
+          "code_changes": 14,
+          "max_code": 1,
+          "maximum": 7.450580596923828e-07,
+          "n": 346852,
+          "threshold_changes": 0
+        },
+        "selected_windows": {
+          "code_changes": 18,
+          "max_code": 1,
+          "maximum": 1.0132789611816406e-06,
+          "n": 917504,
+          "threshold_changes": 0
+        }
+      },
+      "download": "PHerc0814-20260225160055-chart.zip",
+      "earlier_center_sites": 99020880,
+      "end_supported": 25896,
+      "example_yx": [
+        3086,
+        8003
+      ],
+      "full_windows": 2918,
+      "grid_yx": [
+        9990,
+        9912
+      ],
+      "html": "a9d789797b4b82d41b074b4a0529a14a817342b6279f5412bba00bf362c42d3c",
+      "independent_check": "dae9b8d84a188393b650d4025ddec252b6e79fbc7fb5dbe3828204902c376331",
+      "lossless": {
+        "bend": "ccbfa6727b0dae0190dd0092b0a3f462cdab50ff10d98640fb4a564bbfff498a",
+        "center": "c23a4e4e7660140a8ed1260f8a520eb1a2f83d7b10b721099854e95388e1d9ea",
+        "context": "b43f8b130a388ec7a8335d50a77932c2540dcf403ef59a4af92c753196bbb6e1",
+        "mask": "a665db6047049a5e8fb4f4232427be5b7dd6810194db5f4acbe98e37df51df96",
+        "probability": "ae6ac5cd7f8ceba14678818638167099e1ca9391e50f2edb4af50e17ff54cdd2",
+        "score": "53b8d6646f73489d7597ec97f34cefaf0a99329f588a815ac84057b1ce99fc82"
+      },
+      "registration": "10e54c2c2005c21ed4f505cc3b39f849af19a248e65776c3775009eeb9b1b105",
+      "segment": "20260225160055",
+      "sha256": "9b6b3c607a58275f593ed800561cbf495f4d3a31da1c00dd8893460252f3b94b",
+      "supported": 52632002,
+      "windows": 3519
+    },
+    {
+      "assembly_max_error": 2.5851200335935687e-07,
+      "bend_flags": 0,
+      "bytes": 429331104,
+      "canvas": 130304592,
+      "context": 69337088,
+      "counts": {
+        "complete_windows": 4407,
+        "context": 69337088,
+        "max_weight": 0.0001156353100668639,
+        "mesh": 78439563,
+        "min_weight": 4.1081766539718956e-05,
+        "no_slab_signal": 0,
+        "supported": 78439563,
+        "touch_bend": 0,
+        "underweight": 0,
+        "windows": 5168
+      },
+      "cpu_comparison": "7132b983c684c154f286431ef8bf4bc12d4d79d7cbfede63cff2da1affe31392",
+      "cpu_stats": {
+        "old_supported": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 0,
+          "n": 0,
+          "threshold_changes": 0
+        },
+        "old_windows": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 0,
+          "n": 0,
+          "threshold_changes": 0
+        },
+        "selected_supported": {
+          "code_changes": 12,
+          "max_code": 1,
+          "maximum": 1.5497207641601562e-06,
+          "n": 442452,
+          "threshold_changes": 0
+        },
+        "selected_windows": {
+          "code_changes": 17,
+          "max_code": 1,
+          "maximum": 1.5497207641601562e-06,
+          "n": 917504,
+          "threshold_changes": 0
+        }
+      },
+      "download": "PHerc0814-20260226110425-chart.zip",
+      "earlier_center_sites": 0,
+      "end_supported": 83014,
+      "example_yx": [
+        4959,
+        7535
+      ],
+      "full_windows": 4407,
+      "grid_yx": [
+        8976,
+        14517
+      ],
+      "html": "10401c7139d67e61ede54adb230b0aad5fa924dcd582cd8c5905a1c7eff9378d",
+      "independent_check": "d86b9b63d36affbc5dd1b48b48097d1eb5fdbe8f05da46b7c5bad725773752d3",
+      "lossless": {
+        "bend": "99104b6e47b07434f3910ea32cffd4485708569c69e5442a3cb7ebb65016fc64",
+        "center": "45e293dec022cc16d5302ece0717cc56b3d6c0cf6501e221b6d582909b903c1d",
+        "context": "9c56a182ecdb77dce3996fb286c9d5c5959cba749991d8e70b19d24bc145e6a2",
+        "mask": "2f849bdf958fdb43c6a77108a0c4e3b791bb801879aac292526b92104a01efac",
+        "probability": "94a4460e4687b61be9a56c62133f8ba165b1468fb39a17d5f1af1f6e5b1b58f7",
+        "score": "01c1443b1a3af0cea62a2e0d1c2c469ac9bde6fb40ec1daec39c43ce3f285b13"
+      },
+      "registration": "ea02ea7405dd0d796fd0478a3fa0f32ff3b571c9da598e319873ba57db4cd1ad",
+      "segment": "20260226110425",
+      "sha256": "9dfad0bc14e458aa3f9ada49fc8d7617be2b9475587aa99b89ea62bac4d9993a",
+      "supported": 78439563,
+      "windows": 5168
+    },
+    {
+      "assembly_max_error": 2.635726061850363e-07,
+      "bend_flags": 0,
+      "bytes": 447115806,
+      "canvas": 135674190,
+      "context": 71352320,
+      "counts": {
+        "complete_windows": 4537,
+        "context": 71352320,
+        "max_weight": 8.618333959020674e-05,
+        "mesh": 80838844,
+        "min_weight": 4.1081766539718956e-05,
+        "no_slab_signal": 0,
+        "supported": 80838844,
+        "touch_bend": 0,
+        "underweight": 0,
+        "windows": 5303
+      },
+      "cpu_comparison": "596de9bf59fc050680371c2fb408f7b1ee7d3a676d5110db93d39212f10e1f68",
+      "cpu_stats": {
+        "old_supported": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 0,
+          "n": 0,
+          "threshold_changes": 0
+        },
+        "old_windows": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 0,
+          "n": 0,
+          "threshold_changes": 0
+        },
+        "selected_supported": {
+          "code_changes": 4,
+          "max_code": 1,
+          "maximum": 6.556510925292969e-07,
+          "n": 356200,
+          "threshold_changes": 0
+        },
+        "selected_windows": {
+          "code_changes": 5,
+          "max_code": 1,
+          "maximum": 3.516674041748047e-06,
+          "n": 524288,
+          "threshold_changes": 0
+        }
+      },
+      "download": "PHerc0814-20260226113324-chart.zip",
+      "earlier_center_sites": 0,
+      "end_supported": 110080,
+      "example_yx": [
+        5350,
+        9252
+      ],
+      "full_windows": 4537,
+      "grid_yx": [
+        9054,
+        14985
+      ],
+      "html": "5e4f7a38db2b53439f261f033baed398b9df1614459918f2a5973444842137d1",
+      "independent_check": "289e28914ab73967055fcccee8c6573735e4ede556acc79aabba8758c10c6c80",
+      "lossless": {
+        "bend": "93a889367ddecf45c49efcdf085435b86eb612e0b58878a308320a3af56d7d89",
+        "center": "559b26e953ddb446152a44a834cb68fa7101a0e8542e1d811cb9fa68196243f3",
+        "context": "a1e08b7c7e4bf2c5c40978ffa5be4417f5c407fb403e6913a86d02cc72307a89",
+        "mask": "985c952c4cd8cea2e96e58c038f3a9f314bde06a3d142748bd1f932e7128b2fb",
+        "probability": "1bebbad6fa2d6225c61e52799775ecaa899851ae74725b2f062505e1bc5044ad",
+        "score": "5cf31e9af275f138975a37976296a1c94eb73e02129be054fae7ec1ee2a429d1"
+      },
+      "registration": "d24cc487f9411e481abf90b0e721c8454d1e30443267190c74c36013cbd53998",
+      "segment": "20260226113324",
+      "sha256": "70d03eeee49205ad0e27245923f286c86665f5092a7f855b6648a6cdd8652b97",
+      "supported": 80838844,
+      "windows": 5303
+    },
+    {
+      "assembly_max_error": 2.585141338773411e-07,
+      "bend_flags": 17555,
+      "bytes": 447498935,
+      "canvas": 138011850,
+      "context": 72253440,
+      "counts": {
+        "complete_windows": 4595,
+        "context": 72253440,
+        "max_weight": 0.00011557489051483572,
+        "mesh": 81502389,
+        "min_weight": 4.1081766539718956e-05,
+        "no_slab_signal": 0,
+        "supported": 81502389,
+        "touch_bend": 13,
+        "underweight": 0,
+        "windows": 5372
+      },
+      "cpu_comparison": "80947c81fa95dd2c18f76c1d2707c3f33ae298bd9b0d03ba8828b284c1318da7",
+      "cpu_stats": {
+        "old_supported": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 0,
+          "n": 0,
+          "threshold_changes": 0
+        },
+        "old_windows": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 0,
+          "n": 0,
+          "threshold_changes": 0
+        },
+        "selected_supported": {
+          "code_changes": 15,
+          "max_code": 1,
+          "maximum": 1.1324882507324219e-06,
+          "n": 437462,
+          "threshold_changes": 0
+        },
+        "selected_windows": {
+          "code_changes": 18,
+          "max_code": 1,
+          "maximum": 3.4570693969726562e-06,
+          "n": 917504,
+          "threshold_changes": 0
+        }
+      },
+      "download": "PHerc0814-20260226121302-chart.zip",
+      "earlier_center_sites": 0,
+      "end_supported": 61330,
+      "example_yx": [
+        5350,
+        9486
+      ],
+      "full_windows": 4595,
+      "grid_yx": [
+        9210,
+        14985
+      ],
+      "html": "dca7a9096c4615dd19afe03af54887773b6be83663c7e3c4fe7e25d4c9cb4e0b",
+      "independent_check": "2fa062baa9de2f187bba00ffd03609ee76433fd7a8f11025fd9fa6059932dbb4",
+      "lossless": {
+        "bend": "7a93a887db510dfe121663c577e2be05cb2c52821acd9330a43d3aef4664bb37",
+        "center": "027746321d520b52d32e35e7d3ebb4be504c4e387574399da521a8eeb62acda5",
+        "context": "2ba6fd0edc02166855b86fe6d707db3d7beda7f926f9406e001c2d102e66fa5a",
+        "mask": "36e203e55a892314c60d673f8573866a5732c48b194e9a3f9a33f6b29dfb721e",
+        "probability": "47317f6d7098cf543faed11224752ebc82f51ee55fa0eca9f553dbe107e5e76e",
+        "score": "d51375ced05d3759550b14d2b8feb46c5f74dbe6570ae75a332a5c212890318b"
+      },
+      "registration": "b7ed2f8a7cd22d03c778da430b40000c8e6f464865ef60a491149808d22a2b75",
+      "segment": "20260226121302",
+      "sha256": "73a27dcc16b0e0628934b29226125b5dcb320b1491139acc44c1d785e633f112",
+      "supported": 81502389,
+      "windows": 5372
+    },
+    {
+      "assembly_max_error": 2.680327265691673e-07,
+      "bend_flags": 37350,
+      "bytes": 445504417,
+      "canvas": 120286574,
+      "context": 70647808,
+      "counts": {
+        "complete_windows": 4523,
+        "context": 70647808,
+        "max_weight": 0.00011430062295403332,
+        "mesh": 81119020,
+        "min_weight": 4.1081766539718956e-05,
+        "no_slab_signal": 0,
+        "supported": 81119020,
+        "touch_bend": 40,
+        "underweight": 0,
+        "windows": 5361
+      },
+      "cpu_comparison": "3e4ebc822f0699ee33b35dd9c2831275c14aa63bacab1f9d356bf136a6a3e516",
+      "cpu_stats": {
+        "conservative": {
+          "code_changes": 320,
+          "local_flags": 0,
+          "max_code": 1,
+          "maximum": 3.039836883544922e-06,
+          "missing_context": 0,
+          "n": 13720868,
+          "threshold_changes": 1
+        },
+        "conservative_with_complete": {
+          "code_changes": 320,
+          "local_flags": 0,
+          "max_code": 1,
+          "maximum": 3.039836883544922e-06,
+          "missing_context": 0,
+          "n": 13720868,
+          "threshold_changes": 1
+        },
+        "old": {
+          "code_changes": 325,
+          "local_flags": 0,
+          "max_code": 1,
+          "maximum": 3.039836883544922e-06,
+          "missing_context": 253446,
+          "n": 14030093,
+          "threshold_changes": 1
+        },
+        "old_supported": {
+          "code_changes": 2742,
+          "max_code": 1,
+          "maximum": 4.112720489501953e-06,
+          "n": 109182976,
+          "threshold_changes": 10
+        },
+        "old_windows": {
+          "code_changes": 2742,
+          "max_code": 1,
+          "maximum": 4.112720489501953e-06,
+          "n": 109182976,
+          "threshold_changes": 10
+        },
+        "old_with_complete": {
+          "code_changes": 321,
+          "local_flags": 0,
+          "max_code": 1,
+          "maximum": 3.039836883544922e-06,
+          "missing_context": 0,
+          "n": 13776647,
+          "threshold_changes": 1
+        },
+        "selected_supported": {
+          "code_changes": 0,
+          "max_code": 0,
+          "maximum": 4.172325134277344e-07,
+          "n": 414354,
+          "threshold_changes": 0
+        },
+        "selected_windows": {
+          "code_changes": 3,
+          "max_code": 1,
+          "maximum": 6.109476089477539e-07,
+          "n": 917504,
+          "threshold_changes": 0
+        }
+      },
+      "download": "PHerc0814-20260226123353-chart.zip",
+      "earlier_center_sites": 120286574,
+      "end_supported": 50856,
+      "example_yx": [
+        3242,
+        14247
+      ],
+      "full_windows": 4523,
+      "grid_yx": [
+        7102,
+        16937
+      ],
+      "html": "d38a523f3a61bec2452a46f090d0747c9878e21aae49c343ea666857f55ebaf6",
+      "independent_check": "6d12ae37e11805b0452dbd91eecb19a67d5f71e98b0c5a2f6b07482b5fa94c00",
+      "lossless": {
+        "bend": "d1e2582f616080ff96d94d51dc322924f14f593ef19eb94402d010a1107a9285",
+        "center": "0f732e8ccdf537f2e97eb660418635acf3a4586e2b35c412c245b2419918fca6",
+        "context": "b5a80b46c15f5a2e4f01ee4c376168ff57c2ec2e48a128dccb2bfa7ce4693196",
+        "mask": "35afbfd8e042c66bf22d88af1e12fbf39e7b0840aedcf6c0a0c6550db875d340",
+        "probability": "4cd64714c7ac48f2c06fab8b68cb8ddef9760397f0b41b484b2af064a1b617dd",
+        "score": "3b4e298f152b4bab3e1b0e7a85b43c2a66234bbbd7308b0e03f4dd591b37048a"
+      },
+      "registration": "1e3633751549847536bc9f2c1473f9d0714c32dcd868c9a05be7c37d798f3a16",
+      "segment": "20260226123353",
+      "sha256": "965b460418e6f849b28c4bfba138eb727d06f54c0971f7f1cb706aff21fe1836",
+      "supported": 81119020,
+      "windows": 5361
+    }
+  ],
+  "comparisons": {
+    "conservative": {
+      "code_changes": 873,
+      "max_code": 1,
+      "maximum": 3.814697265625e-06,
+      "n": 33781708,
+      "threshold_changes": 5
+    },
+    "conservative_with_complete": {
+      "code_changes": 873,
+      "max_code": 1,
+      "maximum": 3.814697265625e-06,
+      "n": 33781708,
+      "threshold_changes": 5
+    },
+    "old": {
+      "code_changes": 878,
+      "max_code": 1,
+      "maximum": 3.814697265625e-06,
+      "n": 34106143,
+      "threshold_changes": 5
+    },
+    "old_supported": {
+      "code_changes": 5762,
+      "max_code": 1,
+      "maximum": 4.410743713378906e-06,
+      "n": 213450752,
+      "threshold_changes": 21
+    },
+    "old_windows": {
+      "code_changes": 5762,
+      "max_code": 1,
+      "maximum": 4.410743713378906e-06,
+      "n": 213450752,
+      "threshold_changes": 21
+    },
+    "old_with_complete": {
+      "code_changes": 874,
+      "max_code": 1,
+      "maximum": 3.814697265625e-06,
+      "n": 33852697,
+      "threshold_changes": 5
+    },
+    "selected_supported": {
+      "code_changes": 61,
+      "max_code": 1,
+      "maximum": 1.5497207641601562e-06,
+      "n": 2568636,
+      "threshold_changes": 0
+    },
+    "selected_windows": {
+      "code_changes": 79,
+      "max_code": 1,
+      "maximum": 3.516674041748047e-06,
+      "n": 5111808,
+      "threshold_changes": 0
+    }
+  },
+  "handoff": "12d7348799a4cb14c8dd1d6077d0df5d8ea53d272705498d1dcd72c8c1652993",
+  "scope": "Counts of output sites across the six charts. Neighboring surfaces can cover the same physical site. The windows are overlapping and the CPU checks cover subsets. No ink labels on these charts. See docs/CHARTS.md.",
+  "totals": {
+    "bend_flags": 54905,
+    "bytes": 2480385222,
+    "canvas": 747319778,
+    "context": 399458304,
+    "earlier_center_sites": 219307454,
+    "end_supported": 576374,
+    "full_windows": 25448,
+    "max_assembly_error": 2.680327265691673e-07,
+    "supported": 453377993,
+    "windows": 29882
+  }
+}

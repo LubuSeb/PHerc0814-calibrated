@@ -1,0 +1,241 @@
+{
+  "archived_centers_abs_delta": [
+    14690562,
+    14643638
+  ],
+  "by_chart": {
+    "20250928235954": {
+      "full_new": {
+        "mapped_nonzero": 71284,
+        "near_D109": 71300,
+        "near_center": 71266,
+        "raw_gt1": 71264
+      },
+      "native_old": {
+        "both": 5105900,
+        "current_blank": 0,
+        "current_positive_outside": 0,
+        "filled_center": 71272,
+        "lost": 0,
+        "new_center_zero": 956,
+        "old_blank": 71300,
+        "old_center_zero": 1207,
+        "old_positive_outside": 0,
+        "recovered": 71300,
+        "valid": 5177200
+      }
+    },
+    "20260225160055": {
+      "full_new": {
+        "mapped_nonzero": 49199,
+        "near_D109": 49200,
+        "near_center": 49197,
+        "raw_gt1": 49197
+      },
+      "native_old": {
+        "both": 3406800,
+        "current_blank": 0,
+        "current_positive_outside": 0,
+        "filled_center": 49197,
+        "lost": 0,
+        "new_center_zero": 217,
+        "old_blank": 49200,
+        "old_center_zero": 276,
+        "old_positive_outside": 0,
+        "recovered": 49200,
+        "valid": 3456000
+      }
+    },
+    "20260226110425": {
+      "full_new": {
+        "mapped_nonzero": 77893,
+        "near_D109": 77900,
+        "near_center": 77870,
+        "raw_gt1": 77869
+      },
+      "native_old": {
+        "both": 5072500,
+        "current_blank": 0,
+        "current_positive_outside": 0,
+        "filled_center": 77874,
+        "lost": 0,
+        "new_center_zero": 1133,
+        "old_blank": 77900,
+        "old_center_zero": 1476,
+        "old_positive_outside": 0,
+        "recovered": 77900,
+        "valid": 5150400
+      }
+    },
+    "20260226113324": {
+      "full_new": {
+        "mapped_nonzero": 77791,
+        "near_D109": 77800,
+        "near_center": 77781,
+        "raw_gt1": 77778
+      },
+      "native_old": {
+        "both": 5230200,
+        "current_blank": 0,
+        "current_positive_outside": 0,
+        "filled_center": 77782,
+        "lost": 0,
+        "new_center_zero": 1084,
+        "old_blank": 77800,
+        "old_center_zero": 1397,
+        "old_positive_outside": 0,
+        "recovered": 77800,
+        "valid": 5308000
+      }
+    },
+    "20260226121302": {
+      "full_new": {
+        "mapped_nonzero": 78294,
+        "near_D109": 78300,
+        "near_center": 78287,
+        "raw_gt1": 78280
+      },
+      "native_old": {
+        "both": 5273300,
+        "current_blank": 0,
+        "current_positive_outside": 0,
+        "filled_center": 78287,
+        "lost": 0,
+        "new_center_zero": 874,
+        "old_blank": 78300,
+        "old_center_zero": 1187,
+        "old_positive_outside": 0,
+        "recovered": 78300,
+        "valid": 5351600
+      }
+    },
+    "20260226123353": {
+      "full_new": {
+        "mapped_nonzero": 80881,
+        "near_D109": 80900,
+        "near_center": 80861,
+        "raw_gt1": 80857
+      },
+      "native_old": {
+        "both": 5245500,
+        "current_blank": 0,
+        "current_positive_outside": 0,
+        "filled_center": 80862,
+        "lost": 0,
+        "new_center_zero": 2717,
+        "old_blank": 80900,
+        "old_center_zero": 3414,
+        "old_positive_outside": 0,
+        "recovered": 80900,
+        "valid": 5326400
+      }
+    }
+  },
+  "paired_checks": {
+    "actual_nonblank_new_corners": 1741600,
+    "affected_fraction": 0.014625658389766741,
+    "all_four_alive": 435400,
+    "all_four_positive": 435170,
+    "all_occupied_regions": 1044,
+    "blank109": 435400,
+    "fresh_blocks": 2523,
+    "historical_sparse": 8128,
+    "legacy_jacobian_mm2": 37.91373548817327,
+    "legacy_nominal_mm2": 38.161522957600006,
+    "legacy_valid": 29769600,
+    "mapped_nonzero": 435342,
+    "measurements": {
+      "bilinear_vs_old_position_ct": {
+        "mae": 0.4838848178948461,
+        "max": 10.150326441009241,
+        "n": 435400,
+        "rmse": 0.6836476459814289,
+        "rounded_gt1": 21546,
+        "rounded_max": 10
+      },
+      "depth_forward": {
+        "mae": 0.24977580740627386,
+        "max": 0.6444609648781068,
+        "n": 1741600,
+        "rmse": 0.2887108965572535,
+        "rounded_gt1": 0,
+        "rounded_max": 1
+      },
+      "depth_reverse": {
+        "mae": 47.80369656297211,
+        "max": 255.00000000000003,
+        "n": 1741600,
+        "rmse": 61.482955276934284,
+        "rounded_gt1": 1685809,
+        "rounded_max": 255
+      },
+      "fresh_four_vs_own_ct": {
+        "mae": 0.2496764159862494,
+        "max": 0.5934283916325285,
+        "n": 1741600,
+        "rmse": 0.2885859530808671,
+        "rounded_gt1": 0,
+        "rounded_max": 1
+      },
+      "fresh_nearest_vs_own_ct": {
+        "mae": 0.2493984271077473,
+        "max": 0.5934283916325285,
+        "n": 435400,
+        "rmse": 0.2883395639353826,
+        "rounded_gt1": 0,
+        "rounded_max": 1
+      },
+      "nearest_vs_old_position_ct": {
+        "mae": 1.7495531459713025,
+        "max": 37.06388980358986,
+        "n": 435400,
+        "rmse": 2.59615103482647,
+        "rounded_gt1": 175020,
+        "rounded_max": 37
+      },
+      "old_direct_vs_zero": {
+        "mae": 92.40988137323033,
+        "max": 255.00000000000006,
+        "n": 435400,
+        "rmse": 103.50460391899306,
+        "rounded_gt1": 435207,
+        "rounded_max": 255
+      }
+    },
+    "native_missing_chunks": 0,
+    "near_D109": 435400,
+    "near_center": 435262,
+    "near_zero_area": 0,
+    "near_zero_but_own_ct_gt1": 0,
+    "normal_deviation_gt45": 0,
+    "normal_low_length": 0,
+    "normal_negative_dot": 0,
+    "normal_undefined_cosine": 0,
+    "raw_blocks": 3978,
+    "raw_gt1": 435245,
+    "raw_gt1_and_mapped_positive": 435245,
+    "raw_gt1_and_near_positive": 435231,
+    "raw_nonzero": 435331,
+    "raw_zero": 69,
+    "regions_4": 1044,
+    "regions_8": 1044,
+    "regions_any_gt1": 1044,
+    "regions_every_gt1": 984,
+    "rounded_error_over_one_at_nearest": 0,
+    "same_legacy_rejection_at_new_corners": 1741600
+  },
+  "renderer_comparison": {
+    "both": 29334200,
+    "current_blank": 0,
+    "current_positive_outside": 0,
+    "filled_center": 435274,
+    "lost": 0,
+    "new_center_zero": 6981,
+    "old_blank": 435400,
+    "old_center_zero": 8957,
+    "old_positive_outside": 0,
+    "recovered": 435400,
+    "valid": 29769600
+  },
+  "same_grid_mae": 0.4992001827218741
+}

@@ -1,0 +1,276 @@
+{
+  "archives": {
+    "20250928235954": {
+      "bytes": 11261311036,
+      "name": "PHerc0814-20250928235954-depth109.zip",
+      "parts": [
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20250928235954-depth109.zip.part001",
+          "offset": 0,
+          "sha256": "9b587632ee41581bfd7f57a0a42f5abdd19f19de233f1100179b4442f540b286"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20250928235954-depth109.zip.part002",
+          "offset": 1900000000,
+          "sha256": "d990dab75caf2bb594d7d35fe2ddf3f9fe304f1c2016f05ab695a2e97d4ab35d"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20250928235954-depth109.zip.part003",
+          "offset": 3800000000,
+          "sha256": "1afe58053b8e301d38583d4d65f6abb72b64dac387b0c8cd16929b2a3c866ef7"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20250928235954-depth109.zip.part004",
+          "offset": 5700000000,
+          "sha256": "5b0e59e68e207323ad2c52cf9c01ea2c4c6d4008c25a172d6e2785e2511d0ec9"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20250928235954-depth109.zip.part005",
+          "offset": 7600000000,
+          "sha256": "7ecd0b43413587b37557f68220ee4f7d280b9705cec74c79335c0c6f5415a8c4"
+        },
+        {
+          "bytes": 1761311036,
+          "name": "PHerc0814-20250928235954-depth109.zip.part006",
+          "offset": 9500000000,
+          "sha256": "743bacfc6127d0e9f028c91b5cabb51b839f67730b601070912e16c42f13cfbc"
+        }
+      ],
+      "sha256": "3bfb0e652604a658b0b2c54d5dd1b87229fb46ea38624cefb67baaeb7f251869"
+    },
+    "20260225160055": {
+      "bytes": 7619873564,
+      "name": "PHerc0814-20260225160055-depth109.zip",
+      "parts": [
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260225160055-depth109.zip.part001",
+          "offset": 0,
+          "sha256": "d89332ee73370ac58c5e05705d34f9741eb6a0619b36417a54669ec435f61a33"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260225160055-depth109.zip.part002",
+          "offset": 1900000000,
+          "sha256": "8f297c899a6264b6eede7885f39478d10448bd00dc12d5992c6bb46fc17692f8"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260225160055-depth109.zip.part003",
+          "offset": 3800000000,
+          "sha256": "710be593ca5b2e54f2610c139061df1fcf02844ef47aed1d8a573cc1b324750f"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260225160055-depth109.zip.part004",
+          "offset": 5700000000,
+          "sha256": "339ef310ce9dbe78f6f368e4b559dff756e7fb0cf2948b825e704589192ab372"
+        },
+        {
+          "bytes": 19873564,
+          "name": "PHerc0814-20260225160055-depth109.zip.part005",
+          "offset": 7600000000,
+          "sha256": "5ab5bb98db043258fa723d21cfed091ee49736d0cb7a5f5cf4ffdf68d42b9091"
+        }
+      ],
+      "sha256": "ebfc3a50f3b60569f905c25dde80a85502d850880204163dd90362eb5ac4a130"
+    },
+    "20260226110425": {
+      "bytes": 11205895818,
+      "name": "PHerc0814-20260226110425-depth109.zip",
+      "parts": [
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226110425-depth109.zip.part001",
+          "offset": 0,
+          "sha256": "fac76ab28bbed0d3097d574648783aa1df3d5ab9b6006089a401092a7047d0d0"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226110425-depth109.zip.part002",
+          "offset": 1900000000,
+          "sha256": "b27530daec5d9967de5f60ddcff505303462eef7cc7a63ed218b104b2b161b4f"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226110425-depth109.zip.part003",
+          "offset": 3800000000,
+          "sha256": "15c50ab3d4934b055ba131f09a273294c9439b25694686a1c3c1fb1fb675700e"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226110425-depth109.zip.part004",
+          "offset": 5700000000,
+          "sha256": "560cd49585a9094b0a8fee333ecf59e21068a454fb3a7933a974986badf078f0"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226110425-depth109.zip.part005",
+          "offset": 7600000000,
+          "sha256": "a5d617460a8c26c4d9d15669466f52c141c9b225c5c5689c59d397e426e57882"
+        },
+        {
+          "bytes": 1705895818,
+          "name": "PHerc0814-20260226110425-depth109.zip.part006",
+          "offset": 9500000000,
+          "sha256": "4865a8bdc9ef7d1ce1a90b705bbc31042c5e9c70aadb22e891dbab20a0b791f3"
+        }
+      ],
+      "sha256": "3b5536c297e520cec58d1521408922f3da45cbc9413219626968418ceeabadc1"
+    },
+    "20260226113324": {
+      "bytes": 11558634819,
+      "name": "PHerc0814-20260226113324-depth109.zip",
+      "parts": [
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226113324-depth109.zip.part001",
+          "offset": 0,
+          "sha256": "155e561c082db3c7558a2f227b2417adabf556e67aefb88b4b0ed73d31ffd7f7"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226113324-depth109.zip.part002",
+          "offset": 1900000000,
+          "sha256": "facb066b9471e327cdcc6a1e7595b0e52a296111e320c9dbce309c3537d9e162"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226113324-depth109.zip.part003",
+          "offset": 3800000000,
+          "sha256": "c73db1cde66c6b88cac7ff924e0c0fc093af5a5181e2ff6900fc538bf1289dec"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226113324-depth109.zip.part004",
+          "offset": 5700000000,
+          "sha256": "016735962edc4871135a5f2c8b0db4fb8b0c617d8e3bc14dc6b327df2b94b775"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226113324-depth109.zip.part005",
+          "offset": 7600000000,
+          "sha256": "4d961600ef06a5a56eabce9f3958a99a313456b1c959c0331b68a1f03297d219"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226113324-depth109.zip.part006",
+          "offset": 9500000000,
+          "sha256": "5fa75b5e8c2ef24188c45a1eb82ef6ea04fd2e16bd0c5430113c99825243ae1c"
+        },
+        {
+          "bytes": 158634819,
+          "name": "PHerc0814-20260226113324-depth109.zip.part007",
+          "offset": 11400000000,
+          "sha256": "6433a97fbe67f6f346102329da08c4379b847cce86d86e2f8ad24f8419b3a429"
+        }
+      ],
+      "sha256": "043be0c71f4433838be0de35f30f4da9ee37df995d50d08f1d1e01e7d9670fed"
+    },
+    "20260226121302": {
+      "bytes": 11674686865,
+      "name": "PHerc0814-20260226121302-depth109.zip",
+      "parts": [
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226121302-depth109.zip.part001",
+          "offset": 0,
+          "sha256": "511c911b71793d6a4842ac644c4d0b8c5e522ae5d8451dc84eb141a520b95916"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226121302-depth109.zip.part002",
+          "offset": 1900000000,
+          "sha256": "bd490d7bc72032d5581b8f6d16160fed77565d31f398889aa5a99a5e67b260f9"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226121302-depth109.zip.part003",
+          "offset": 3800000000,
+          "sha256": "cd15dc20954d88b499a4150147c88e284f47c4b515db1ae2345ea4e217d9bb3a"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226121302-depth109.zip.part004",
+          "offset": 5700000000,
+          "sha256": "f982f168e7ed5c3a8ae043d56435e9ccf1b3e8f8961b7307df94bc8ddf0cb748"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226121302-depth109.zip.part005",
+          "offset": 7600000000,
+          "sha256": "a8d135725ad943caa581238b81f53aa4f99203baf58f96fdb3607f8c7e1ecebc"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226121302-depth109.zip.part006",
+          "offset": 9500000000,
+          "sha256": "8d53df76c330883afcd34f1eef56756136e49a27be726159c1fcadab7b6989bd"
+        },
+        {
+          "bytes": 274686865,
+          "name": "PHerc0814-20260226121302-depth109.zip.part007",
+          "offset": 11400000000,
+          "sha256": "2431db071930859c84db7d76d4700949d191a583a8c9724c3b6effea227cd527"
+        }
+      ],
+      "sha256": "963e3384d076bc7e83caf4d7abe66f654eccfb8b4f184f11b9b5f60f262c21eb"
+    },
+    "20260226123353": {
+      "bytes": 11706062097,
+      "name": "PHerc0814-20260226123353-depth109.zip",
+      "parts": [
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226123353-depth109.zip.part001",
+          "offset": 0,
+          "sha256": "016f068343069d473b23d10ead6220f20fb7af4a6ab1296ebdf347c546ac186f"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226123353-depth109.zip.part002",
+          "offset": 1900000000,
+          "sha256": "14a98fb6842eb43d6add4d81343ef6a7da49c5317aef41f6251d997d42d79526"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226123353-depth109.zip.part003",
+          "offset": 3800000000,
+          "sha256": "ecf000bee24e9fdd1a5f2f6377645657cb4dbe5cd50dea4ee67ba39b5918ecf2"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226123353-depth109.zip.part004",
+          "offset": 5700000000,
+          "sha256": "cb476ca672c0ca34388abcec70c6f8ebb611b553f34469c9ea64b6cb0f5e3107"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226123353-depth109.zip.part005",
+          "offset": 7600000000,
+          "sha256": "ac4d8d0e363eb621b47b1c8b470fd5eb5f2ef59d03e2fd49e1ac12d533979a2d"
+        },
+        {
+          "bytes": 1900000000,
+          "name": "PHerc0814-20260226123353-depth109.zip.part006",
+          "offset": 9500000000,
+          "sha256": "139f85d7778ccdfe32ec5d73d0a377de0c9e244f3d32528dedd6bc70c046e414"
+        },
+        {
+          "bytes": 306062097,
+          "name": "PHerc0814-20260226123353-depth109.zip.part007",
+          "offset": 11400000000,
+          "sha256": "a461cd82b7ccfb428fe11b8686a4bbe35021a18b362a83ad19f6dd00bc0e6fd0"
+        }
+      ],
+      "sha256": "a888d673fba79640d852dd1711591f1a76e136dfdae953142848b351bc550e32"
+    }
+  },
+  "depth_manifest": "e6b024690c7e0a4d2a39e7f6c4d742f2d0c7310e57284570f7b98a45f1a4009b",
+  "part_bytes": 1900000000
+}

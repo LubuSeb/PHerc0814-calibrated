@@ -1,0 +1,499 @@
+{
+  "distinct": {
+    "n": 546393,
+    "rev109": 27,
+    "rev62": 58,
+    "both": 5
+  },
+  "duplicated": {
+    "n": 21484,
+    "rev109": 4,
+    "rev62": 2,
+    "both": 0
+  },
+  "crop_observations": {
+    "n": 567877,
+    "rev109": 31,
+    "rev62": 60,
+    "both": 5
+  },
+  "excluded": 581,
+  "note": "Counts at nominal archive centers by segment, row and column. Each distinct entry is counted once. rev109 and rev62 count positions where mean absolute error is lower for an entirely reversed archive than for the stored order. In the 62-plane comparison, reverse before selecting 23 through 84.",
+  "follow_up": "Descriptive check at all 27 distinct full-depth exceptions. Each row for radius r gives the count favoring stored order, count favoring reversed, medians across positions of the mean absolute errors for stored and reversed. Exclude center, pair positions from 54-r through 54+r. Reversal is tested by changing archive Z order only. Radius choices are supplementary. The count of ties is 27 minus the first two counts.",
+  "radii": {
+    "1": [
+      25,
+      1,
+      0.605018987057111,
+      4.503732704896883
+    ],
+    "2": [
+      27,
+      0,
+      1.0679264438462246,
+      4.988784260058843
+    ],
+    "4": [
+      26,
+      1,
+      1.7282001538110539,
+      5.829849897390011
+    ],
+    "8": [
+      27,
+      0,
+      3.1213815047887623,
+      8.43233626808263
+    ],
+    "12": [
+      26,
+      1,
+      4.313752575107795,
+      9.043208332402799
+    ],
+    "16": [
+      26,
+      1,
+      6.125386483524077,
+      12.917065794141926
+    ],
+    "24": [
+      22,
+      5,
+      11.90349624410112,
+      17.46867590113457
+    ],
+    "31": [
+      21,
+      6,
+      16.62574765290736,
+      21.7186780493761
+    ],
+    "40": [
+      17,
+      10,
+      23.63481528375223,
+      23.677334337796026
+    ],
+    "48": [
+      6,
+      21,
+      28.805205172308472,
+      25.820134888728358
+    ],
+    "54": [
+      0,
+      27,
+      30.48068005214712,
+      28.500549981367637
+    ]
+  },
+  "history_sha256": "c03ccf5d1e4cb4bae8df54bbac329e2dc58bf268ee7cd9bf2742f185b534bccf",
+  "locations": [
+    {
+      "segment": "20250928235954",
+      "archive_yx": [
+        774,
+        827
+      ],
+      "calibrated_yx": [
+        3022.0774276027705,
+        3229.005924693708
+      ],
+      "mae_stored_then_reverse": [
+        19.30230548881823,
+        17.906840742841
+      ]
+    },
+    {
+      "segment": "20250928235954",
+      "archive_yx": [
+        774,
+        828
+      ],
+      "calibrated_yx": [
+        3022.0774276027705,
+        3232.9083841759666
+      ],
+      "mae_stored_then_reverse": [
+        21.294303980963186,
+        17.05595655306383
+      ]
+    },
+    {
+      "segment": "20260225160055",
+      "archive_yx": [
+        964,
+        2050
+      ],
+      "calibrated_yx": [
+        3763.2742214193395,
+        8001.369633214307
+      ],
+      "mae_stored_then_reverse": [
+        19.36905005597814,
+        18.013271877964947
+      ]
+    },
+    {
+      "segment": "20260225160055",
+      "archive_yx": [
+        964,
+        2067
+      ],
+      "calibrated_yx": [
+        3763.2742214193395,
+        8067.711444412697
+      ],
+      "mae_stored_then_reverse": [
+        20.171920754747703,
+        19.621997420759723
+      ]
+    },
+    {
+      "segment": "20260225160055",
+      "archive_yx": [
+        964,
+        2068
+      ],
+      "calibrated_yx": [
+        3763.2742214193395,
+        8071.613903894956
+      ],
+      "mae_stored_then_reverse": [
+        23.004437037653044,
+        22.425248114778956
+      ]
+    },
+    {
+      "segment": "20260225160055",
+      "archive_yx": [
+        964,
+        2069
+      ],
+      "calibrated_yx": [
+        3763.2742214193395,
+        8075.5163633772145
+      ],
+      "mae_stored_then_reverse": [
+        27.2388180423302,
+        24.57468136643873
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        749,
+        3821
+      ],
+      "calibrated_yx": [
+        2924.155344843189,
+        14912.911997387431
+      ],
+      "mae_stored_then_reverse": [
+        22.35918708132046,
+        20.357357445735758
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        764,
+        3729
+      ],
+      "calibrated_yx": [
+        2982.692237077063,
+        14553.885725019672
+      ],
+      "mae_stored_then_reverse": [
+        32.746301447251454,
+        28.924825354642373
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        767,
+        3731
+      ],
+      "calibrated_yx": [
+        2994.399615523838,
+        14561.690643984188
+      ],
+      "mae_stored_then_reverse": [
+        34.171417844031616,
+        27.93279028334705
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        768,
+        3710
+      ],
+      "calibrated_yx": [
+        2998.302075006096,
+        14479.738994856765
+      ],
+      "mae_stored_then_reverse": [
+        16.617308506054943,
+        16.113550609812954
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        769,
+        3674
+      ],
+      "calibrated_yx": [
+        3002.204534488354,
+        14339.250453495468
+      ],
+      "mae_stored_then_reverse": [
+        40.062545604918505,
+        38.33478286514965
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        769,
+        3675
+      ],
+      "calibrated_yx": [
+        3002.204534488354,
+        14343.152912977726
+      ],
+      "mae_stored_then_reverse": [
+        41.49287972823289,
+        39.786781934826465
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        769,
+        3676
+      ],
+      "calibrated_yx": [
+        3002.204534488354,
+        14347.055372459985
+      ],
+      "mae_stored_then_reverse": [
+        44.48338125705287,
+        39.65862758579064
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        769,
+        3687
+      ],
+      "calibrated_yx": [
+        3002.204534488354,
+        14389.982426764826
+      ],
+      "mae_stored_then_reverse": [
+        41.72713651488503,
+        41.388070445279105
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        769,
+        3708
+      ],
+      "calibrated_yx": [
+        3002.204534488354,
+        14471.934075892248
+      ],
+      "mae_stored_then_reverse": [
+        28.562078894039274,
+        28.239925832300404
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        770,
+        3691
+      ],
+      "calibrated_yx": [
+        3006.1069939706126,
+        14405.592264693858
+      ],
+      "mae_stored_then_reverse": [
+        42.63031650413842,
+        37.006818672509766
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        770,
+        3734
+      ],
+      "calibrated_yx": [
+        3006.1069939706126,
+        14573.398022430963
+      ],
+      "mae_stored_then_reverse": [
+        37.603249614670474,
+        36.9233731703231
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        770,
+        3735
+      ],
+      "calibrated_yx": [
+        3006.1069939706126,
+        14577.300481913222
+      ],
+      "mae_stored_then_reverse": [
+        40.37974515517253,
+        39.240331483569676
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        771,
+        3734
+      ],
+      "calibrated_yx": [
+        3010.0094534528707,
+        14573.398022430963
+      ],
+      "mae_stored_then_reverse": [
+        37.64775104299736,
+        34.858611322874346
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        771,
+        3739
+      ],
+      "calibrated_yx": [
+        3010.0094534528707,
+        14592.910319842254
+      ],
+      "mae_stored_then_reverse": [
+        36.20172502104882,
+        35.317456728617664
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        772,
+        3676
+      ],
+      "calibrated_yx": [
+        3013.911912935129,
+        14347.055372459985
+      ],
+      "mae_stored_then_reverse": [
+        30.2129718189471,
+        30.06986975073817
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        772,
+        3677
+      ],
+      "calibrated_yx": [
+        3013.911912935129,
+        14350.957831942242
+      ],
+      "mae_stored_then_reverse": [
+        31.674646344858534,
+        28.776433279362056
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        773,
+        3709
+      ],
+      "calibrated_yx": [
+        3017.8143724173874,
+        14475.836535374507
+      ],
+      "mae_stored_then_reverse": [
+        20.5473729533395,
+        19.520587844169057
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        773,
+        3710
+      ],
+      "calibrated_yx": [
+        3017.8143724173874,
+        14479.738994856765
+      ],
+      "mae_stored_then_reverse": [
+        26.95779824314204,
+        23.458853588377536
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        774,
+        3701
+      ],
+      "calibrated_yx": [
+        3021.7168318996455,
+        14444.61685951644
+      ],
+      "mae_stored_then_reverse": [
+        26.02316101599892,
+        20.98973028206901
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        789,
+        3629
+      ],
+      "calibrated_yx": [
+        3080.2537241335194,
+        14163.639776793847
+      ],
+      "mae_stored_then_reverse": [
+        34.99642642902012,
+        34.17020361517738
+      ]
+    },
+    {
+      "segment": "20260226123353",
+      "archive_yx": [
+        409,
+        755
+      ],
+      "calibrated_yx": [
+        1597.3191208753815,
+        2947.9712247836137
+      ],
+      "mae_stored_then_reverse": [
+        20.058713307787343,
+        18.544131395506746
+      ]
+    }
+  ]
+}

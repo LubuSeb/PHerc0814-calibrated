@@ -1,0 +1,27 @@
+{
+  "order": "109 by 384 by 384 uint8 values, plane, row, column. Archive values repeated on the calibrated grid. Each browser check included both full CT arrays, both contrast settings and depth strips at two rows.",
+  "examples": [
+    {
+      "name": "Planes-20260225160055.html",
+      "segment": "20260225160055",
+      "bytes": 22887658,
+      "sha256": "c907d16db0f3469d755e7462f5e6ec25c1d2719264f7f7deec40c2a767a53a54",
+      "native_ct_sha256": "164892d64bcb451ce5d3707441561eb4612d14be175e37b6ece16b9faa7c16ae",
+      "archive_nearest_sha256": "52262ad195753a158e4a89b941036fceff4c1cee118264718b2374db40e12d84",
+      "canvas_values_checked": 64458240,
+      "profile_rows_checked": 218,
+      "center_separation_um": 4.443494025451893
+    },
+    {
+      "name": "Planes-20260226123353.html",
+      "segment": "20260226123353",
+      "bytes": 22887671,
+      "sha256": "dc60be992fda31f01a5a14e6553c71f8a927fe1d12c41fa7e4e8318c464a4888",
+      "native_ct_sha256": "f5b3ed7660486b5062483edd2f94b32089100d24b858adc5ef6e244b58975bfa",
+      "archive_nearest_sha256": "45e9dbb4325a0f929cd541ac66769bf2ce97a86c4342895e63682a92c2e79de3",
+      "canvas_values_checked": 64458240,
+      "profile_rows_checked": 218,
+      "center_separation_um": 3.6737778904606837
+    }
+  ]
+}

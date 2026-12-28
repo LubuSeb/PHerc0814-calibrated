@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PHerc0814 · Surface comparison</title>
+<link rel="icon" href="data:,">
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="brand"><svg width="37" height="32" viewBox="0 0 42 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 14C12 13 14 2 24 6S33 9 40 6M2 21C12 20 14 9 24 13S33 16 40 13M2 28C12 27 14 16 24 20S33 23 40 20"/><path stroke="#b94d2f" d="M19 2l5 31"/></g></svg>PHerc0814</div><div class="tag">March 2026 <span>·</span> <b id="sid"></b></div></header>
+<main>
+ <div class="intro">
+  <div><h1>Surface comparison</h1><p id="coverage"></p></div>
+  <form id="locator">
+   <label>Row<input id="row" type="number" step="1" min="0" required></label>
+   <label>Column<input id="col" type="number" step="1" min="0" required></label>
+   <button type="submit">Go</button>
+  </form>
+ </div>
+ <div class="controls">
+  <div class="links" id="links">
+   <button id="example">Example</button><button id="earlier">Earlier sample</button><button id="limited">Limited context</button><button id="gap">Archive gap</button><button id="corner">Mesh edge</button><button id="bend">Bend</button>
+  </div>
+  <div class="zoom"><button id="fit">Fit</button><button id="native">1:1</button><button id="out" aria-label="Zoom out">−</button><output id="zoom"></output><button id="in" aria-label="Zoom in">+</button></div>
+ </div>
+ <p id="warning" role="alert" hidden></p>
+ <div class="pair">
+  <section><div class="heading"><h2>Reference CT</h2><div class="tabs" id="sources"><button id="archive" aria-pressed="true">Archive</button><button id="fresh" aria-pressed="false">Fresh</button></div></div>
+   <div class="frame"><canvas id="left" tabindex="0" aria-label="Reference CT. Arrow keys move the selected point."></canvas><div class="plate"><span id="bar"></span><span id="span"></span></div></div>
+   <div class="caption"><span id="leftnote"></span><span>CT <b id="leftValue"></b></span></div>
+  </section>
+  <section><div class="heading"><h2>Calibrated</h2><div class="tabs" id="modes"><button id="ct" aria-pressed="true">CT</button><button id="overlay" aria-pressed="false">Overlay</button><button id="score" aria-pressed="false">Score</button><button id="masks" aria-pressed="false">Masks</button></div></div>
+   <div class="frame"><canvas id="right" tabindex="0" aria-label="Calibrated CT and optional scores. Arrow keys move the selected point."></canvas></div>
+   <div class="caption"><span id="legend"></span><span>CT <b id="rightValue"></b></span></div>
+  </section>
+ </div>
+ <div class="settings">
+  <div class="links">
+   <label class="tick"><input id="restricted" type="checkbox" checked>Complete context only</label>
+   <label class="tick"><input id="boost" type="checkbox">Boost CT contrast</label>
+  </div>
+  <span id="scale"></span><span id="loading" role="status">Opening local tiles…</span>
+ </div>
+ <section class="band">
+  <div><h3>March pixel</h3><span id="rc"></span></div>
+  <div><h3>Archive pixel</h3><span id="old"></span></div>
+  <div><h3>Model score</h3><span id="code"></span></div>
+  <div class="state"><h3>Selected location</h3><span id="why"></span></div>
+ </section>
+ <div class="hint">Click to inspect. Drag either image to pan. Scroll to zoom. Arrow keys move one pixel.</div>
+ <details>
+  <summary>Scan coordinates and crop command</summary>
+  <div class="addresses">
+   <div><h3>March XYZ</h3><span id="march"></span></div>
+   <div><h3>August XYZ</h3><span id="aug"></span></div>
+   <div><h3>Nearest August row and column</h3><span id="coarse"></span></div>
+  </div>
+  <p>These are level-zero scanner voxels at matching knots on the two published meshes. Nearest pixels use the native single-precision mesh coordinate on each axis. Ties in this coordinate go to the higher pixel. A matching address gives no guarantee of local alignment. Both archived and August grids use 20 pixels per knot interval.</p>
+  <p>From the kit, replace <code>MAPS</code> and <code>RESTORED</code> inside the quotes with paths to <code>maps</code> and <code>restored</code>. Use a fresh output name. The command uses the selected mask and preserves the floating-point score.</p>
+  <pre id="command"></pre>
+  <p id="prior"></p>
+ </details>
+ <details>
+  <summary>How to read the comparison</summary>
+  <div class="methods">
+   <div><h3>Chart and archive</h3>
+    <p>Both images refer to plane 54 of 109 on the March 2026 scan. The fresh grid samples the original CT every 2.399 µm on the flattened chart. The archive maps the nearest old center at 9.362 µm spacing to each position. This deliberately shows the old pixel grid. The separate six-field comparison uses cubic enlargement. The nominal scale bar applies to the chart. Stretch varies over the actual papyrus.</p>
+    <p>Hatching means a location is excluded or missing. A dark CT pixel may be valid. A gap in the archived stack indicates a blank column within mesh support. Rendering again at the old spacing also recovers such columns. The archive cannot show data outside the chart.</p>
+   </div>
+   <div><h3>Scores and coverage</h3>
+    <p>All displayed scores come from this complete chart. Earlier sample, where available, goes to the same location used in the earlier CPU map. Canonical predictions combine 256-pixel windows with 128-pixel steps and a final window flush against each end. The underlying logits are four times coarser along each axis. A score of zero is possible. Outside the mask a score is unknown. These relative model outputs do not establish ink, sheet identity or text.</p>
+    <p>Complete context requires signal in all contributing windows and excludes windows touching a local orientation warning. Disabling it shows predictions at every supported pixel. This check is local. These six surfaces can overlap. The earlier separation test covered only two regions.</p>
+   </div>
+  </div>
+  <p>Overview levels use repeated two-by-two means with repeated borders. Every sample in a group must qualify for the displayed score. In Masks, red marks any bend inside a group on the mesh. Zoom to 1:1 for individual pixels. Cursor values always use the full resolution data. Boost CT contrast maps 25–185 to black–white without changing the displayed numbers.</p>
+ </details>
+ <noscript>Enable JavaScript to compare the embedded images. All data are included.</noscript>
+</main>
+<footer><span>PHerc0814 · Registration <code id="receipt"></code></span><span id="dimensions"></span></footer>
+<div class="credit">G. Angelotti, S. Parsons, S. Johnson, E. R. Dal Prà, J. Rudolph, P. Tafforeau, A. Mirone, P. Henderson, H. Schilling, F. McDonald, D. Josey, Y. Nader, C. S. Parker and W. B. Seales. <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge — CT Scans of Herculaneum Papyri</a>. Vesuvius Challenge. <a href="https://scrollprize.org/data#licenses">Data terms</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified. Derived views include rerendered CT, model scores and masks. <a href="https://github.com/ScrollPrize/villa/issues/3153">Original spacing report</a>.</div>
+<script id="data" type="application/json">__META__</script>
+__TILES__
+<script>__PROGRAM__</script>
+</body></html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find an archive point · PHerc0814</title>
+<link rel="icon" href="data:,"><style>__STYLE__</style>
+</head>
+<body>
+<header><div class="brand"><svg width="37" height="32" viewBox="0 0 42 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 14C12 13 14 2 24 6S33 9 40 6M2 21C12 20 14 9 24 13S33 16 40 13M2 28C12 27 14 16 24 20S33 23 40 20"/><path stroke="#b94d2f" d="M19 2l5 31"/></g></svg> PHerc0814</div><div class="stamp">March 2026 <span>·</span> <b>Surface review</b></div></header>
+<main>
+<section class="intro">
+<div><h1>Find an archive point</h1>
+<p>Follow a mark from the original prediction to a calibrated chart.</p></div>
+<div class="field"><label for="surface">Surface</label><select id="surface"></select></div>
+</section>
+<p id="loading" role="status">Decoding the local image…</p>
+<p id="error" role="alert" hidden></p>
+<div id="work" hidden>
+<section aria-label="Published March grid" class="view">
+  <div class="heading"><h2>Original prediction</h2><label class="inline"><input id="contrast" type="checkbox" checked> Lift shadows</label></div>
+  <div class="plate"><canvas id="overview" tabindex="0" aria-label="Full archive prediction. Click to set a mark or use arrow keys to move it."></canvas></div>
+  <div class="footline"><span id="dimensions"></span><span>Click to move · Arrow keys for one pixel</span></div>
+  <div class="detailHeading">
+    <h3>At the mark</h3>
+    <div class="group" id="span" aria-label="Detail width"><button data-side="65">65 px</button><button data-side="193" aria-pressed="true">193 px</button><button data-side="385">385 px</button></div>
+  </div>
+  <div class="pair">
+    <div><div class="caption"><span>Original</span><b id="originalCode"></b></div><canvas id="archive" tabindex="0" aria-label="Original codes around the mark. Click or use arrow keys to move."></canvas></div>
+    <div><div class="caption"><span>Nearest new value</span><b id="newCode"></b></div><canvas id="fresh" tabindex="0" aria-label="New scores at the nearest corrected points. Click or use arrow keys to move."></canvas></div>
+  </div>
+  <p class="hint">Both views use the original grid. Hatching marks missing data. These are 8-bit model outputs. A change in brightness alone cannot establish ink.</p>
+</section>
+<aside aria-label="Coordinate transfer">
+  <div class="find"><h2>Archive address</h2>
+  <p class="hint">Enter a zero-based point from the full March TIFF.</p>
+  <form id="address">
+    <div class="field"><label for="row">Row</label><input id="row" type="number" step="1" min="0" required></div>
+    <div class="field"><label for="col">Column</label><input id="col" type="number" step="1" min="0" required></div>
+    <button class="secondary" type="submit">Locate</button>
+  </form>
+  <div id="examples" class="group"><button id="example">Example</button><button id="gap">Archive gap</button><button id="limited">Limited context</button></div></div>
+  <div class="result" aria-live="polite">
+    <div class="line"><h3>Calibrated address</h3><span>2.399 µm</span></div>
+    <div id="destination"></div>
+    <p id="status"></p><p id="cells"></p>
+  </div>
+  <a id="open" class="action" target="_blank" rel="noopener">Open full chart <span aria-hidden="true">↗</span></a>
+  <p id="nextFile" class="hint"></p>
+  <div class="section">
+    <div class="line"><h3>Rebuild 109 planes</h3><span id="budget"></span></div>
+    <p id="method" class="hint"></p>
+    <div id="copyBox"><pre id="snippet" tabindex="0"></pre><button id="copy" aria-label="Copy the command">Copy</button></div>
+    <p class="hint" id="notice"></p>
+  </div>
+  <div class="section">
+    <h3>Original scanner position</h3>
+    <p id="xyz"></p>
+    <p id="support" class="hint"></p>
+    <button id="bookmark">Save Villa point <span aria-hidden="true">↓</span></button>
+    <p id="saved" role="status"></p>
+    <div id="scans" hidden>
+      <div class="line"><h3>Open original CT</h3><span>Online</span></div>
+      <div class="rawLinks">
+        <a id="ct-march" target="_blank" rel="noopener noreferrer" hidden>March <span aria-hidden="true">↗</span></a>
+        <a id="ct-august" target="_blank" rel="noopener noreferrer" hidden>August <span aria-hidden="true">↗</span></a>
+        <a id="ct-may" target="_blank" rel="noopener noreferrer" hidden>May estimate <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="hint">Each link opens the public scanner in Neuroglancer and can download several blocks. Check nearby tissue for alignment. <span id="noMay"></span></p>
+    </div>
+  </div>
+</aside>
+</div>
+<details><summary>Coordinate conventions and file identities</summary>
+<div class="notes">
+  <p>Use a full, unrotated prediction from the March scan, volume 20260309142202. Crops, previews and other pyramid levels have different coordinates. The original prediction has 20 positions per mesh interval. The corresponding nominal pitch is 9.362 µm. A corrected position is the nearest pixel to that center on the finer raster. Several corrected positions lead back to one archive address. The reported ranges include both ends.</p>
+  <p>These images show model display values, with the same intensity curve applied to both. The new crop samples the full March chart at the nearest corrected pixels, one per old center. The complete chart preserves the underlying floating-point predictions, support and context. Open that chart for fresh scanner data. The detector predicts on a coarser grid than the CT. No annotations or letter readings are supplied.</p>
+  <p>A Villa point uses the original nominal center on the bilinear mesh. Coordinates are XYZ voxels at full scan resolution. The automatic surface link can miss a point or project to a different pixel, particularly where a sheet bends. Use the same volume and surface and keep the original mark. Check the return address with <code>check_bookmark.py --require-link</code> in the kit.</p>
+  <p>March uses the original mark. August uses the same location on its T2 mesh. May uses the published mesh at a normalized position where available. Neither transfer guarantees that tissue aligns. Links use unrounded scanner XYZ. They require a network connection and are separate from the download estimate.</p>
+  <p>Install the preview dependencies, run the command from the kit directory and choose a new output directory each time. The limit covers raw CT blocks. Additional headers, mesh files and historical samples are small separate downloads. Open <code>compare.html</code> inside the output directory.</p>
+</div>
+<dl><dt>Original prediction</dt><dd><a id="origin" target="_blank" rel="noopener noreferrer"></a></dd>
+<dt>Original file SHA-256</dt><dd id="srcHash"></dd>
+<dt>Chart registration SHA-256</dt><dd id="regHash"></dd>
+<dt>Locator data SHA-256</dt><dd id="pixHash"></dd></dl>
+</details>
+</main>
+<footer><span>PHerc0814 · March archive</span><div>G. Angelotti, S. Parsons, S. Johnson, E. R. Dal Prà, J. Rudolph, P. Tafforeau, A. Mirone, P. Henderson, H. Schilling, F. McDonald, D. Josey, Y. Nader, C. S. Parker and W. B. Seales. <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge — CT Scans of Herculaneum Papyri</a>. Vesuvius Challenge. <a href="https://scrollprize.org/data#licenses">Data terms</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified. Derived views compare archived and newly sampled data. <a href="https://github.com/ScrollPrize/villa/issues/3153">Original spacing report</a>.</div></footer>
+<script id="data" type="application/json">__BUNDLE__</script>
+<script>__PROGRAM__</script>
+</body></html>

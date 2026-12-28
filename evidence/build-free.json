@@ -1,0 +1,264 @@
+{
+  "by_mode": {
+    "coarse": {
+      "active": 2090,
+      "supported": 29769600,
+      "tiles": 3122,
+      "voxels": 1423076400
+    },
+    "coarse28": {
+      "active": 2090,
+      "supported": 29769600,
+      "tiles": 3122,
+      "voxels": 1374004800
+    },
+    "fine": {
+      "active": 28773,
+      "supported": 453377993,
+      "tiles": 46282,
+      "voxels": 81457855802
+    }
+  },
+  "check": "Each tile matches the recorded Villa SHA-256, full tile shape and central slab support. Includes edge and empty tiles.",
+  "detail": {
+    "20250928235954-coarse": {
+      "active": 359,
+      "shape_zyx": [
+        29,
+        2340,
+        3480
+      ],
+      "supported": 5177200,
+      "tiles": 532,
+      "voxels": 236152800
+    },
+    "20250928235954-coarse28": {
+      "active": 359,
+      "shape_zyx": [
+        28,
+        2340,
+        3480
+      ],
+      "supported": 5177200,
+      "tiles": 532,
+      "voxels": 228009600
+    },
+    "20250928235954-fine": {
+      "active": 4988,
+      "shape_zyx": [
+        109,
+        9132,
+        13581
+      ],
+      "supported": 78846175,
+      "tiles": 7704,
+      "voxels": 13518364428
+    },
+    "20260225160055-coarse": {
+      "active": 249,
+      "shape_zyx": [
+        29,
+        2560,
+        2540
+      ],
+      "supported": 3456000,
+      "tiles": 400,
+      "voxels": 188569600
+    },
+    "20260225160055-coarse28": {
+      "active": 249,
+      "shape_zyx": [
+        28,
+        2560,
+        2540
+      ],
+      "supported": 3456000,
+      "tiles": 400,
+      "voxels": 182067200
+    },
+    "20260225160055-fine": {
+      "active": 3362,
+      "shape_zyx": [
+        109,
+        9990,
+        9912
+      ],
+      "supported": 52632002,
+      "tiles": 6162,
+      "voxels": 10793275920
+    },
+    "20260226110425-coarse": {
+      "active": 360,
+      "shape_zyx": [
+        29,
+        2300,
+        3720
+      ],
+      "supported": 5150400,
+      "tiles": 540,
+      "voxels": 248124000
+    },
+    "20260226110425-coarse28": {
+      "active": 360,
+      "shape_zyx": [
+        28,
+        2300,
+        3720
+      ],
+      "supported": 5150400,
+      "tiles": 540,
+      "voxels": 239568000
+    },
+    "20260226110425-fine": {
+      "active": 4970,
+      "shape_zyx": [
+        109,
+        8976,
+        14517
+      ],
+      "supported": 78439563,
+      "tiles": 8094,
+      "voxels": 14203200528
+    },
+    "20260226113324-coarse": {
+      "active": 372,
+      "shape_zyx": [
+        29,
+        2320,
+        3840
+      ],
+      "supported": 5308000,
+      "tiles": 570,
+      "voxels": 258355200
+    },
+    "20260226113324-coarse28": {
+      "active": 372,
+      "shape_zyx": [
+        28,
+        2320,
+        3840
+      ],
+      "supported": 5308000,
+      "tiles": 570,
+      "voxels": 249446400
+    },
+    "20260226113324-fine": {
+      "active": 5120,
+      "shape_zyx": [
+        109,
+        9054,
+        14985
+      ],
+      "supported": 80838844,
+      "tiles": 8378,
+      "voxels": 14788486710
+    },
+    "20260226121302-coarse": {
+      "active": 375,
+      "shape_zyx": [
+        29,
+        2360,
+        3840
+      ],
+      "supported": 5351600,
+      "tiles": 570,
+      "voxels": 262809600
+    },
+    "20260226121302-coarse28": {
+      "active": 375,
+      "shape_zyx": [
+        28,
+        2360,
+        3840
+      ],
+      "supported": 5351600,
+      "tiles": 570,
+      "voxels": 253747200
+    },
+    "20260226121302-fine": {
+      "active": 5182,
+      "shape_zyx": [
+        109,
+        9210,
+        14985
+      ],
+      "supported": 81502389,
+      "tiles": 8496,
+      "voxels": 15043291650
+    },
+    "20260226123353-coarse": {
+      "active": 375,
+      "shape_zyx": [
+        29,
+        1820,
+        4340
+      ],
+      "supported": 5326400,
+      "tiles": 510,
+      "voxels": 229065200
+    },
+    "20260226123353-coarse28": {
+      "active": 375,
+      "shape_zyx": [
+        28,
+        1820,
+        4340
+      ],
+      "supported": 5326400,
+      "tiles": 510,
+      "voxels": 221166400
+    },
+    "20260226123353-fine": {
+      "active": 5151,
+      "shape_zyx": [
+        109,
+        7102,
+        16937
+      ],
+      "supported": 81119020,
+      "tiles": 7448,
+      "voxels": 13111236566
+    }
+  },
+  "failures": 0,
+  "index": "52bcaaa2e38857832f90f33ff5b1fc3fa3f382f437e1a8b948446154dcd978e2",
+  "measurements": {
+    "august1": {
+      "numpy": "2.5.5",
+      "record": "1c11dbcfd1b3dbcc096f1bc5435f72894a0e6fb42c3b240b5fecdada024d713f",
+      "rows": "c7ee6ac0e74efa23200147b558d94bf12aad4fb3724140b91370a2bd65094627",
+      "sources": 1776,
+      "tiles": 4180
+    },
+    "emptyAug1": {
+      "numpy": "2.5.5",
+      "record": "aed77a1cf73c88249bbeff04a5ba76565dc8c71b4bd36b04691a39c2d2c43d09",
+      "rows": "83702dd7f78892b502a48f02501c3890ac8181ee0155b9eec23532152c1f1706",
+      "sources": 0,
+      "tiles": 2064
+    },
+    "emptyMar1": {
+      "numpy": "2.5.5",
+      "record": "5390d14aa6f4c14d89ada1b89efa1d5c821b051f0f23bd1d0961756fbe1511eb",
+      "rows": "3f31a80ce2b89cc494a07e349b186c405404d4211e667b0c2adc538ec92e8d86",
+      "sources": 0,
+      "tiles": 17509
+    },
+    "march1": {
+      "numpy": "2.5.5",
+      "record": "271ac967f33f846df93bb7a45d48f3e92f21ac8b0bcb6a352a471a2c1d23ed68",
+      "rows": "378945f0bf4c82b9a4bd26a125513a01ffa61e078e3153c2a6e5b760cfe12999",
+      "sources": 39353,
+      "tiles": 28773
+    }
+  },
+  "reference": "278b7e52b59c6c1744f7ed51915d2cb87d93a437858cff6ea9e351c7955756f5",
+  "run": "Windows CPU. NumPy versus unmodified Villa. Level zero, ZYX, uint8.",
+  "software": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+  "total": {
+    "active": 32953,
+    "supported": 512917193,
+    "tiles": 52526,
+    "voxels": 84254937002
+  }
+}

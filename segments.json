@@ -1,0 +1,164 @@
+{
+  "20250928235954": {
+    "grid_rc": [
+      117,
+      174
+    ],
+    "valid_vertices": 13235,
+    "meshes": {
+      "coarse": {
+        "key": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/mesh/20250928235954-on-20250804134230-9.362um-t2.tifxyz",
+        "sha256": {
+          "meta.json": "5e2153201276827d813b4e38a2dc3e66f39007901abd5641a3e6336584607d88",
+          "x.tif": "80ddbb4a03790c49bfee2de4852ffa69d0e611fb461a5cca58741610816e9ea8",
+          "y.tif": "232ba7464cc86301063529e40b55eecb620a32fee80863b687cfb0fbd0b6598d",
+          "z.tif": "d8927c933cbf22291d66df9df95aa119a811b86f873b38d0caec284d96e5e1bd"
+        }
+      },
+      "fine": {
+        "key": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/mesh/20250928235954-on-20260309142202-2.399um.tifxyz",
+        "sha256": {
+          "meta.json": "384f3194ce3818795b9bb8795ce57794d6bbfbb733e54490e02420f691533045",
+          "x.tif": "0fb63463ab1166717d9fa2e75b6374f2552535a87cbace5554afa01635bf3b91",
+          "y.tif": "c75f90b914b77879d578e4316bae2f16f97b80e50f81b7b2b8701ee28461ce1c",
+          "z.tif": "363705985df009ba3e4ab265ba0014abedd7ab0c25d4e16ea1c38d3daf9a6e7a"
+        }
+      }
+    }
+  },
+  "20260225160055": {
+    "grid_rc": [
+      128,
+      127
+    ],
+    "valid_vertices": 8891,
+    "meshes": {
+      "coarse": {
+        "key": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/mesh/20260225160055-on-20250804134230-9.362um-t2.tifxyz",
+        "sha256": {
+          "meta.json": "4b8f8509c007b01b559e5a06e42cf97cde92ee493965f8695d589209ba9af9fa",
+          "x.tif": "4158dcc428f61ab1f4429bbb4929b52e7159677ad66e60f1eb5ed331858809fd",
+          "y.tif": "146fb1436c111cc69259a0590c9d46fb3ccfedf8b73ab5d0864dc9755038b80c",
+          "z.tif": "5a64c2d2bd5b60f0c963d01daee1a402e2209029e573064ba50ada4396c54e77"
+        }
+      },
+      "fine": {
+        "key": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/mesh/20260225160055-on-20260309142202-2.399um.tifxyz",
+        "sha256": {
+          "meta.json": "603e6e357dc0745fa1513048674dbe02b462fdb50acc09676a6b111194995d21",
+          "x.tif": "6884b3ce14735e92a58b5ba654c89528df3851c4e52e971ab11a743ad6097223",
+          "y.tif": "15ea60aa8fdf22bb7f24699a85653f40c635ed3d8b19bee360a35cc6b8a92410",
+          "z.tif": "2c0b3e1aa5e741b9445d71df401ee60c51613c76be34425dcbb8fe4c1e31bda5"
+        }
+      }
+    }
+  },
+  "20260226110425": {
+    "grid_rc": [
+      115,
+      186
+    ],
+    "valid_vertices": 13206,
+    "meshes": {
+      "coarse": {
+        "key": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/mesh/20260226110425-on-20250804134230-9.362um-t2.tifxyz",
+        "sha256": {
+          "meta.json": "f8e23b4d58a8c9086c6872bd19421aa9f07bb78467c3b3b2deb3c0f7d9d6ad38",
+          "x.tif": "6b9962ccd1d142385700a451e433093196b3f6589183888e86da44bdcfdb91c1",
+          "y.tif": "b2da6f039f20fd267fd6dd720e94d3e823ef6545f5b352a363e69986e1db770a",
+          "z.tif": "87283eac117d6445e8c7a80d71f2be3b8e50088498adb7fd475b0c23ecc9c0f0"
+        }
+      },
+      "fine": {
+        "key": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/mesh/20260226110425-on-20260309142202-2.399um.tifxyz",
+        "sha256": {
+          "meta.json": "9c00430b8ec508e7297ac5a7394f7e8d7ff8323c941308e1708e2a13cdd438dc",
+          "x.tif": "1f30615e5566efcae109f1e074f1742d9b4a7f7655333446fc30d5e0c558c046",
+          "y.tif": "ac8fe9f318f39b259c6a4aac1c57a0662ad5282bd61c659180ce57be84c0b21c",
+          "z.tif": "c5a2bf0d60ce1ae699e245eb13ee2ab36f15f3ac22c2f34d88b9d8f356c403c0"
+        }
+      }
+    }
+  },
+  "20260226113324": {
+    "grid_rc": [
+      116,
+      192
+    ],
+    "valid_vertices": 13634,
+    "meshes": {
+      "coarse": {
+        "key": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/mesh/20260226113324-on-20250804134230-9.362um-t2.tifxyz",
+        "sha256": {
+          "meta.json": "4e9315df2846ad997f89f0bdb7a82d3267e47af6fdc81abd09f90b498a06b6de",
+          "x.tif": "ed6e2c09f746357960e771b01ff2bafaf1492eb0f25b29c2020e64cc95f34061",
+          "y.tif": "a0b1974a6b4da21ee224d731c983ddd7b650fd1e8750d7252225986c3c083cf9",
+          "z.tif": "371e7188ddc9a611e83213e94f9ce730818059f9256d263ac0e8f4c5aeddd51e"
+        }
+      },
+      "fine": {
+        "key": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/mesh/20260226113324-on-20260309142202-2.399um.tifxyz",
+        "sha256": {
+          "meta.json": "bee3e21fd32ab87c2a10722e88647dbd3d4623e8ba60ceaffe97296092fe4131",
+          "x.tif": "ed8074f78c2e15669abd693551b1063eeb09548af84fad1e5ac8abde61f8e47e",
+          "y.tif": "11b582118736e9d66509ed861f3935520f014c290332b2b31abcddb261ed5696",
+          "z.tif": "feacd6b9215d0a92a7b1f09975586f3d1a0d4f504692b9875189c9f7527fdde4"
+        }
+      }
+    }
+  },
+  "20260226121302": {
+    "grid_rc": [
+      118,
+      192
+    ],
+    "valid_vertices": 13742,
+    "meshes": {
+      "coarse": {
+        "key": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/mesh/20260226121302-on-20250804134230-9.362um-t2.tifxyz",
+        "sha256": {
+          "meta.json": "380b0f9d208c4a08dcc9d70a7bb31a3ee65b8257ec8f4f27b332729d19d73293",
+          "x.tif": "b5a567566c623681b7c354d945815b60f32dd85b77306cb16457168788a3f5b0",
+          "y.tif": "97cbeb8b244d143586005e4f65cdcf1b2dd55649f56c26fc829568231e739b69",
+          "z.tif": "286d5a24d1e76bb6917699691d47da2f917711d0d5ce57cd050ec657ba98541d"
+        }
+      },
+      "fine": {
+        "key": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/mesh/20260226121302-on-20260309142202-2.399um.tifxyz",
+        "sha256": {
+          "meta.json": "539c14465dbff76dd8327545cf949434822e7e56c5228c3eafd2d4af4fe27df3",
+          "x.tif": "a2378487b30ae6dfb348c50fd55545340ebf63e6d3e78a62da61b7e5b492d577",
+          "y.tif": "c351b31c02cfcf1a49dbcf7d3ff944ac6ef64414164d260aeb099214a3fe5700",
+          "z.tif": "50043b6eb070155bc1a06c1d4b984951474af5138a36129f5dddaa14be524dbd"
+        }
+      }
+    }
+  },
+  "20260226123353": {
+    "grid_rc": [
+      91,
+      217
+    ],
+    "valid_vertices": 13711,
+    "meshes": {
+      "coarse": {
+        "key": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/mesh/20260226123353-on-20250804134230-9.362um-t2.tifxyz",
+        "sha256": {
+          "meta.json": "4e9d8e3c84e7285422491d60684a9c292593623867011da86dc8122bcb1f7a28",
+          "x.tif": "4b8645b478bb98901037062b41b4359e944f4f99bee2a93e6738c3d681b80ab8",
+          "y.tif": "eaa82eebdd4408d88de6ab4111a7a5029dfa2f5abe9d19f2fde5aab6c79f6e15",
+          "z.tif": "df9a117278e5901651ebee77ca0fd09d2ebf7ad7d0b69fde8acdf614b12a9a37"
+        }
+      },
+      "fine": {
+        "key": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/mesh/20260226123353-on-20260309142202-2.399um.tifxyz",
+        "sha256": {
+          "meta.json": "43df5a8358ced9b2b2a02843d479152982ff80a3a4bbf9b77c555639aa8c11c4",
+          "x.tif": "d30f11b9561eb0f087a50c84d365ab9b47c1947b8286baf067d1476ad29abca1",
+          "y.tif": "42fd5079a60a07b544648799a1290ad537bf4aa8b929dc7174c10356eb87f507",
+          "z.tif": "2cde7f44b7546cc26dbdfc328179e7e372acba91dc2f2837e96fda45b47c8847"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Through the stack · PHerc0814</title>
+<link rel="icon" href="data:,"><style>__STYLE__</style>
+</head>
+<body>
+<header><div class="brand"><svg width="37" height="32" viewBox="0 0 42 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 14C12 13 14 2 24 6S33 9 40 6M2 21C12 20 14 9 24 13S33 16 40 13M2 28C12 27 14 16 24 20S33 23 40 20"/><path stroke="#b94d2f" d="M19 2l5 31"/></g></svg> PHerc0814</div><div class="stamp">March 2026 <span>·</span> <b id="sid"></b></div></header>
+<main>
+<section class="top">
+<div><h1>Through the stack</h1><p>Inspect a surface plane and its cross-section at the same spot.</p></div>
+<nav id="sites" aria-label="Example patches"></nav>
+</section>
+<div class="board">
+<section class="pair" aria-label="Matched depths">
+<div class="column">
+<div class="heading"><h2>Archive</h2><select id="display" aria-label="Archive sampling"><option value="archive">Nearest</option><option value="cubic">Cubic</option></select></div>
+<div class="sub">9.362 µm grid <span id="oldByte"></span></div>
+<canvas id="archive" tabindex="0" aria-label="March archive on matched grid. Arrow keys move the marker."></canvas>
+<div class="below"><span id="oldxy"></span><span id="leftLabel"></span></div>
+</div>
+<div class="column">
+<div class="heading"><h2>Fresh CT</h2><label><input id="boost" type="checkbox"> Contrast</label></div>
+<div class="sub">2.399 µm grid <span id="newByte"></span></div>
+<canvas id="fresh" tabindex="0" aria-label="Fresh CT. Arrow keys move the marker."></canvas>
+<div class="below"><span id="xy"></span><span>0.307 mm</span></div>
+</div>
+<div id="gap" role="status" hidden></div>
+<div class="slice"><h3>Across the selected row</h3><span>Left to right · column &nbsp; / &nbsp; Top to bottom · depth</span></div>
+<canvas id="oldRow" tabindex="0" aria-label="Archive cross-section. Left and right change column, up and down change plane."></canvas>
+<canvas id="newRow" tabindex="0" aria-label="Fresh cross-section. Left and right change column, up and down change plane."></canvas>
+<div class="instructions"><span>Click or drag in either view. Arrow keys move the marker.</span> <span>Both stacks contain 109 planes.</span></div>
+</section>
+<aside aria-label="Depth tools">
+<div class="control"><div><div class="eyebrow">Selected plane</div><strong id="plane"></strong> <span id="offset"></span></div><div class="step"><button id="prev" title="Previous plane" aria-label="Previous plane">−</button><button id="next" title="Next plane" aria-label="Next plane">+</button></div></div>
+<input id="z" type="range" min="0" max="108" value="54" aria-label="Depth plane">
+<div class="ends"><span>0</span><button id="center">Center · 54</button><span>108</span></div>
+<div class="trace">
+<h3>CT intensity by plane</h3>
+<div id="legend"><span>Archive</span><span>Fresh</span><span>Model input</span></div>
+<canvas id="series" tabindex="0" aria-label="Two depth profiles. Click or use left and right arrows to change the selected plane."></canvas>
+</div>
+<div class="inspect">
+<div class="check"><h3>Local orientation</h3><label><input type="checkbox" id="warn" checked> Mark</label></div>
+<div class="safe" id="status" role="status"><b id="summary"></b><span id="detail"></span></div>
+<div class="stats"><div>At this point<strong id="span"></strong></div><div>Model planes<strong>23 – 84</strong></div></div>
+<div id="warningKey"><i></i><span id="warningText"></span></div>
+<div class="links"><button id="jump">First warning</button><button id="reset">Reset point</button></div>
+</div>
+<p class="asideNote">The check follows the fresh grid from the center. A warning means the local geometry can turn over. Unmarked points can still reach another sheet.</p>
+</aside>
+</div>
+<details><summary>What the comparison shows</summary>
+<div class="note"><p>The March archive uses a coarse in-plane grid even though its depth step is 2.399 µm. <b>Nearest</b> shows the original byte from the closest archive center. <b>Cubic</b> estimates the same position by enlarging the old image, with a half-level correction for positive samples. Gaps contribute zeros. The blue strip appears in Cubic mode when the local 4 × 4 neighborhood touches a gap. More distant gaps can still affect the spline. The fresh grid samples the original CT. Both displays use identical contrast. The profiles use unadjusted 0–255 display values. Row, column and plane numbers start at zero.</p>
+<p>Fresh follows the mesh normal at the selected center. Nearest follows the archived center’s own path. Cubic combines adjacent profiles. The lower panels follow the selected row through the stack, with plane 0 at the top. They are sections in surface coordinates. Local stretching can change their physical dimensions. Dark hatching shows missing observations. The nominal field is 128 × 128 pixels.</p>
+<p>The chart model uses only planes 23 through 84. The interval shown here can be wider or narrower. It runs from the center toward each end, stopping before either local orientation test fails. This check is specific to the measured surface and sampling direction. It does not establish a label, ink accuracy or the identity of a sheet.</p></div></details>
+</main>
+<footer><span>PHerc0814 · Surface coordinates</span><div>G. Angelotti, S. Parsons, S. Johnson, E. R. Dal Prà, J. Rudolph, P. Tafforeau, A. Mirone, P. Henderson, H. Schilling, F. McDonald, D. Josey, Y. Nader, C. S. Parker and W. B. Seales. <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge — CT Scans of Herculaneum Papyri</a>. Vesuvius Challenge. <a href="https://scrollprize.org/data#licenses">Data terms</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified. Derived views compare archived and newly sampled data. <a href="https://github.com/ScrollPrize/villa/issues/3153">Original spacing report</a>.</div></footer>
+<script id="data" type="application/json">__FIELDS__</script>
+<script>__PROGRAM__</script>
+</body></html>

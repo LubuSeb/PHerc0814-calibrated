@@ -1,0 +1,575 @@
+{
+  "rows": [
+    {
+      "centered": {
+        "nonzero_outside": 2885,
+        "unsupported": 46579
+      },
+      "centered_nominal": {
+        "different": 478,
+        "extra": 248,
+        "missing": 230
+      },
+      "centered_normalized": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "jpeg": [
+        293,
+        435
+      ],
+      "mode": "coarse28",
+      "nominal": {
+        "nonzero_outside": 2867,
+        "unsupported": 46561
+      },
+      "nominal_normalized": {
+        "different": 478,
+        "extra": 230,
+        "missing": 248
+      },
+      "normalized": {
+        "nonzero_outside": 2885,
+        "unsupported": 46579
+      },
+      "pixels": 127455,
+      "score": [
+        2340,
+        3480
+      ],
+      "segment": "20250928235954"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 9604,
+        "unsupported": 707097
+      },
+      "centered_nominal": {
+        "different": 1395,
+        "extra": 541,
+        "missing": 854
+      },
+      "centered_normalized": {
+        "different": 623,
+        "extra": 604,
+        "missing": 19
+      },
+      "jpeg": [
+        1142,
+        1698
+      ],
+      "mode": "fine",
+      "nominal": {
+        "nonzero_outside": 9917,
+        "unsupported": 707410
+      },
+      "nominal_normalized": {
+        "different": 1536,
+        "extra": 1217,
+        "missing": 319
+      },
+      "normalized": {
+        "nonzero_outside": 9019,
+        "unsupported": 706512
+      },
+      "pixels": 1939116,
+      "score": [
+        9132,
+        13581
+      ],
+      "segment": "20250928235954"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 2494,
+        "unsupported": 47757
+      },
+      "centered_nominal": {
+        "different": 315,
+        "extra": 152,
+        "missing": 163
+      },
+      "centered_normalized": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "jpeg": [
+        320,
+        318
+      ],
+      "mode": "coarse28",
+      "nominal": {
+        "nonzero_outside": 2505,
+        "unsupported": 47768
+      },
+      "nominal_normalized": {
+        "different": 315,
+        "extra": 163,
+        "missing": 152
+      },
+      "normalized": {
+        "nonzero_outside": 2494,
+        "unsupported": 47757
+      },
+      "pixels": 101760,
+      "score": [
+        2560,
+        2540
+      ],
+      "segment": "20260225160055"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 9219,
+        "unsupported": 725136
+      },
+      "centered_nominal": {
+        "different": 312,
+        "extra": 146,
+        "missing": 166
+      },
+      "centered_normalized": {
+        "different": 156,
+        "extra": 156,
+        "missing": 0
+      },
+      "jpeg": [
+        1249,
+        1239
+      ],
+      "mode": "fine",
+      "nominal": {
+        "nonzero_outside": 9239,
+        "unsupported": 725156
+      },
+      "nominal_normalized": {
+        "different": 468,
+        "extra": 322,
+        "missing": 146
+      },
+      "normalized": {
+        "nonzero_outside": 9063,
+        "unsupported": 724980
+      },
+      "pixels": 1547511,
+      "score": [
+        9990,
+        9912
+      ],
+      "segment": "20260225160055"
+    },
+    {
+      "cases": [
+        {
+          "at": [
+            37,
+            442
+          ],
+          "centered": {
+            "mapped": [
+              298,
+              3540
+            ],
+            "supported": false
+          },
+          "jpeg": 66,
+          "nominal": {
+            "mapped": [
+              300,
+              3540
+            ],
+            "supported": true
+          },
+          "normalized": {
+            "mapped": [
+              299,
+              3540
+            ],
+            "supported": false
+          }
+        },
+        {
+          "at": [
+            37,
+            442
+          ],
+          "centered": {
+            "mapped": [
+              298,
+              3540
+            ],
+            "supported": false
+          },
+          "jpeg": 66,
+          "nominal": {
+            "mapped": [
+              300,
+              3540
+            ],
+            "supported": true
+          },
+          "normalized": {
+            "mapped": [
+              299,
+              3540
+            ],
+            "supported": false
+          }
+        },
+        {
+          "at": [
+            0,
+            0
+          ],
+          "centered": {
+            "mapped": [
+              2,
+              4
+            ],
+            "supported": false
+          },
+          "jpeg": 0,
+          "nominal": {
+            "mapped": [
+              4,
+              4
+            ],
+            "supported": false
+          },
+          "normalized": {
+            "mapped": [
+              3,
+              4
+            ],
+            "supported": false
+          }
+        }
+      ],
+      "centered": {
+        "nonzero_outside": 3245,
+        "unsupported": 53427
+      },
+      "centered_nominal": {
+        "different": 455,
+        "extra": 222,
+        "missing": 233
+      },
+      "centered_normalized": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "jpeg": [
+        288,
+        465
+      ],
+      "mode": "coarse28",
+      "nominal": {
+        "nonzero_outside": 3256,
+        "unsupported": 53438
+      },
+      "nominal_normalized": {
+        "different": 455,
+        "extra": 233,
+        "missing": 222
+      },
+      "normalized": {
+        "nonzero_outside": 3245,
+        "unsupported": 53427
+      },
+      "pixels": 133920,
+      "score": [
+        2300,
+        3720
+      ],
+      "segment": "20260226110425"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 10711,
+        "unsupported": 810457
+      },
+      "centered_nominal": {
+        "different": 665,
+        "extra": 335,
+        "missing": 330
+      },
+      "centered_normalized": {
+        "different": 159,
+        "extra": 149,
+        "missing": 10
+      },
+      "jpeg": [
+        1122,
+        1815
+      ],
+      "mode": "fine",
+      "nominal": {
+        "nonzero_outside": 10706,
+        "unsupported": 810452
+      },
+      "nominal_normalized": {
+        "different": 684,
+        "extra": 409,
+        "missing": 275
+      },
+      "normalized": {
+        "nonzero_outside": 10572,
+        "unsupported": 810318
+      },
+      "pixels": 2036430,
+      "score": [
+        8976,
+        14517
+      ],
+      "segment": "20260226110425"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 3577,
+        "unsupported": 56261
+      },
+      "centered_nominal": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "centered_normalized": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "jpeg": [
+        290,
+        480
+      ],
+      "mode": "coarse28",
+      "nominal": {
+        "nonzero_outside": 3577,
+        "unsupported": 56261
+      },
+      "nominal_normalized": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "normalized": {
+        "nonzero_outside": 3577,
+        "unsupported": 56261
+      },
+      "pixels": 139200,
+      "score": [
+        2320,
+        3840
+      ],
+      "segment": "20260226113324"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 11963,
+        "unsupported": 857029
+      },
+      "centered_nominal": {
+        "different": 564,
+        "extra": 282,
+        "missing": 282
+      },
+      "centered_normalized": {
+        "different": 223,
+        "extra": 214,
+        "missing": 9
+      },
+      "jpeg": [
+        1132,
+        1873
+      ],
+      "mode": "fine",
+      "nominal": {
+        "nonzero_outside": 11963,
+        "unsupported": 857029
+      },
+      "nominal_normalized": {
+        "different": 787,
+        "extra": 496,
+        "missing": 291
+      },
+      "normalized": {
+        "nonzero_outside": 11758,
+        "unsupported": 856824
+      },
+      "pixels": 2120236,
+      "score": [
+        9054,
+        14985
+      ],
+      "segment": "20260226113324"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 3535,
+        "unsupported": 57970
+      },
+      "centered_nominal": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "centered_normalized": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "jpeg": [
+        295,
+        480
+      ],
+      "mode": "coarse28",
+      "nominal": {
+        "nonzero_outside": 3535,
+        "unsupported": 57970
+      },
+      "nominal_normalized": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "normalized": {
+        "nonzero_outside": 3535,
+        "unsupported": 57970
+      },
+      "pixels": 141600,
+      "score": [
+        2360,
+        3840
+      ],
+      "segment": "20260226121302"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 10943,
+        "unsupported": 882173
+      },
+      "centered_nominal": {
+        "different": 480,
+        "extra": 274,
+        "missing": 206
+      },
+      "centered_normalized": {
+        "different": 217,
+        "extra": 20,
+        "missing": 197
+      },
+      "jpeg": [
+        1151,
+        1873
+      ],
+      "mode": "fine",
+      "nominal": {
+        "nonzero_outside": 10875,
+        "unsupported": 882105
+      },
+      "nominal_normalized": {
+        "different": 263,
+        "extra": 9,
+        "missing": 254
+      },
+      "normalized": {
+        "nonzero_outside": 11120,
+        "unsupported": 882350
+      },
+      "pixels": 2155823,
+      "score": [
+        9210,
+        14985
+      ],
+      "segment": "20260226121302"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 3373,
+        "unsupported": 40594
+      },
+      "centered_nominal": {
+        "different": 820,
+        "extra": 425,
+        "missing": 395
+      },
+      "centered_normalized": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "jpeg": [
+        228,
+        543
+      ],
+      "mode": "coarse28",
+      "nominal": {
+        "nonzero_outside": 3343,
+        "unsupported": 40564
+      },
+      "nominal_normalized": {
+        "different": 820,
+        "extra": 395,
+        "missing": 425
+      },
+      "normalized": {
+        "nonzero_outside": 3373,
+        "unsupported": 40594
+      },
+      "pixels": 123804,
+      "score": [
+        1820,
+        4340
+      ],
+      "segment": "20260226123353"
+    },
+    {
+      "centered": {
+        "nonzero_outside": 12139,
+        "unsupported": 612212
+      },
+      "centered_nominal": {
+        "different": 782,
+        "extra": 295,
+        "missing": 487
+      },
+      "centered_normalized": {
+        "different": 48,
+        "extra": 19,
+        "missing": 29
+      },
+      "jpeg": [
+        888,
+        2117
+      ],
+      "mode": "fine",
+      "nominal": {
+        "nonzero_outside": 12331,
+        "unsupported": 612404
+      },
+      "nominal_normalized": {
+        "different": 830,
+        "extra": 506,
+        "missing": 324
+      },
+      "normalized": {
+        "nonzero_outside": 12149,
+        "unsupported": 612222
+      },
+      "pixels": 1879896,
+      "score": [
+        7102,
+        16937
+      ],
+      "segment": "20260226123353"
+    }
+  ],
+  "totals": {
+    "centered_nominal": 6266,
+    "centered_normalized": 1426,
+    "nominal_normalized": 6636
+  }
+}

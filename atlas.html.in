@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>PHerc. 0814 · Surface atlas</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+ <div class="wrap head">
+  <span class="mark"><svg width="35" height="34" viewBox="0 0 42 39" aria-hidden="true">
+   <path d="M1 22Q9 11 20 17T41 11 M1 29Q9 18 20 24T41 18 M1 36Q9 25 20 31T41 25 M1 15Q9 4 20 10T41 4" fill="none" stroke="currentColor" stroke-width="2.8"/></svg>
+   <b>Surface atlas</b></span>
+  <span class="divider">/</span><span class="specimen">PHerc. 0814</span>
+  <span class="index" id="position">CT COMPARISON</span>
+ </div>
+</header>
+<main class="wrap">
+ <noscript>Enable JavaScript locally to compare these images. All data is embedded in this page.</noscript>
+ <section class="intro">
+  <div><h1>One surface, two sampling grids</h1>
+   <p id="subtitle">The same mesh and field of view, sampled at the spacing of the original scan.</p>
+   <p id="switchInfo" aria-live="polite" hidden></p></div>
+  <div class="data-tabs" role="group" aria-label="Scan resolution">
+   <button id="coarse" type="button" aria-pressed="false">9.362 µm</button>
+   <button id="fine" type="button" aria-pressed="false">2.399 µm</button>
+  </div>
+ </section>
+ <div id="failure" hidden role="alert"></div>
+ <section class="bench" aria-label="Matched surface views">
+  <div class="tools">
+   <div class="choose">
+    <label for="segment">Segment</label>
+    <div class="selector">
+     <button id="prev" title="Previous segment" aria-label="Previous segment" type="button">&#8592;</button>
+     <select id="segment"></select>
+     <button id="next" title="Next segment" aria-label="Next segment" type="button">&#8594;</button>
+    </div>
+   </div>
+   <div class="zoomer" role="group" aria-label="Surface magnification">
+    <span>Zoom</span>
+    <button id="z1" type="button" data-z="1" aria-pressed="true">1×</button>
+    <button id="z2" type="button" data-z="2" aria-pressed="false">2×</button>
+    <button id="z4" type="button" data-z="4" aria-pressed="false">4×</button>
+    <button id="reset" type="button" title="Reset zoom, focus and scanner marker">Reset</button>
+   </div>
+   <label class="show"><input type="checkbox" id="show"> Show section line</label>
+  </div>
+  <div class="panes">
+   <figure class="plane">
+    <figcaption><span class="num">01</span><h2>Published stack</h2><span class="measure" id="old"></span></figcaption>
+    <canvas id="archive" tabindex="0" aria-label="Archive enlarged with cubic splines. Select a point to zoom on both surfaces. Use arrows to pan." width="800" height="800"></canvas>
+    <div class="caption"><span>Cubic enlargement</span><span id="oldValue"></span></div>
+   </figure>
+   <figure class="plane">
+    <figcaption><span class="num">02</span><h2 id="newTitle">Calibrated</h2><span class="measure" id="pitch"></span></figcaption>
+    <canvas id="result" tabindex="0" aria-label="Surface sampled at the scan spacing. Select a point to zoom on both surfaces. Use arrows to pan." width="800" height="800"></canvas>
+    <div class="caption"><span id="newCaption">Direct CT samples</span><span id="newValue"></span></div>
+   </figure>
+   <div class="scanner">
+    <figure>
+     <figcaption><span class="num">03</span><h2>Scanner XY</h2><span class="measure" id="sectionZ"></span></figcaption>
+     <canvas id="xy" width="512" height="512" aria-label="Raw scan in a horizontal section. Turn on the line to locate this section on the surface."></canvas>
+    </figure>
+    <div class="adjust">
+     <label for="trace">Move along section</label>
+     <input id="trace" type="range" min="0" max="1" value="0">
+     <div id="point" aria-live="polite"></div>
+     <p class="hint">The line follows the same mesh in all three views. It cannot confirm which sheet was traced.</p>
+    </div>
+   </div>
+  </div>
+  <div class="toolfoot">
+   <span id="surfacePoint"></span>
+   <span id="viewMode"><button id="direct" type="button" aria-pressed="false">Compare with raw CT</button></span>
+   <span class="helper">Select a point to zoom both surfaces. Arrow keys pan.</span>
+  </div>
+ </section>
+ <section class="readout">
+  <div class="measuretitle"><h2>Agreement with the scan</h2><p id="sample"></p></div>
+  <div class="stat"><label>Archive enlarged</label><strong id="err0"></strong></div>
+  <div class="stat" id="native"><label>Calibrated render</label><strong id="err1"></strong></div>
+  <p class="interpretation">Mean absolute difference from a separate trilinear sample of the CT, on the 0–255 intensity scale. A lower value means a closer match at those positions. This measures sampling fidelity, independent of any ink model.</p>
+ </section>
+ <details>
+  <summary>Sampling method and coordinates</summary>
+  <div class="notes">
+   <p id="note"></p>
+   <p id="provenance"></p>
+   <p id="limits"></p>
+  </div>
+ </details>
+</main>
+<footer class="wrap">
+ <span>Adapted from <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge CT scans</a> · PHerc. 0814 · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></span>
+ <a href="https://github.com/ScrollPrize/villa/issues/3153">Original report by daskaersan ↗</a>
+</footer>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>@@CODE@@</script>
+</body>
+</html>

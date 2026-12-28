@@ -1,0 +1,252 @@
+{
+  "archive": "60b1914594d8cdd7dcaf40b68d2b62615e0b29a285a802d355073c314e65b55b",
+  "format": "March pin mask 1. In a row-major level-zero March archive, _present is a big-bit-first pack of all-depth and model-slab support. _cells is the padded complete-quad domain. Counts of repeated fine pixels are not unique tissue.",
+  "records": {
+    "20250928235954": {
+      "archive": "76d877c86bec29701fce714bc059989ff924b1f8d5bb38b5df6f5f6d0244db4a",
+      "bits": "b53eab79069913203df649b2e833236cd62a62eea579ee74456bec119456c53c",
+      "center_zero_present": 1207,
+      "chart_offset_um": {
+        "max": 1.6959944713758446,
+        "mean": 0.9179972842451708,
+        "p95": 1.4371695872963783
+      },
+      "eligible": 78846175,
+      "extra": 71300,
+      "factors": {
+        "center-scale": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.3279020555241207,
+          "off": 1616857
+        },
+        "naive": {
+          "different_original": 1614386,
+          "lost": 230,
+          "max": 2.8284271247461903,
+          "mean": 2.3502969902095674,
+          "off": 5105900
+        },
+        "resize": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.13905813406599138,
+          "off": 700985
+        }
+      },
+      "gap": 1085565,
+      "geometry": "d520bf22af68e887b6a60c47ced5dd426d37a913d8771643402239c2c20c943e",
+      "historical_signal": 5105900,
+      "represented": 77760610,
+      "same": "837101ff05f3b67642dd8ca1ccea3a038500befdf75d69b18c8c37235da4cfda",
+      "scores": "227e9c6a1d2cf3e8626321cc1fcc4f0fd873f26fce4206d98dcb14de61eecf87"
+    },
+    "20260225160055": {
+      "archive": "9ec2203da37d78eeb3018bfc8bc5c0204ac90a3c14356a820750dd453bcb773f",
+      "bits": "f9adc4d8799fe420dbf541979257e30f852ced4e9acc7a2352918e609ab1ce23",
+      "center_zero_present": 276,
+      "chart_offset_um": {
+        "max": 1.6953882900532113,
+        "mean": 0.9178315238446751,
+        "p95": 1.4371166372922743
+      },
+      "eligible": 52632002,
+      "extra": 49200,
+      "factors": {
+        "center-scale": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.25948837950167475,
+          "off": 858502
+        },
+        "naive": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 2.8284271247461903,
+          "mean": 1.9100052142858708,
+          "off": 3406800
+        },
+        "resize": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.10152630421161508,
+          "off": 342429
+        }
+      },
+      "gap": 749034,
+      "geometry": "efafd6bafb1e19cf6a3f24cc1c582cc04b64629dfd8c832b0def2f1b756aae06",
+      "historical_signal": 3406800,
+      "represented": 51882968,
+      "same": "832a10c0185abca6fdc85940a9e94c8dc1e7b2654a902da19e5c23da070f44be",
+      "scores": "bc3a6f324d34b9a5a4dd48bdedaaa2ddaeaac8b6b272875014577ece79706f7c"
+    },
+    "20260226110425": {
+      "archive": "70e5a675cfe458a204b3794458ac1681790acc021476fdc41ba1619d4eec67fe",
+      "bits": "4cb238455cdc45b189a0efe63e73b3b1d4700eb00236062722449045cf361153",
+      "center_zero_present": 1476,
+      "chart_offset_um": {
+        "max": 1.6958934261188898,
+        "mean": 0.9180716105854544,
+        "p95": 1.4372636277809598
+      },
+      "eligible": 78439563,
+      "extra": 77900,
+      "factors": {
+        "center-scale": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.23834500917581317,
+          "off": 1182280
+        },
+        "naive": {
+          "different_original": 869160,
+          "lost": 110,
+          "max": 2.8284271247461903,
+          "mean": 2.182893462212921,
+          "off": 5072500
+        },
+        "resize": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.09174626740213734,
+          "off": 461602
+        }
+      },
+      "gap": 1186147,
+      "geometry": "7bf046414faec96e8754f10801f2d42858b63e3421f6cee3cdd8850a1b3ef5ac",
+      "historical_signal": 5072500,
+      "represented": 77253416,
+      "same": "fbff957ff3dc8fde65863b025f75f4c73a979d231b981566176a8ba583dd408b",
+      "scores": "1c80c307ae07323db3b5c8a0e4832d12dd8e8c5a197b0c07575bce22d0b12a7a"
+    },
+    "20260226113324": {
+      "archive": "33d469154ba7e55fd115be271e7456092541156b43e36bb44219f128af296437",
+      "bits": "20533c2dac360f32fe65183351c5402bf3a99e80213bb059fe3050be27e00b81",
+      "center_zero_present": 1397,
+      "chart_offset_um": {
+        "max": 1.6953882900522705,
+        "mean": 0.9179742030621917,
+        "p95": 1.4371489906090673
+      },
+      "eligible": 80838844,
+      "extra": 77800,
+      "factors": {
+        "center-scale": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.3498588378450666,
+          "off": 1759101
+        },
+        "naive": {
+          "different_original": 767000,
+          "lost": 120,
+          "max": 2.8284271247461903,
+          "mean": 2.06356018217814,
+          "off": 5230200
+        },
+        "resize": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.1434041769230702,
+          "off": 739357
+        }
+      },
+      "gap": 1185444,
+      "geometry": "f3a93ddf3cc3a6d3b486256dc86f361990806a6ec7b82dcb7d5062ce5243c7a2",
+      "historical_signal": 5230200,
+      "represented": 79653400,
+      "same": "ff1afe720ca7dd5a2e9d99336c7775e5804e98636e3c5219f6e206845e6474e4",
+      "scores": "7e9efc0b230715e465efb81ab883b5bb0cf6a1e81292f158bb39ad801617a601"
+    },
+    "20260226121302": {
+      "archive": "a82ef84c8372d1accbfa966b75f8908558c857432a9d131860b230ca4999b151",
+      "bits": "1ee2196be67baf8b6d35041200bc78c84b9cf9d3ab03a568512aa8847047e957",
+      "center_zero_present": 1187,
+      "chart_offset_um": {
+        "max": 1.6953882900522705,
+        "mean": 0.9179623085592504,
+        "p95": 1.4371508643169664
+      },
+      "eligible": 81502389,
+      "extra": 78300,
+      "factors": {
+        "center-scale": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.3071081390074646,
+          "off": 1571944
+        },
+        "naive": {
+          "different_original": 514070,
+          "lost": 60,
+          "max": 2.8284271247461903,
+          "mean": 2.025705990604869,
+          "off": 5273300
+        },
+        "resize": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.12530932066478492,
+          "off": 653810
+        }
+      },
+      "gap": 1192464,
+      "geometry": "a06d780bc3833ea6071833d2f3c396f17380bd10bee32a59c6863eebca7290f9",
+      "historical_signal": 5273300,
+      "represented": 80309925,
+      "same": "a890c61f5d8214a77cee30ddb67d21a001181c12989b782efbbf146c235d922b",
+      "scores": "2ed52473f04580f09fdcda8c7407d4cadd213176bcef9fd32d87b4c7dd6caea5"
+    },
+    "20260226123353": {
+      "archive": "fe759402d4821206339797966a362d43cbf3d934afbfca621748e933016c0df8",
+      "bits": "978cd535681fbc6437d27cc7ad07683c1ea4e9596a9d966683ff9dd591cf5966",
+      "center_zero_present": 3414,
+      "chart_offset_um": {
+        "max": 1.695792386876802,
+        "mean": 0.9179307342437817,
+        "p95": 1.4371695716766382
+      },
+      "eligible": 81119020,
+      "extra": 80900,
+      "factors": {
+        "center-scale": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.3785663399494702,
+          "off": 1901341
+        },
+        "naive": {
+          "different_original": 858390,
+          "lost": 290,
+          "max": 2.8284271247461903,
+          "mean": 2.0651943105357735,
+          "off": 5245500
+        },
+        "resize": {
+          "different_original": 0,
+          "lost": 0,
+          "max": 1.4142135623730951,
+          "mean": 0.16776458850281406,
+          "off": 864134
+        }
+      },
+      "gap": 1232363,
+      "geometry": "d6fa0a2575570563d271a78ffb3c29d98da584b3d39418032637b1684409daf1",
+      "historical_signal": 5245500,
+      "represented": 79886657,
+      "same": "7a333d397e280cab3195e5be44fd2c38c3422879df41bae768535e2bc5d1c1ab",
+      "scores": "e4d2a064b03db4045720764582b140f5ea4b49d8d32340ef1d454cdd177b2896"
+    }
+  }
+}

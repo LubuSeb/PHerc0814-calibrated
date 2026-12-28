@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>PHerc. 0814 · Two scans</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header><div class="wrap top">
+<span class="brand"><svg width="37" height="32" viewBox="0 0 42 39" aria-hidden="true"><path d="M1 22Q9 11 20 17T41 11 M1 29Q9 18 20 24T41 18 M1 36Q9 25 20 31T41 25 M1 15Q9 4 20 10T41 4" fill="none" stroke="currentColor" stroke-width="2.8"/></svg>
+<span>Surface atlas</span></span><span class="slash">/</span><span class="num">PHerc. 0814</span>
+<span class="kicker">TWO SCANS</span>
+</div></header>
+<main class="wrap">
+<noscript>Enable local JavaScript to compare the embedded images. This page makes no network requests.</noscript>
+<section class="intro">
+<div><h1>Does the extra detail repeat?</h1>
+<p>Compare the old stack and a fresh render of the March CT scan against a second scan taken in May.</p></div>
+<div class="tabs" role="group" aria-label="Placement of May scan">
+<button type="button" id="zero" aria-pressed="false">Original position</button>
+<button type="button" id="fitted" aria-pressed="true">Border alignment</button></div>
+</section>
+<div class="summary" aria-live="polite">
+<span id="overall"></span><span id="means"></span>
+</div>
+<p id="error" role="alert" hidden></p>
+<div class="layout">
+ <section id="inspect" aria-label="Inspect one area">
+  <div class="toolbar">
+   <div class="sequence">
+    <button id="prev" type="button" aria-label="Previous area">←</button>
+    <select id="area" aria-label="Area"></select>
+    <button id="next" type="button" aria-label="Next area">→</button>
+   </div>
+   <div class="modes">
+    <div class="tabs" role="group" aria-label="Image content">
+     <button id="raw" type="button" aria-pressed="true">CT</button>
+     <button id="band" type="button" aria-pressed="false">Fine detail</button>
+    </div>
+    <button type="button" id="zoom" aria-pressed="false" title="Toggle center zoom">2×</button>
+   </div>
+  </div>
+  <div class="photos" id="photos" aria-busy="true">
+   <figure><figcaption><span class="token hollow"></span>Enlarged archive</figcaption><canvas width="384" height="384" aria-label="Archived 2.399 micrometer stack after cubic enlargement"></canvas><div class="note"><span>vs May</span><b id="aScore"></b></div></figure>
+   <figure><figcaption><span class="token"></span>Fresh render</figcaption><canvas width="384" height="384" aria-label="March CT sampled on the corrected 2.399 micrometer grid"></canvas><div class="note"><span>vs May</span><b id="fScore"></b></div></figure>
+   <figure><figcaption><span class="reference"></span>May reference</figcaption><canvas width="384" height="384" aria-label="Separate May CT at 2.258 micrometers on the matching March grid"></canvas><div class="note"><span>Shift <span class="long">in pixels</span></span><b id="shift"></b></div></figure>
+  </div>
+  <div class="scale"><span id="scale"></span><span id="origin"></span></div>
+  <p class="notice" id="meaning" role="status"></p>
+  <p class="caption" id="explain"></p>
+  <div class="detail">
+   <h2>How to read this test</h2>
+   <p>The numbers measure whether small variations in brightness repeat in the same positions. A positive value means agreement. A negative value means opposite contrast. Zero means no signed match in the tested band. These scores say nothing about the presence of ink.</p>
+   <p>To align the images, only the border of each field is used. The left and middle images stay fixed. The same shift applies to the May image for both comparisons. Switch to <b>Original position</b> to see how much depends on alignment.</p>
+   <details><summary>Sampling and calculation</summary>
+   <p>Each field covers 640 × 640 March chart positions. The view shows the central 384 × 384. The archive is plane 54 of 109, with a half-level correction for truncation and cubic B-spline interpolation. The new image comes from a 2.399 µm Villa render of the same mesh. The May view samples a separate acquisition on its own resized mesh at level 1, using trilinear interpolation on the 2.258 µm grid.</p>
+   <p>The alignment maximizes agreement between the enlarged archive and May at low frequencies on 28 nonoverlapping border tiles. It considers integer shifts of up to four March grid positions along each axis. None of the May voxels sampled for the fit is in the scoring region.</p>
+   <p>Scores use 36 central tiles of 64 × 64 positions. Subtract each tile mean and apply a two-dimensional Hann window. Keep Fourier coefficients with at least one absolute frequency ≥ 12/64 and radial frequency ≤ 0.29 cycles per chart pixel. Combine the real and imaginary parts across tiles and take the signed cosine. Averages weight the 15 fields equally. The chart uses the full central field at either zoom.</p>
+   <p>All dimensions are nominal in the March chart. The mesh can stretch or bend. These fields come from five surfaces on one specimen. Separate acquisitions and disjoint sampling blocks do not establish independence across specimens, calibrated resolving power or model accuracy.</p>
+   </details>
+  </div>
+ </section>
+ <section class="plot" aria-label="Comparison of all fifteen areas">
+  <h2>All 15 areas</h2>
+  <p>Choose a row to inspect it. The difference is fresh minus enlarged.</p>
+  <div class="key"><span><i class="token hollow"></i>Archive</span><span><i class="token"></i>Fresh</span></div>
+  <div class="axis"><span>Area</span><div class="ticks" id="ticks"></div><span>Diff.</span></div>
+  <div id="rows"></div>
+  <p id="count"></p>
+  <p class="small">Each group is one surface. Its last four digits identify the segment. Differences use unrounded scores.</p>
+ </section>
+</div>
+</main>
+<footer class="wrap"><span>G. Angelotti et al. · <a href="https://scrollprize.org/data#how-to-cite" rel="noreferrer">CT Scans of Herculaneum Papyri</a> · Resampled views · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noreferrer">CC BY-NC 4.0</a></span>
+<span class="num">20260309142202 &nbsp; / &nbsp; 20260521123630</span></footer>
+<script id="data" type="application/json">@@JSON@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

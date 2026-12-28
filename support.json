@@ -1,0 +1,84 @@
+{
+  "20250928235954": {
+    "coarse": {
+      "blocks": 359,
+      "centers": 5177200,
+      "digest": "c2ae33feed63903e467bbc2926f730827019a7fe1918407145b1793b1dd36ec7"
+    },
+    "fine": {
+      "blocks": 4988,
+      "centers": 78846175,
+      "digest": "3e68483e46ffd496929718c2e607185015f0629984f9e5e36acd453f95a93396"
+    }
+  },
+  "20260225160055": {
+    "coarse": {
+      "blocks": 249,
+      "centers": 3456000,
+      "digest": "98ac96f63863c7e258a3373e3ae43d084e2a62adfa3a7ad2272cdc09e4c14cb3"
+    },
+    "fine": {
+      "blocks": 3362,
+      "centers": 52632002,
+      "digest": "3893591d970d57d5f57535aa073ef438bce44a6ec6d57f09a93c88818f93ea10"
+    },
+    "example": {
+      "blocks": 9,
+      "centers": 147456,
+      "digest": "920bd2e0d4a81c572dd783d14669da5696943e30472001ba60f7a69c50467ce6"
+    }
+  },
+  "20260226110425": {
+    "coarse": {
+      "blocks": 360,
+      "centers": 5150400,
+      "digest": "ae47c30e7951293ce56119f9564200142752650f0190bae444be0cca5180e67f"
+    },
+    "fine": {
+      "blocks": 4970,
+      "centers": 78439563,
+      "digest": "1a48ab895c82701a468fecf6da29a05576279e1ceb8746ee1f05005dd89d2a18"
+    }
+  },
+  "20260226113324": {
+    "coarse": {
+      "blocks": 372,
+      "centers": 5308000,
+      "digest": "f7ffa48450a726be988dd49345b0709d782c8a77c5b85a86bafcd1524ad705d5"
+    },
+    "fine": {
+      "blocks": 5120,
+      "centers": 80838844,
+      "digest": "f39034db79bf83f3eed024fd401233e99ff4182762ef01a3605fcc1ab434a24b"
+    }
+  },
+  "20260226121302": {
+    "coarse": {
+      "blocks": 375,
+      "centers": 5351600,
+      "digest": "67b750eab220800a900a0be39015c3697b5aa5c9a59cbb91c95bcb39139b4d78"
+    },
+    "fine": {
+      "blocks": 5182,
+      "centers": 81502389,
+      "digest": "c1ff04fd6940b7ab67c92a84be7543af11115838c8157e799634bc61619dc325"
+    }
+  },
+  "20260226123353": {
+    "coarse": {
+      "blocks": 375,
+      "centers": 5326400,
+      "digest": "842806a05f59cba6ad22477736594c1fb7eabfd5a2ea01fe90498c0cf0a513e7"
+    },
+    "fine": {
+      "blocks": 5151,
+      "centers": 81119020,
+      "digest": "0f9f2db302eede7356eb4be154ce0e9bfa37a5edc28603d993818aef4b935f9e"
+    },
+    "example": {
+      "blocks": 9,
+      "centers": 147456,
+      "digest": "920bd2e0d4a81c572dd783d14669da5696943e30472001ba60f7a69c50467ce6"
+    }
+  }
+}

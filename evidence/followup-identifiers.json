@@ -1,0 +1,58 @@
+{
+  "catalog": {
+    "object": "ink-labels",
+    "sha256": "fd5fbd617deed44d90fd9c48b30e5ff6f3a5b28ed29e1fa02d20ecb1c124c676",
+    "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/metadata.json"
+  },
+  "charts": {
+    "0139-w044": {
+      "entry": "0139/w044_2026011522",
+      "label_directory": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/2.399um-volume-20260102150214/20260918/",
+      "training_names": {
+        "publication.note": [
+          "w028_20260115221"
+        ]
+      }
+    },
+    "0139-w045": {
+      "entry": "0139/w029_202601261946",
+      "label_directory": "PHerc0139/segments/20260126000000-w045_2026012619/ink-labels/2.399um-volume-20260102150214/20260918/",
+      "training_names": {
+        "entry": [
+          "w029_202601261946"
+        ]
+      }
+    },
+    "1667-w018": {
+      "entry": "1667/w018_20240304144031_2um",
+      "label_directory": "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+      "training_names": {}
+    },
+    "1667-w023": {
+      "entry": "1667/w023_20240304161941_2um",
+      "label_directory": "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+      "training_names": {}
+    },
+    "1667-w028": {
+      "entry": "1667/w028_20251208130119156_2um",
+      "label_directory": "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+      "training_names": {}
+    },
+    "1667-w029": {
+      "entry": "1667/w029_20251212185248662_2um",
+      "label_directory": "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+      "training_names": {}
+    },
+    "1667-w031": {
+      "entry": "1667/w031_2025122323_2um",
+      "label_directory": "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+      "training_names": {}
+    }
+  },
+  "comparison": "Compare the complete chart identifier in creation_info.entry and complete winding identifiers in creation_info.publication.note to TRAIN_FRAGMENT_IDS in this archived recipe. Do not equate an ID match with training on these particular pixels. Absence of a match does not imply independence.",
+  "recipe": {
+    "blob": "71aa60b73f099dec5d7df22c02c4baa5445f7aa1",
+    "file": "https://github.com/ScrollPrize/villa/blob/9adb258d71716921549a73e20a0c6a15cc195cf9/deprecated/ink-detection/train_resnet3d_3d_decoder.py#L200-L207",
+    "fragment_count": 24
+  }
+}

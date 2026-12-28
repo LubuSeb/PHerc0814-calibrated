@@ -1,0 +1,455 @@
+{
+  "probes": [
+    {
+      "chunks": 1,
+      "digest": "11e431c215c5bd334cecbd43148274edf3ffdbd6cd6479fe279577fbe5f52ce6",
+      "shape": [
+        29,
+        1,
+        1
+      ],
+      "support": 0,
+      "yx": [
+        0,
+        0
+      ]
+    },
+    {
+      "chunks": 1,
+      "digest": "11e431c215c5bd334cecbd43148274edf3ffdbd6cd6479fe279577fbe5f52ce6",
+      "shape": [
+        29,
+        1,
+        1
+      ],
+      "support": 0,
+      "yx": [
+        2559,
+        2539
+      ]
+    },
+    {
+      "chunks": 4,
+      "digest": "636d9ce424a8cbaf7d9676a132182384a673025b9a6aac68ffd7b01959377e65",
+      "shape": [
+        29,
+        139,
+        135
+      ],
+      "support": 0,
+      "yx": [
+        2421,
+        2405
+      ]
+    },
+    {
+      "chunks": 4,
+      "digest": "5b517952cbe9c4c147bc3f3434f9d82409e76d09ea58905aefe7fb5415912d9a",
+      "shape": [
+        29,
+        2,
+        2
+      ],
+      "support": 0,
+      "yx": [
+        127,
+        127
+      ]
+    },
+    {
+      "chunks": 1,
+      "digest": "fa0b81174fcbcf774bdb405dc3abc0085cbcfe61216da7d193aa6180cbee305c",
+      "shape": [
+        29,
+        1,
+        1
+      ],
+      "support": 1,
+      "yx": [
+        840,
+        2100
+      ]
+    },
+    {
+      "chunks": 6,
+      "digest": "3fbc46bb337558524c68098eb911a26f5743587b366a8a5ce0f3bbbcad1af85f",
+      "shape": [
+        29,
+        117,
+        249
+      ],
+      "support": 29133,
+      "yx": [
+        794,
+        2030
+      ]
+    },
+    {
+      "chunks": 1,
+      "digest": "b58a85e1f384420431f8db86e05ec571dfc7870195ea1b05b8a5fe1b8143f634",
+      "shape": [
+        109,
+        1,
+        1
+      ],
+      "support": 0,
+      "yx": [
+        0,
+        0
+      ]
+    },
+    {
+      "chunks": 1,
+      "digest": "b58a85e1f384420431f8db86e05ec571dfc7870195ea1b05b8a5fe1b8143f634",
+      "shape": [
+        109,
+        1,
+        1
+      ],
+      "support": 0,
+      "yx": [
+        9989,
+        9911
+      ]
+    },
+    {
+      "chunks": 6,
+      "digest": "795b857c67431f58d1d398afccc0b81bda5cc3e3110d782fd48c0e780f5a5e2c",
+      "shape": [
+        109,
+        139,
+        135
+      ],
+      "support": 0,
+      "yx": [
+        9851,
+        9777
+      ]
+    },
+    {
+      "chunks": 4,
+      "digest": "8026a1ab9529c7d14086fe468e3e0067f47930d4fde0ff02821cb891fcb93ca8",
+      "shape": [
+        109,
+        2,
+        2
+      ],
+      "support": 0,
+      "yx": [
+        127,
+        127
+      ]
+    },
+    {
+      "chunks": 1,
+      "digest": "29e970a9db2856863be5fccf6c656e1e6a94b8849465404b74094427fa182c00",
+      "shape": [
+        109,
+        1,
+        1
+      ],
+      "support": 1,
+      "yx": [
+        3278,
+        8195
+      ]
+    },
+    {
+      "chunks": 6,
+      "digest": "eb76112b2adf3ea98c86aa718c64cd01449c2f8f9075a849a86d834eb749531f",
+      "shape": [
+        109,
+        117,
+        249
+      ],
+      "support": 29133,
+      "yx": [
+        3232,
+        8125
+      ]
+    },
+    {
+      "chunks": 1,
+      "digest": "3addfb141cd7c9c4c6543a82191a3707ac29c7a041217782e61d4d91c691aee8",
+      "shape": [
+        28,
+        1,
+        1
+      ],
+      "support": 0,
+      "yx": [
+        0,
+        0
+      ]
+    },
+    {
+      "chunks": 1,
+      "digest": "3addfb141cd7c9c4c6543a82191a3707ac29c7a041217782e61d4d91c691aee8",
+      "shape": [
+        28,
+        1,
+        1
+      ],
+      "support": 0,
+      "yx": [
+        2559,
+        2539
+      ]
+    },
+    {
+      "chunks": 4,
+      "digest": "b53a484b15be73f0586bb6fc5c9161ddfa33cd5ccfdb71dbda25a6caaf033342",
+      "shape": [
+        28,
+        139,
+        135
+      ],
+      "support": 0,
+      "yx": [
+        2421,
+        2405
+      ]
+    },
+    {
+      "chunks": 4,
+      "digest": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa",
+      "shape": [
+        28,
+        2,
+        2
+      ],
+      "support": 0,
+      "yx": [
+        127,
+        127
+      ]
+    },
+    {
+      "chunks": 1,
+      "digest": "f81b240e68d62b08c502b1d10cec3aecc20ecbc64c5936e37a03713c2fba07d7",
+      "shape": [
+        28,
+        1,
+        1
+      ],
+      "support": 1,
+      "yx": [
+        840,
+        2100
+      ]
+    },
+    {
+      "chunks": 6,
+      "digest": "4e3b37725f1efb95a44ad756b163643bfc5f670134ee5fb694f06b870504b101",
+      "shape": [
+        28,
+        117,
+        249
+      ],
+      "support": 29133,
+      "yx": [
+        794,
+        2030
+      ]
+    }
+  ],
+  "reads": [
+    {
+      "ambiguous": true,
+      "checked": 1785856,
+      "choices": [
+        "catalog:PHerc0814/segment/20260225160055/snapshot/db480e4b00bdd4264ba5142ae0f59291f8a72393014bc696eb35827f9ee2153f/data/8",
+        "user:pherc0814-20260225160055-20260309142202-depth109-f0a011a60b6e4eb0"
+      ],
+      "chunks": 4,
+      "digest": "9c974aa26e289d3e71a71132d24802cf1277aebc339dae577cbb0bb4f3fc9867",
+      "id": "user:pherc0814-20260225160055-20260309142202-depth109-f0a011a60b6e4eb0",
+      "mode": "fine",
+      "segment": "20260225160055",
+      "shape": [
+        109,
+        128,
+        128
+      ],
+      "support": 16384,
+      "volume": "20260309142202",
+      "yx": [
+        3214,
+        8131
+      ]
+    },
+    {
+      "ambiguous": true,
+      "checked": 458752,
+      "choices": [
+        "catalog:PHerc0814/segment/20260225160055/snapshot/db480e4b00bdd4264ba5142ae0f59291f8a72393014bc696eb35827f9ee2153f/data/15",
+        "user:pherc0814-20260225160055-20250804134230-depth28-a905d7727d3a864c",
+        "user:pherc0814-20260225160055-20250804134230-depth29-03c57117efb72c9f"
+      ],
+      "chunks": 4,
+      "digest": "9678dcb17edfe85a44f08aa1896555782900e229e602dbc1febeeea9b36393a2",
+      "id": "user:pherc0814-20260225160055-20250804134230-depth28-a905d7727d3a864c",
+      "mode": "coarse28",
+      "segment": "20260225160055",
+      "shape": [
+        28,
+        128,
+        128
+      ],
+      "support": 16384,
+      "volume": "20250804134230",
+      "yx": [
+        776,
+        2036
+      ]
+    },
+    {
+      "ambiguous": true,
+      "checked": 475136,
+      "choices": [
+        "catalog:PHerc0814/segment/20260225160055/snapshot/db480e4b00bdd4264ba5142ae0f59291f8a72393014bc696eb35827f9ee2153f/data/15",
+        "user:pherc0814-20260225160055-20250804134230-depth28-a905d7727d3a864c",
+        "user:pherc0814-20260225160055-20250804134230-depth29-03c57117efb72c9f"
+      ],
+      "chunks": 4,
+      "digest": "7b1f6dde4fe169633292fd017524b54c74ffd98b575e78ac94938fed397d55c2",
+      "id": "user:pherc0814-20260225160055-20250804134230-depth29-03c57117efb72c9f",
+      "mode": "coarse",
+      "segment": "20260225160055",
+      "shape": [
+        29,
+        128,
+        128
+      ],
+      "support": 16384,
+      "volume": "20250804134230",
+      "yx": [
+        776,
+        2036
+      ]
+    }
+  ],
+  "refusals": [
+    [
+      "29 duplicate",
+      "ValueError"
+    ],
+    [
+      "29 substituted folder",
+      "ValueError"
+    ],
+    [
+      "29 negative",
+      "ValueError"
+    ],
+    [
+      "29 short",
+      "ValueError"
+    ],
+    [
+      "29 index",
+      "ValueError"
+    ],
+    [
+      "29 last",
+      "ValueError"
+    ],
+    [
+      "29 zero",
+      "ValueError"
+    ],
+    [
+      "29 bool",
+      "ValueError"
+    ],
+    [
+      "29 float",
+      "ValueError"
+    ],
+    [
+      "29 catalog",
+      "ValueError"
+    ],
+    [
+      "109 duplicate",
+      "ValueError"
+    ],
+    [
+      "109 substituted folder",
+      "ValueError"
+    ],
+    [
+      "109 negative",
+      "ValueError"
+    ],
+    [
+      "109 short",
+      "ValueError"
+    ],
+    [
+      "109 index",
+      "ValueError"
+    ],
+    [
+      "109 last",
+      "ValueError"
+    ],
+    [
+      "109 zero",
+      "ValueError"
+    ],
+    [
+      "109 bool",
+      "ValueError"
+    ],
+    [
+      "109 float",
+      "ValueError"
+    ],
+    [
+      "109 catalog",
+      "ValueError"
+    ],
+    [
+      "28 duplicate",
+      "ValueError"
+    ],
+    [
+      "28 substituted folder",
+      "ValueError"
+    ],
+    [
+      "28 negative",
+      "ValueError"
+    ],
+    [
+      "28 short",
+      "ValueError"
+    ],
+    [
+      "28 index",
+      "ValueError"
+    ],
+    [
+      "28 last",
+      "ValueError"
+    ],
+    [
+      "28 zero",
+      "ValueError"
+    ],
+    [
+      "28 bool",
+      "ValueError"
+    ],
+    [
+      "28 float",
+      "ValueError"
+    ],
+    [
+      "28 catalog",
+      "ValueError"
+    ]
+  ],
+  "round_trip": true
+}

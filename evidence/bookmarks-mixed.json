@@ -1,0 +1,1352 @@
+{
+  "bookmarks": [
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "fresh",
+      "knot_error": null,
+      "knot_yx": [
+        58.78827667236328,
+        147.2184295654297
+      ],
+      "linked": false,
+      "name": "PHerc0814 20250928235954 fresh r4588 c11490",
+      "native_export": true,
+      "point_collection": "8999a26c-c8f8-53f2-a6ae-b73e47d19f2b",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20250928235954",
+      "source_sha256": "9f414b29824e1ba9044f860cfcc6477f667b8b404f760b0314066b680955b81b",
+      "surface": "c7d5a9bd-3d32-5b4e-83de-9d816f2c1498",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        12673.829495875369,
+        16792.580491604065,
+        12502.44335378308
+      ],
+      "yx": [
+        4588,
+        11490
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "fresh",
+      "knot_error": null,
+      "knot_yx": [
+        94.49652862548828,
+        59.27389144897461
+      ],
+      "linked": false,
+      "name": "PHerc0814 20250928235954 fresh r7375 c4626",
+      "native_export": true,
+      "point_collection": "59f746a0-8542-5dd7-b77a-f51ad2931717",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20250928235954",
+      "source_sha256": "fc3918af9ea949a9783f61172b35bf6a8e0f045b0275031a0bd7d21927e73eed",
+      "surface": "c7d5a9bd-3d32-5b4e-83de-9d816f2c1498",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        16811.33781598061,
+        12210.064740169859,
+        15477.083040020025
+      ],
+      "yx": [
+        7375,
+        4626
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "fresh",
+      "knot_error": null,
+      "knot_yx": [
+        61.58107376098633,
+        148.30035400390625
+      ],
+      "linked": false,
+      "name": "PHerc0814 20260226113324 fresh r4806 c11574",
+      "native_export": true,
+      "point_collection": "a8b3d078-fa4c-56a7-8e5d-c57e485d9586",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20260226113324",
+      "source_sha256": "382e7c4da354f8ea7d0bcea0d74ef727b9bdcdf17227d1144b53860766676500",
+      "surface": "085e85c0-d6ca-50f2-83c1-9bd23cfd20fc",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        12896.875506938368,
+        16840.807406549473,
+        12668.537383784625
+      ],
+      "yx": [
+        4806,
+        11574
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 2.1898787021636963,
+      "grid": "fresh",
+      "knot_error": 0.08205075401091401,
+      "knot_yx": [
+        64.11856842041016,
+        147.9416046142578
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226121302 fresh r5004 c11546",
+      "native_export": true,
+      "point_collection": "b28938b5-cc7f-5c53-ae8e-d0c36e4de0b8",
+      "projected_knot_yx": [
+        64.16336822509766,
+        148.01034545898438
+      ],
+      "projected_yx": [
+        5007,
+        11551
+      ],
+      "projection_within_input_cell": false,
+      "recovered_exact_address": true,
+      "same_pixel": false,
+      "segment": "20260226121302",
+      "source_sha256": "10af6e2191918ace007685eed50abb7e00a49f1a43562494036753e8f3f54742",
+      "surface": "92c3feba-9768-572f-962a-0afa16a0ff97",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        13156.522108201996,
+        16927.82873335429,
+        12769.947239550826
+      ],
+      "yx": [
+        5004,
+        11546
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 1.5352684259414673,
+      "grid": "archive",
+      "knot_error": 0.23836271925241093,
+      "knot_yx": [
+        51.425,
+        27.875
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226123353 archive r1028 c557",
+      "native_export": true,
+      "point_collection": "f2e9a621-a9e9-5956-80f1-fc797622a53f",
+      "projected_knot_yx": [
+        51.29248046875,
+        27.676870346069336
+      ],
+      "projected_yx": [
+        1025,
+        553
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": false,
+      "segment": "20260226123353",
+      "source_sha256": "8c188441542911b4efc0054d4e34371c3015f1d3b966b1dead6fe6a4676ca547",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        18867.492419433594,
+        13912.43447265625,
+        10627.843215942383
+      ],
+      "yx": [
+        1028,
+        557
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.08598187565803528,
+      "grid": "fresh",
+      "knot_error": 0.00781766340870829,
+      "knot_yx": [
+        51.74605941772461,
+        27.986669540405273
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226123353 fresh r4038 c2184",
+      "native_export": true,
+      "point_collection": "0bdfddc5-a1a3-5b37-8327-03b310110515",
+      "projected_knot_yx": [
+        51.74169921875,
+        27.980180740356445
+      ],
+      "projected_yx": [
+        4038,
+        2183
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": false,
+      "segment": "20260226123353",
+      "source_sha256": "15fc56a040b77bb644fcea653779708e93152ad3f1738bd48c618ef467f1834d",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        18855.408203893876,
+        13900.164865673654,
+        10633.273525358623
+      ],
+      "yx": [
+        4038,
+        2184
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 1.9716905355453491,
+      "grid": "fresh",
+      "knot_error": 0.30610018969366165,
+      "knot_yx": [
+        51.810123443603516,
+        27.58948516845703
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226123353 fresh r4043 c2153",
+      "native_export": true,
+      "point_collection": "49085d95-6d70-5c34-9775-7ab9f69a41c7",
+      "projected_knot_yx": [
+        51.63994598388672,
+        27.335050582885742
+      ],
+      "projected_yx": [
+        4030,
+        2133
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": false,
+      "segment": "20260226123353",
+      "source_sha256": "fbe6cf18b77ebd3ed5f5e2e0d279e37321b324fe998db791833a481d42b67b21",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        18846.98709738456,
+        13881.35602383265,
+        10644.884939349797
+      ],
+      "yx": [
+        4043,
+        2153
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "fresh",
+      "knot_error": null,
+      "knot_yx": [
+        52.63011932373047,
+        52.38154220581055
+      ],
+      "linked": false,
+      "name": "PHerc0814 20260226123353 fresh r4107 c4088",
+      "native_export": true,
+      "point_collection": "a736459d-d524-53d4-ad4c-44b8fb6a14c8",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20260226123353",
+      "source_sha256": "2e455cb95d031968dfa2ced51a2ff7df4f517249873d006e5a2d1068217de3f9",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        17872.098282977677,
+        15480.696547509806,
+        10518.379304631038
+      ],
+      "yx": [
+        4107,
+        4088
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.5029811263084412,
+      "grid": "fresh",
+      "knot_error": 0.1132932789379096,
+      "knot_yx": [
+        10.502838134765625,
+        66.50084686279297
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226123353 fresh r819 c5190",
+      "native_export": true,
+      "point_collection": "d206b7c5-8f61-59db-ae62-da5cbcbe3a9e",
+      "projected_knot_yx": [
+        10.612324714660645,
+        66.47172546386719
+      ],
+      "projected_yx": [
+        828,
+        5188
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": false,
+      "segment": "20260226123353",
+      "source_sha256": "5485e02c0dc179f186a9599a17a986c117894aca551d2d215c2f77c0a536f6f3",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        17322.17403805018,
+        15736.820599655846,
+        7348.109969170902
+      ],
+      "yx": [
+        819,
+        5190
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0009765625,
+      "grid": "fresh",
+      "knot_error": 8.529922399520072e-06,
+      "knot_yx": [
+        33.00966262817383,
+        41.00336456298828
+      ],
+      "linked": true,
+      "name": "PHerc0814 20250928235954 fresh r2576 c3200",
+      "native_export": true,
+      "point_collection": "c24e9c10-d37d-5833-80e4-8bf9fff27a30",
+      "projected_knot_yx": [
+        33.009666442871094,
+        41.00335693359375
+      ],
+      "projected_yx": [
+        2576,
+        3200
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20250928235954",
+      "source_sha256": "6771587ea30aa44537ce9fca420abba6a5e9a42741bf7ef47055548bc19c5525",
+      "surface": "c7d5a9bd-3d32-5b4e-83de-9d816f2c1498",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        17170.2212293018,
+        10953.610818172927,
+        10801.38732340047
+      ],
+      "yx": [
+        2576,
+        3200
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0009765625,
+      "grid": "fresh",
+      "knot_error": 1.0789593218788873e-05,
+      "knot_yx": [
+        42.0074577331543,
+        105.00587463378906
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260225160055 fresh r3278 c8195",
+      "native_export": true,
+      "point_collection": "c0650c1d-d5bb-5b4d-822f-5f534f04b2bf",
+      "projected_knot_yx": [
+        42.00746536254883,
+        105.00586700439453
+      ],
+      "projected_yx": [
+        3278,
+        8195
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260225160055",
+      "source_sha256": "720b0f1d715366eb56df0dda6fe4768b7856514bd89ec35567f061b6b4f98533",
+      "surface": "ea269864-76ba-52bd-b4e4-97c472ce2dc7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        11636.30798621562,
+        9834.599488570972,
+        17277.100979693234
+      ],
+      "yx": [
+        3278,
+        8195
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0,
+      "grid": "fresh",
+      "knot_error": 0.0,
+      "knot_yx": [
+        66.00105285644531,
+        99.009033203125
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226110425 fresh r5151 c7727",
+      "native_export": true,
+      "point_collection": "e6e7d6fe-ff3c-506e-8208-0721d019f5d1",
+      "projected_knot_yx": [
+        66.00105285644531,
+        99.009033203125
+      ],
+      "projected_yx": [
+        5151,
+        7727
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226110425",
+      "source_sha256": "3cefb3d78b81d28952e012cc88215a312dac7f6eeffe5870965a96e570178ae8",
+      "surface": "ae922014-69b6-577f-9c8a-45df17f57ba7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        15922.433148508171,
+        14818.200806029283,
+        13197.289955933804
+      ],
+      "yx": [
+        5151,
+        7727
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0,
+      "grid": "fresh",
+      "knot_error": 0.0,
+      "knot_yx": [
+        71.01102447509766,
+        121.0098648071289
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226113324 fresh r5542 c9444",
+      "native_export": true,
+      "point_collection": "c4724ec2-32bc-5dd4-9204-daf502754377",
+      "projected_knot_yx": [
+        71.01102447509766,
+        121.0098648071289
+      ],
+      "projected_yx": [
+        5542,
+        9444
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226113324",
+      "source_sha256": "737102094e4e2140bdbd30fec26e535b82ac6803acd51ec46f48e7e96fb40c9e",
+      "surface": "085e85c0-d6ca-50f2-83c1-9bd23cfd20fc",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        14570.315666492887,
+        15704.500400198349,
+        13498.14024364609
+      ],
+      "yx": [
+        5542,
+        9444
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0009765625,
+      "grid": "fresh",
+      "knot_error": 7.62939453125e-06,
+      "knot_yx": [
+        71.01165771484375,
+        124.00798034667969
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226121302 fresh r5542 c9678",
+      "native_export": true,
+      "point_collection": "2cada623-7bf1-5c5c-8e1b-38c465596032",
+      "projected_knot_yx": [
+        71.01165771484375,
+        124.00797271728516
+      ],
+      "projected_yx": [
+        5542,
+        9678
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226121302",
+      "source_sha256": "d3959360778181b42eaa6c4353d8c3c4da17a0eff40f75eeda013ac7975050db",
+      "surface": "92c3feba-9768-572f-962a-0afa16a0ff97",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        14535.84748697191,
+        15816.771813484076,
+        13403.382492714074
+      ],
+      "yx": [
+        5542,
+        9678
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0013810679083690047,
+      "grid": "fresh",
+      "knot_error": 3.814697265625e-06,
+      "knot_yx": [
+        44.00735092163086,
+        185.00303649902344
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226123353 fresh r3434 c14439",
+      "native_export": true,
+      "point_collection": "72183fe2-9fd7-5eb2-a64a-1e180bfaa791",
+      "projected_knot_yx": [
+        44.007354736328125,
+        185.00303649902344
+      ],
+      "projected_yx": [
+        3434,
+        14439
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226123353",
+      "source_sha256": "0febcf3e21345391f22b0d8935cceb8b84b424139d72fb9fb6b1da8b327ddc66",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        9756.401312904216,
+        16945.866073590663,
+        9836.139595861536
+      ],
+      "yx": [
+        3434,
+        14439
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0,
+      "grid": "fresh",
+      "knot_error": 4.76837158203125e-06,
+      "knot_yx": [
+        12.009459495544434,
+        154.0
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226110425 fresh r937 c12019",
+      "native_export": true,
+      "point_collection": "eaed301a-9660-5d9d-897c-c034e2493abe",
+      "projected_knot_yx": [
+        12.009454727172852,
+        154.0
+      ],
+      "projected_yx": [
+        937,
+        12019
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226110425",
+      "source_sha256": "e6b760af44ee4dc851a79bd7e1017027953a201b3061557f6fbaa62c545b93d0",
+      "surface": "ae922014-69b6-577f-9c8a-45df17f57ba7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        12213.008831195533,
+        16664.956944888458,
+        9110.688852737658
+      ],
+      "yx": [
+        937,
+        12019
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.051164790987968445,
+      "grid": "fresh",
+      "knot_error": 0.0008573569233000307,
+      "knot_yx": [
+        56.62297821044922,
+        157.51962280273438
+      ],
+      "linked": true,
+      "name": "PHerc0814 20250928235954 fresh r4419 c12294",
+      "native_export": true,
+      "point_collection": "0a45832f-9643-5497-a906-fd87aa543317",
+      "projected_knot_yx": [
+        56.62382888793945,
+        157.51951599121094
+      ],
+      "projected_yx": [
+        4419,
+        12294
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20250928235954",
+      "source_sha256": "d10108f02d7294d0e10310290c0147abf2321dd682ec764e47685d42c2455946",
+      "surface": "c7d5a9bd-3d32-5b4e-83de-9d816f2c1498",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        11889.504146043942,
+        16805.23270040449,
+        12277.120374661543
+      ],
+      "yx": [
+        4419,
+        12294
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0517578125,
+      "grid": "fresh",
+      "knot_error": 5.398167304262125e-05,
+      "knot_yx": [
+        63.51953125,
+        10.027311325073242
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260225160055 fresh r4957 c782",
+      "native_export": true,
+      "point_collection": "bd044cdc-3e1c-5eb7-ad53-a52e65df5e9c",
+      "projected_knot_yx": [
+        63.51948547363281,
+        10.02728271484375
+      ],
+      "projected_yx": [
+        4957,
+        782
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260225160055",
+      "source_sha256": "4d80fc3faaaadaa42fbcff78204f8e5d73cb39c153aba25fe80a78ad092ec70b",
+      "surface": "ea269864-76ba-52bd-b4e4-97c472ce2dc7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        7335.371760854108,
+        13642.06503943677,
+        19011.88984083131
+      ],
+      "yx": [
+        4957,
+        782
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.3389642536640167,
+      "grid": "fresh",
+      "knot_error": 0.0033419510516121058,
+      "knot_yx": [
+        48.422393798828125,
+        3.530782461166382
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226110425 fresh r3779 c275",
+      "native_export": true,
+      "point_collection": "ed31f746-2a7b-521f-938e-b24e21dede82",
+      "projected_knot_yx": [
+        48.419097900390625,
+        3.5313353538513184
+      ],
+      "projected_yx": [
+        3779,
+        275
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226110425",
+      "source_sha256": "9dda4d41f8adc312a7be3fbdad944c3b5ef85cd7ae099dc9a60b3b60c22c2bec",
+      "surface": "ae922014-69b6-577f-9c8a-45df17f57ba7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        14441.211962361136,
+        10037.1570430739,
+        11555.879334050012
+      ],
+      "yx": [
+        3779,
+        275
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.01411799993366003,
+      "grid": "fresh",
+      "knot_error": 6.898830172121744e-05,
+      "knot_yx": [
+        50.52394485473633,
+        1.0214349031448364
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226113324 fresh r3943 c79",
+      "native_export": true,
+      "point_collection": "460dbbea-718c-5497-b06f-81237aee2202",
+      "projected_knot_yx": [
+        50.52401351928711,
+        1.0214415788650513
+      ],
+      "projected_yx": [
+        3943,
+        79
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226113324",
+      "source_sha256": "6ff059dec26abca9dbfb6d06c857e8fa25b171c4460bfcfd098fb7932bad69d8",
+      "surface": "085e85c0-d6ca-50f2-83c1-9bd23cfd20fc",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        14320.559662882377,
+        9944.864054521604,
+        11686.940098171131
+      ],
+      "yx": [
+        3943,
+        79
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.08656222373247147,
+      "grid": "fresh",
+      "knot_error": 0.00033439036561296276,
+      "knot_yx": [
+        48.82052230834961,
+        172.52865600585938
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226121302 fresh r3810 c13465",
+      "native_export": true,
+      "point_collection": "3241127b-7698-5524-9a68-14f10b0983a1",
+      "projected_knot_yx": [
+        48.82022476196289,
+        172.52880859375
+      ],
+      "projected_yx": [
+        3810,
+        13465
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226121302",
+      "source_sha256": "b3d2ba1a075e881e96fee5ed1d5ccb499df607fad94dd7fe7c58d5055128876c",
+      "surface": "92c3feba-9768-572f-962a-0afa16a0ff97",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        11333.546105024327,
+        16848.846629361095,
+        11768.809033259236
+      ],
+      "yx": [
+        3810,
+        13465
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.15582828223705292,
+      "grid": "fresh",
+      "knot_error": 8.90550043482113e-05,
+      "knot_yx": [
+        47.62045669555664,
+        203.52981567382812
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226123353 fresh r3716 c15885",
+      "native_export": true,
+      "point_collection": "c587eb79-1fb8-54df-8b97-8a3217f48820",
+      "projected_knot_yx": [
+        47.620391845703125,
+        203.52987670898438
+      ],
+      "projected_yx": [
+        3716,
+        15885
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226123353",
+      "source_sha256": "11c980b5ced6433925ddf77bb6aaf753dfb8483fc670ea6e719b10c229bd0429",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        8707.247324479718,
+        16108.735507381494,
+        10478.416752384124
+      ],
+      "yx": [
+        3716,
+        15885
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 1.847665786743164,
+      "grid": "archive",
+      "knot_error": 0.0018908293432373705,
+      "knot_yx": [
+        62.525,
+        63.525
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260225160055 archive r1250 c1270",
+      "native_export": true,
+      "point_collection": "cc4c7f1d-0614-5120-a5d4-075b0f62ebf7",
+      "projected_knot_yx": [
+        62.5263671875,
+        63.52630615234375
+      ],
+      "projected_yx": [
+        1250,
+        1270
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260225160055",
+      "source_sha256": "cafda4f8554f3f16fd1d9f19e08f38880131df648e517f79e216fb0867fabef2",
+      "surface": "ea269864-76ba-52bd-b4e4-97c472ce2dc7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        9096.289625854492,
+        10760.233386230468,
+        18880.18752319336
+      ],
+      "yx": [
+        1250,
+        1270
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "archive",
+      "knot_error": null,
+      "knot_yx": [
+        22.475,
+        43.475
+      ],
+      "linked": false,
+      "name": "PHerc0814 20250928235954 archive r449 c869",
+      "native_export": true,
+      "point_collection": "6160c448-4b19-55f5-b8ba-b100fddc6f27",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20250928235954",
+      "source_sha256": "34b37cf6b5e3a48abafb6d510a3d9981cc3c22ea59301eceef9eb3ab93b2f56d",
+      "surface": "c7d5a9bd-3d32-5b4e-83de-9d816f2c1498",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        17286.728145751957,
+        11169.1276953125,
+        10005.607770996095
+      ],
+      "yx": [
+        449,
+        869
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "archive",
+      "knot_error": null,
+      "knot_yx": [
+        62.475,
+        72.475
+      ],
+      "linked": false,
+      "name": "PHerc0814 20260225160055 archive r1249 c1449",
+      "native_export": true,
+      "point_collection": "cc13a764-8e44-5712-9e77-181d3b633898",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20260225160055",
+      "source_sha256": "b7fee44e8408177e1b06589da38ad284d7674608392495b656aab18397909d91",
+      "surface": "ea269864-76ba-52bd-b4e4-97c472ce2dc7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        9309.637408447265,
+        10124.148207397462,
+        18913.72534667969
+      ],
+      "yx": [
+        1249,
+        1449
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "archive",
+      "knot_error": null,
+      "knot_yx": [
+        67.475,
+        143.475
+      ],
+      "linked": false,
+      "name": "PHerc0814 20260226110425 archive r1349 c2869",
+      "native_export": true,
+      "point_collection": "fa99746e-cd03-5bf7-84c3-575b45b57cdf",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20260226110425",
+      "source_sha256": "19d5dd12859d0b769dc9efd61912f9ecbf0683489fe7010e7da52eaa42f0465f",
+      "surface": "ae922014-69b6-577f-9c8a-45df17f57ba7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        12948.71388305664,
+        16512.700653076172,
+        13161.8306829834
+      ],
+      "yx": [
+        1349,
+        2869
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "archive",
+      "knot_error": null,
+      "knot_yx": [
+        64.475,
+        144.475
+      ],
+      "linked": false,
+      "name": "PHerc0814 20260226113324 archive r1289 c2889",
+      "native_export": true,
+      "point_collection": "7b9cc3a6-cede-57ca-8e1a-8161f946d970",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20260226113324",
+      "source_sha256": "4877fa48e6a3d84be833720b734d240755b014531e09b09a8785f8d2269d702c",
+      "surface": "085e85c0-d6ca-50f2-83c1-9bd23cfd20fc",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        13129.609103393555,
+        16691.79975219727,
+        12908.127125854491
+      ],
+      "yx": [
+        1289,
+        2889
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "archive",
+      "knot_error": null,
+      "knot_yx": [
+        64.475,
+        147.475
+      ],
+      "linked": false,
+      "name": "PHerc0814 20260226121302 archive r1289 c2949",
+      "native_export": true,
+      "point_collection": "0469ade5-de45-5eb2-93cd-e9f923c66a72",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20260226121302",
+      "source_sha256": "06bf1094e3e2d6db6f23515952bf4a6f33335b23f8a130174e619134e04b1e96",
+      "surface": "92c3feba-9768-572f-962a-0afa16a0ff97",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        13166.099718017578,
+        16883.953447265623,
+        12803.195039062499
+      ],
+      "yx": [
+        1289,
+        2949
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": null,
+      "grid": "archive",
+      "knot_error": null,
+      "knot_yx": [
+        59.475,
+        21.475
+      ],
+      "linked": false,
+      "name": "PHerc0814 20260226123353 archive r1189 c429",
+      "native_export": true,
+      "point_collection": "828bdef0-4258-5385-8c0c-f0ed74d3c583",
+      "projected_knot_yx": null,
+      "projected_yx": null,
+      "projection_within_input_cell": null,
+      "recovered_exact_address": true,
+      "same_pixel": null,
+      "segment": "20260226123353",
+      "source_sha256": "476215e3d40a1920bd5b6204e26eeab581ea8db9a05e189cad5cb4fa90387d98",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        18664.52189941406,
+        13629.109172973633,
+        11300.172662353514
+      ],
+      "yx": [
+        1189,
+        429
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0027621358167380095,
+      "grid": "archive",
+      "knot_error": 6.291359901336706e-06,
+      "knot_yx": [
+        33.025,
+        41.025
+      ],
+      "linked": true,
+      "name": "PHerc0814 20250928235954 archive r660 c820",
+      "native_export": true,
+      "point_collection": "18cd4503-48d3-583e-84b2-899cef9cb5dd",
+      "projected_knot_yx": [
+        33.025001525878906,
+        41.024993896484375
+      ],
+      "projected_yx": [
+        660,
+        820
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20250928235954",
+      "source_sha256": "13ea090f0611d8f45ef42c3a16ec12d50df4e843fdce6bf0288917d58c2a9cd9",
+      "surface": "c7d5a9bd-3d32-5b4e-83de-9d816f2c1498",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        17171.37879272461,
+        10954.705189208986,
+        10802.74509338379
+      ],
+      "yx": [
+        660,
+        820
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0009765625,
+      "grid": "archive",
+      "knot_error": 1.3817421168213501e-05,
+      "knot_yx": [
+        42.025,
+        105.025
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260225160055 archive r840 c2100",
+      "native_export": true,
+      "point_collection": "b52744f5-16c4-51a4-b9ac-4970b076f3a0",
+      "projected_knot_yx": [
+        42.024986267089844,
+        105.0250015258789
+      ],
+      "projected_yx": [
+        840,
+        2100
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260225160055",
+      "source_sha256": "7000b4f9642b57ae6f71ccc0ffd0ba9dc01a0d2bb46c12e8777673d8c4949f86",
+      "surface": "ea269864-76ba-52bd-b4e4-97c472ce2dc7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        11637.969762573242,
+        9834.619874267579,
+        17278.3056640625
+      ],
+      "yx": [
+        840,
+        2100
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0009765625,
+      "grid": "archive",
+      "knot_error": 2.157918635718901e-06,
+      "knot_yx": [
+        66.025,
+        99.025
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226110425 archive r1320 c1980",
+      "native_export": true,
+      "point_collection": "ec52ff39-c2e5-5637-b86f-a43c19c7d0f5",
+      "projected_knot_yx": [
+        66.0250015258789,
+        99.0250015258789
+      ],
+      "projected_yx": [
+        1320,
+        1980
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226110425",
+      "source_sha256": "879cf989ef36b16256ff1a401b27541624ce375c155cef12b8bd76233190902e",
+      "surface": "ae922014-69b6-577f-9c8a-45df17f57ba7",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        15921.178131103516,
+        14818.7654486084,
+        13199.080164794923
+      ],
+      "yx": [
+        1320,
+        1980
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0009765625,
+      "grid": "archive",
+      "knot_error": 6.291359906506664e-06,
+      "knot_yx": [
+        71.025,
+        121.025
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226113324 archive r1420 c2420",
+      "native_export": true,
+      "point_collection": "ac0f7b96-a1e7-568b-8014-2f36aaa7f5aa",
+      "projected_knot_yx": [
+        71.0250015258789,
+        121.02499389648438
+      ],
+      "projected_yx": [
+        1420,
+        2420
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226113324",
+      "source_sha256": "4bda4ad7d1365cd7833b30af1a8f00568346051de8022cb373013a48e11148ff",
+      "surface": "085e85c0-d6ca-50f2-83c1-9bd23cfd20fc",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        14569.383619995118,
+        15705.316700439456,
+        13499.178364868165
+      ],
+      "yx": [
+        1420,
+        2420
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.0,
+      "grid": "archive",
+      "knot_error": 2.157918635718901e-06,
+      "knot_yx": [
+        71.025,
+        124.025
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226121302 archive r1420 c2480",
+      "native_export": true,
+      "point_collection": "51435487-c9ae-59ab-a369-cafc4f41d3fd",
+      "projected_knot_yx": [
+        71.0250015258789,
+        124.0250015258789
+      ],
+      "projected_yx": [
+        1420,
+        2480
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226121302",
+      "source_sha256": "75f001cff226946943ed6abad11bceea5875048764130a5c6cd68b48545a2e20",
+      "surface": "92c3feba-9768-572f-962a-0afa16a0ff97",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        14534.86075439453,
+        15817.727677612307,
+        13404.36313354492
+      ],
+      "yx": [
+        1420,
+        2480
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.001953125,
+      "grid": "archive",
+      "knot_error": 9.281559031336555e-06,
+      "knot_yx": [
+        44.025,
+        185.025
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226123353 archive r880 c3700",
+      "native_export": true,
+      "point_collection": "2ed61efb-ff77-5b23-861f-89de993b3a82",
+      "projected_knot_yx": [
+        44.025001525878906,
+        185.02500915527344
+      ],
+      "projected_yx": [
+        880,
+        3700
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226123353",
+      "source_sha256": "557a42e1d217456369adeb42952dba6cd67a6b6e9884ba8ce1364290d691a447",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        9755.718932495118,
+        16944.340490722654,
+        9837.560913085938
+      ],
+      "yx": [
+        880,
+        3700
+      ]
+    },
+    {
+      "conflicting_context_rejected": true,
+      "distance_voxels": 0.011759369634091854,
+      "grid": "fresh",
+      "knot_error": 8.0493728050267e-05,
+      "knot_yx": [
+        53.98823547363281,
+        22.951383590698242
+      ],
+      "linked": true,
+      "name": "PHerc0814 20260226123353 fresh r4213 c1791",
+      "native_export": true,
+      "point_collection": "69bc3775-4ca2-561a-8532-b73363f4a97c",
+      "projected_knot_yx": [
+        53.9881706237793,
+        22.951335906982422
+      ],
+      "projected_yx": [
+        4213,
+        1791
+      ],
+      "projection_within_input_cell": true,
+      "recovered_exact_address": true,
+      "same_pixel": true,
+      "segment": "20260226123353",
+      "source_sha256": "f0594e2591ef2e0085e2e1147cfc07ba8cd859414696ff515b20e07455a6be86",
+      "surface": "ce17bc9e-f389-53ac-a332-b9d2eb4b727f",
+      "unchanged_on_repeat": true,
+      "volume": "20260309142202",
+      "xyz": [
+        18849.265131563996,
+        13702.105226262714,
+        10977.94079372638
+      ],
+      "yx": [
+        4213,
+        1791
+      ]
+    }
+  ],
+  "closed_source_sha256": "ff55e2dda61b796e5c55c67b3ca20fe25c2111379a9d751a707c004cf2468a1c",
+  "geometry": "Bilinear input, triangulated projection",
+  "read_only_reopen": true,
+  "villa": "54e1f07ad8097953035351f4b1db834ee1d59c99"
+}

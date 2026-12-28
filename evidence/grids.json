@@ -1,0 +1,171 @@
+{
+  "registration": "ecd85b2eebe8790dc5da05fd3863fa6f0c62fc27e30d428d64f6c67f7f93e9cf",
+  "source": "97a6b80b72ec8c76816d3dc6579d28226868f9c35a823f9a72241bd72954931e",
+  "grids": {
+    "20250928235954": {
+      "replay": {
+        "compared": 58575,
+        "support_mismatch": 0,
+        "median_um": 0.0011025390625,
+        "max_um": 0.006333604714786557
+      },
+      "no_half_pixel": {
+        "compared": 58216,
+        "support_mismatch": 660,
+        "median_um": 70.42791772476258,
+        "max_um": 75.02151488114126
+      }
+    },
+    "20260225160055": {
+      "replay": {
+        "compared": 39052,
+        "support_mismatch": 0,
+        "median_um": 0.00055126953125,
+        "max_um": 0.008906031836799104
+      },
+      "no_half_pixel": {
+        "compared": 38744,
+        "support_mismatch": 571,
+        "median_um": 70.72559139012776,
+        "max_um": 74.40442615297233
+      }
+    },
+    "20260226110425": {
+      "replay": {
+        "compared": 58426,
+        "support_mismatch": 0,
+        "median_um": 0.0011025390625,
+        "max_um": 0.005401316249223062
+      },
+      "no_half_pixel": {
+        "compared": 58030,
+        "support_mismatch": 743,
+        "median_um": 70.55239326964359,
+        "max_um": 76.47126145163314
+      }
+    },
+    "20260226113324": {
+      "replay": {
+        "compared": 60084,
+        "support_mismatch": 0,
+        "median_um": 0.0011025390625,
+        "max_um": 0.005401316249223062
+      },
+      "no_half_pixel": {
+        "compared": 59650,
+        "support_mismatch": 766,
+        "median_um": 70.27755079091891,
+        "max_um": 75.51969417411371
+      }
+    },
+    "20260226121302": {
+      "replay": {
+        "compared": 60514,
+        "support_mismatch": 0,
+        "median_um": 0.0011025390625,
+        "max_um": 0.00623690278093447
+      },
+      "no_half_pixel": {
+        "compared": 60104,
+        "support_mismatch": 756,
+        "median_um": 70.16196481680919,
+        "max_um": 77.6196393242121
+      }
+    }
+  },
+  "blocks": {
+    "20250928235954-h1": {
+      "raw": "0/123/158/71",
+      "reduced": "1/61/79/35",
+      "matches": 262144,
+      "even_index_different": 210312
+    },
+    "20250928235954-h2": {
+      "raw": "0/202/58/130",
+      "reduced": "1/101/29/65",
+      "matches": 262144,
+      "even_index_different": 221445
+    },
+    "20250928235954-h3": {
+      "raw": "0/86/117/154",
+      "reduced": "1/43/58/77",
+      "matches": 262144,
+      "even_index_different": 217997
+    },
+    "20260225160055-h1": {
+      "raw": "0/247/77/67",
+      "reduced": "1/123/38/33",
+      "matches": 262144,
+      "even_index_different": 216284
+    },
+    "20260225160055-h2": {
+      "raw": "0/303/80/61",
+      "reduced": "1/151/40/30",
+      "matches": 262144,
+      "even_index_different": 234201
+    },
+    "20260225160055-h3": {
+      "raw": "0/281/86/59",
+      "reduced": "1/140/43/29",
+      "matches": 262144,
+      "even_index_different": 221345
+    },
+    "20260226110425-h1": {
+      "raw": "0/157/47/128",
+      "reduced": "1/78/23/64",
+      "matches": 262144,
+      "even_index_different": 206064
+    },
+    "20260226110425-h2": {
+      "raw": "0/85/143/133",
+      "reduced": "1/42/71/66",
+      "matches": 262144,
+      "even_index_different": 225758
+    },
+    "20260226110425-h3": {
+      "raw": "0/180/123/152",
+      "reduced": "1/90/61/76",
+      "matches": 262144,
+      "even_index_different": 213821
+    },
+    "20260226113324-h1": {
+      "raw": "0/111/149/105",
+      "reduced": "1/55/74/52",
+      "matches": 262144,
+      "even_index_different": 217384
+    },
+    "20260226113324-h2": {
+      "raw": "0/148/55/151",
+      "reduced": "1/74/27/75",
+      "matches": 262144,
+      "even_index_different": 204581
+    },
+    "20260226113324-h3": {
+      "raw": "0/109/160/90",
+      "reduced": "1/54/80/45",
+      "matches": 262144,
+      "even_index_different": 206432
+    },
+    "20260226121302-h1": {
+      "raw": "0/95/165/83",
+      "reduced": "1/47/82/41",
+      "matches": 262144,
+      "even_index_different": 215695
+    },
+    "20260226121302-h2": {
+      "raw": "0/176/50/142",
+      "reduced": "1/88/25/71",
+      "matches": 262144,
+      "even_index_different": 213160
+    },
+    "20260226121302-h3": {
+      "raw": "0/130/60/150",
+      "reduced": "1/65/30/75",
+      "matches": 262144,
+      "even_index_different": 229803
+    }
+  },
+  "knots": 276651,
+  "samples": 3932160,
+  "convention": "(xyz - 0.5) / 2 for the center of the eight contributing raw CT voxels"
+}

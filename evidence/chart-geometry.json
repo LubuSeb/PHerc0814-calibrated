@@ -1,0 +1,140 @@
+{
+  "20250928235954": {
+    "caution": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "complete": 70418432,
+    "eligible": 78846175,
+    "grid_windows": 7526,
+    "intersect": 5159,
+    "local_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "9c8b0f64f950c193ef2fd5fe09362cfd2e7774ed79a7fc126381d8bc6ded7ae8",
+    "passing": 4468,
+    "shape": [
+      9132,
+      13581
+    ],
+    "suspect": 0,
+    "touch": 0,
+    "touch_pixels": 0,
+    "whole": 4468
+  },
+  "20260225160055": {
+    "caution": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "complete": 45449216,
+    "eligible": 52632002,
+    "grid_windows": 6006,
+    "intersect": 3519,
+    "local_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "9a6b9dc68f980e73881f5f03bdbea0e10439c95494243d91a4cef14bb41c6e68",
+    "passing": 2918,
+    "shape": [
+      9990,
+      9912
+    ],
+    "suspect": 0,
+    "touch": 0,
+    "touch_pixels": 0,
+    "whole": 2918
+  },
+  "20260226110425": {
+    "caution": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "complete": 69337088,
+    "eligible": 78439563,
+    "grid_windows": 7910,
+    "intersect": 5168,
+    "local_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "0bfc772d9b8beea6f7fe573e872df77901c827b95fdffba03f811db269e0ddb7",
+    "passing": 4407,
+    "shape": [
+      8976,
+      14517
+    ],
+    "suspect": 0,
+    "touch": 0,
+    "touch_pixels": 0,
+    "whole": 4407
+  },
+  "20260226113324": {
+    "caution": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "complete": 71352320,
+    "eligible": 80838844,
+    "grid_windows": 8190,
+    "intersect": 5303,
+    "local_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mask": "ff2f298d484f991445118177cbbc7a5e76af9c1bedf7c20ca631c7ba7046781a",
+    "passing": 4537,
+    "shape": [
+      9054,
+      14985
+    ],
+    "suspect": 0,
+    "touch": 0,
+    "touch_pixels": 0,
+    "whole": 4537
+  },
+  "20260226121302": {
+    "caution": "cf0af7ff47cb6c235c09ac4e5b393b19be6a7fc7af7638da311251d34021fcfe",
+    "complete": 72253440,
+    "eligible": 81502389,
+    "grid_windows": 8307,
+    "intersect": 5372,
+    "local_counts": [
+      3160,
+      0,
+      14395,
+      0
+    ],
+    "mask": "e331fbe50dac248b248e7286cfc7f85a2a0126d2df6a8fa518b4c437e05308d1",
+    "passing": 4595,
+    "shape": [
+      9210,
+      14985
+    ],
+    "suspect": 17555,
+    "touch": 13,
+    "touch_pixels": 263257,
+    "whole": 4600
+  },
+  "20260226123353": {
+    "caution": "77575df086ad4b39ddebf02aa96b2ec24d602d43aaa306ff81b8f64b3b17ee01",
+    "complete": 70647808,
+    "eligible": 81119020,
+    "grid_windows": 7260,
+    "intersect": 5361,
+    "local_counts": [
+      13855,
+      11,
+      23484,
+      0
+    ],
+    "mask": "5dbaa14c18b065202a46beef352cee184f05ebf477357051abe6db44a8120096",
+    "passing": 4523,
+    "shape": [
+      7102,
+      16937
+    ],
+    "suspect": 37350,
+    "touch": 40,
+    "touch_pixels": 1048576,
+    "whole": 4563
+  }
+}

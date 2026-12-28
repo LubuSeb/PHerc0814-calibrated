@@ -1,0 +1,149 @@
+{
+  "store": "ff55e2dda61b796e5c55c67b3ca20fe25c2111379a9d751a707c004cf2468a1c",
+  "maps": [
+    {
+      "segment": "20250928235954",
+      "phase": 28,
+      "support": 5177200,
+      "shape": [
+        2340,
+        3480
+      ],
+      "stripes": 13,
+      "probability_sha256": "68394e987dae39cce17090f6666db73cb6c533c51ba08a27f310d6df06b8cbe1",
+      "support_sha256": "412d46326aefc93bd01c39c9b23f822bf522292bfea51b87b4b5eb5479825fb4"
+    },
+    {
+      "segment": "20250928235954",
+      "phase": 29,
+      "support": 5177200,
+      "shape": [
+        2340,
+        3480
+      ],
+      "stripes": 13,
+      "probability_sha256": "e46b3e02df5283dbd1630f3a8a96b4409a4440ed6dc1511713513f413f3fc03f",
+      "support_sha256": "412d46326aefc93bd01c39c9b23f822bf522292bfea51b87b4b5eb5479825fb4"
+    },
+    {
+      "segment": "20260225160055",
+      "phase": 28,
+      "support": 3456000,
+      "shape": [
+        2560,
+        2540
+      ],
+      "stripes": 14,
+      "probability_sha256": "a78c2c7d750755d59713f49c0da42642b5115216ed552aacb3a9cf0bab9e7423",
+      "support_sha256": "a9c6b88be9622a88cdf01526c9ba17e3ca27d030886a00f2b03944f18174338f"
+    },
+    {
+      "segment": "20260225160055",
+      "phase": 29,
+      "support": 3456000,
+      "shape": [
+        2560,
+        2540
+      ],
+      "stripes": 14,
+      "probability_sha256": "7530ad6744bcec185d8eb6d4b3429582caaedef9f4807a47f6232186f80184fe",
+      "support_sha256": "a9c6b88be9622a88cdf01526c9ba17e3ca27d030886a00f2b03944f18174338f"
+    },
+    {
+      "segment": "20260226110425",
+      "phase": 28,
+      "support": 5150400,
+      "shape": [
+        2300,
+        3720
+      ],
+      "stripes": 12,
+      "probability_sha256": "42d1da627a5132de3d3a54361758235557845c1bcaa2054d0e59e34159c6c67b",
+      "support_sha256": "061e059637f501a473a675adf4f46b0ef98999363e65ae95874d2300da847ac6"
+    },
+    {
+      "segment": "20260226110425",
+      "phase": 29,
+      "support": 5150400,
+      "shape": [
+        2300,
+        3720
+      ],
+      "stripes": 12,
+      "probability_sha256": "a6ca8b5d15447d9dbe6157434879f890c9a15049feb37b6af249e2e002cc9924",
+      "support_sha256": "061e059637f501a473a675adf4f46b0ef98999363e65ae95874d2300da847ac6"
+    },
+    {
+      "segment": "20260226113324",
+      "phase": 28,
+      "support": 5308000,
+      "shape": [
+        2320,
+        3840
+      ],
+      "stripes": 13,
+      "probability_sha256": "a101a85f57b645ff22355634f85b2963de0a4ff0ec8dea0053bc4e4964deb83a",
+      "support_sha256": "637a9bcb683c582463119932cfac3f7936733f2a9d7000a92ad275a4f9b5f360"
+    },
+    {
+      "segment": "20260226113324",
+      "phase": 29,
+      "support": 5308000,
+      "shape": [
+        2320,
+        3840
+      ],
+      "stripes": 13,
+      "probability_sha256": "ca7d20be6c51eae6c500674994a5793e91b3d391c8b3179b9b8ede2fd6de0601",
+      "support_sha256": "637a9bcb683c582463119932cfac3f7936733f2a9d7000a92ad275a4f9b5f360"
+    },
+    {
+      "segment": "20260226121302",
+      "phase": 28,
+      "support": 5351600,
+      "shape": [
+        2360,
+        3840
+      ],
+      "stripes": 13,
+      "probability_sha256": "a159f112e88b7309c6c8635f52f1b2904fa32c0ec095876f85714c6c099800a1",
+      "support_sha256": "23d3efae21337aff6324f622fdf496ed55d762a5b9466adab5490f3e12888347"
+    },
+    {
+      "segment": "20260226121302",
+      "phase": 29,
+      "support": 5351600,
+      "shape": [
+        2360,
+        3840
+      ],
+      "stripes": 13,
+      "probability_sha256": "9fd76175064d67a31ce1ce010e19d971283f7861b525215e6f6f825cd8aeaba4",
+      "support_sha256": "23d3efae21337aff6324f622fdf496ed55d762a5b9466adab5490f3e12888347"
+    },
+    {
+      "segment": "20260226123353",
+      "phase": 28,
+      "support": 5326400,
+      "shape": [
+        1820,
+        4340
+      ],
+      "stripes": 10,
+      "probability_sha256": "e8dfb1dfe03a54004a14686d1c0caad5f38566dacf95b947834dc9e005d27f57",
+      "support_sha256": "052a5eae0954abcd593697334a5f5cb741e3c23ad5288be8866f45ba8cd59cca"
+    },
+    {
+      "segment": "20260226123353",
+      "phase": 29,
+      "support": 5326400,
+      "shape": [
+        1820,
+        4340
+      ],
+      "stripes": 10,
+      "probability_sha256": "3540c12e8fcc884b97072c3478ad4d785bfa1c7c04792b4be79d349a12032d09",
+      "support_sha256": "052a5eae0954abcd593697334a5f5cb741e3c23ad5288be8866f45ba8cd59cca"
+    }
+  ]
+}

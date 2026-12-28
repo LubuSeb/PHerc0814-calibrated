@@ -1,0 +1,86 @@
+{
+  "0139-w044": {
+    "supervision": {
+      "0/c/0/0": "cd152776da93373c3e1bab6f117b62fa4091ba08632575e486c1f65dc05a0472",
+      "0/zarr.json": "527216838ac7ae6e796b4d5b61689cee4f74f24293115e55fa79d9bdfc6da6ac",
+      "zarr.json": "a43b1f406b6ee325969f8e624a6dad9f2b33fd454d4a75d355d86404accf2735"
+    },
+    "validation": {
+      "0/c/0/0": "b0d3e0604fd1f2fcd4ba2acdbbad4762116e49c6a28d592f576974208f937a29",
+      "0/zarr.json": "527216838ac7ae6e796b4d5b61689cee4f74f24293115e55fa79d9bdfc6da6ac",
+      "zarr.json": "ab156f6597e4dac84df4ba52301533ab30867bffafb893dde02830c90ecfe934"
+    }
+  },
+  "0139-w045": {
+    "supervision": {
+      "0/c/0/0": "e872f200e6b8f3892981353459754913754d3abe956d7af5a2dedaab9b0c45dc",
+      "0/zarr.json": "8aed0d0cbcc2991765d2dc48816ffdf240a5df9eb2e03f8490c524969fdd05a2",
+      "zarr.json": "f96d2694db84a0bd01c2d260e05635a64d31f7edfb787219f7a9e0cd07d21bbd"
+    },
+    "validation": {
+      "0/c/0/0": "cc67eabadfb462f09260e08b4d65104833bb01abf5b0dbd8838010ba1fb030e9",
+      "0/zarr.json": "8aed0d0cbcc2991765d2dc48816ffdf240a5df9eb2e03f8490c524969fdd05a2",
+      "zarr.json": "6fd076c57199c9dee2324a81ae7a75adb3847ff9b188b75208f62497ef2ba4e9"
+    }
+  },
+  "1667-w018": {
+    "supervision": {
+      "0/c/0/0": "c6790b31d6e1c26a393426d39cdb34b94d95703b38c5e09e6dbc620a5c0a305e",
+      "0/zarr.json": "37f113e20001e633e04d2decc65441abfcfabaefc649a2fc3e669285060fac53",
+      "zarr.json": "9a1266b97c001db20c42ea56b508f2043629e72721e4361ba8a5656cb0749901"
+    },
+    "validation": {
+      "0/c/0/0": "0eaea9ae1ea5003da44bfa6e618f53e4d0ffa8e7cd62beba95634253725bb4b2",
+      "0/zarr.json": "37f113e20001e633e04d2decc65441abfcfabaefc649a2fc3e669285060fac53",
+      "zarr.json": "b2c2e8a7f9257026b4d0006dea5559cc771273f70ba10c3f54cf6529c1aa57d2"
+    }
+  },
+  "1667-w023": {
+    "supervision": {
+      "0/c/0/0": "4cef0c7779445f6df65046800fb3ce3c469fc4d8042f5af0046e64e7a2f0fb30",
+      "0/zarr.json": "5a6b9889c3a915965640e7150fded2a630e64e06435457f27f2f9cbc6b280955",
+      "zarr.json": "8ea373a19431e6ee771769cee975bee16e70ebf8a619a101bb8a546ecf71ab98"
+    },
+    "validation": {
+      "0/c/0/0": "87938502b6397b48a518f24a270edf602e7838f6e23e3bf15a8e8ba37393a1a9",
+      "0/zarr.json": "5a6b9889c3a915965640e7150fded2a630e64e06435457f27f2f9cbc6b280955",
+      "zarr.json": "3a772571a7bfc2c1f05c2539c36ce64231e964bd884aaf52a58eb6f7175e54fd"
+    }
+  },
+  "1667-w028": {
+    "supervision": {
+      "0/c/0/0": "79d1824f87890291e241af2d9879f7d478159891f7bda5d2dddb4d795fb5112d",
+      "0/zarr.json": "2ad133430326f0a2c768aa5cbfa9469e7940947891222177d0905ff5255a5aa4",
+      "zarr.json": "010f2211be79157218ac7fa58e31bbb04dc4e17b9d42c9a5eea23cd1c5fce9b4"
+    },
+    "validation": {
+      "0/c/0/0": "a14809f166acd38041b9e36a14445ff3bf634bf0ada94bd76ebbacbf993c377f",
+      "0/zarr.json": "2ad133430326f0a2c768aa5cbfa9469e7940947891222177d0905ff5255a5aa4",
+      "zarr.json": "b7fa064d3b1085ebca209af8a8a31456878ba28ae5cc403fc9b517bca10591c8"
+    }
+  },
+  "1667-w029": {
+    "supervision": {
+      "0/c/0/0": "fe3a3c7cf7a47660caf97f0572d977125c2c61f4563cef03fe21800e0a093b30",
+      "0/zarr.json": "af0ac50e8a327589a932b319ade549e6a4ec4cc86367c0101dd2106e8be4c251",
+      "zarr.json": "419cfee017e8536b37b1d930062143c245766f0f011cb60b2efbf5e6256a78b3"
+    },
+    "validation": {
+      "0/c/0/0": "ac5af75a319355f993bd2152eaae4f2c2853abe971f2cc362aee7a1714872857",
+      "0/zarr.json": "af0ac50e8a327589a932b319ade549e6a4ec4cc86367c0101dd2106e8be4c251",
+      "zarr.json": "197c311f59660de3db5d81c6561109ff24e769b1bb4ad6a6fce3f620000c7255"
+    }
+  },
+  "1667-w031": {
+    "supervision": {
+      "0/c/0/0": "9ef8967f8784599b668e4c6164339ac461a20a3c9c27dc0bbd997a1d30f1557c",
+      "0/zarr.json": "41310a375741994bae2794c57c265f7f83357d961d31e577872d823979969467",
+      "zarr.json": "722477faa7b6a756a136a1f5080f4fc559a1eb720f076826b7e874a993459af3"
+    },
+    "validation": {
+      "0/c/0/0": "54a26627c08a0daad20970a4ca9d24ac85e16cca7ef146e750e96b6f678022a2",
+      "0/zarr.json": "41310a375741994bae2794c57c265f7f83357d961d31e577872d823979969467",
+      "zarr.json": "9f9bd54552f525e95d34b26ade0f8cb6ef13a56862a11a0d50ddccc0ec655048"
+    }
+  }
+}

@@ -1,0 +1,665 @@
+{
+  "arithmetic_control": {
+    "code": "ec19ea40111692330f1ae24140579fefab124363416b432b56f1e6f49bbdbcec",
+    "expected": "4f36889ccc2bbf021431842e3e1d0b79ecce8d0684ed574a90c872547f6ce7ea",
+    "id": "20250928235954",
+    "mode": "fine",
+    "shape": [
+      109,
+      128,
+      128
+    ],
+    "trials": {
+      "nested": {
+        "changed": 10,
+        "digest": "e9c9212b12d294d8ed0105cacb50c85189a9881593423111eadac2bdff2bdb69",
+        "expected_value": 181,
+        "got": 182,
+        "matches": false,
+        "max": 1,
+        "zyx": [
+          3,
+          1,
+          121
+        ]
+      },
+      "omit_normal_rescale": {
+        "changed": 33,
+        "digest": "874d5801cc8fddc6f8906b38c887f7ba3a7cb6dcdd6e397bb031f47aab505570",
+        "expected_value": 31,
+        "got": 30,
+        "matches": false,
+        "max": 1,
+        "zyx": [
+          0,
+          33,
+          126
+        ]
+      },
+      "round_half_up": {
+        "changed": 11,
+        "digest": "18b99f88a40db1c406bae99a1f7741c9bd374fbdc062884a9e3731a95f9e8db1",
+        "expected_value": 34,
+        "got": 35,
+        "matches": false,
+        "max": 1,
+        "zyx": [
+          5,
+          106,
+          77
+        ]
+      }
+    },
+    "yx": [
+      2560,
+      3200
+    ]
+  },
+  "extra_check": "The sampled point for three archive examples is at local (64,64).",
+  "index": "52bcaaa2e38857832f90f33ff5b1fc3fa3f382f437e1a8b948446154dcd978e2",
+  "measure": "SHA256 of contiguous uint8 depth, row, column at requested global start. Areas can overlap.",
+  "raw_trials": [
+    {
+      "aligned_size_yx": [
+        256,
+        256
+      ],
+      "aligned_start_yx": [
+        3200,
+        8064
+      ],
+      "also_checked_direct": true,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "9c974aa26e289d3e71a71132d24802cf1277aebc339dae577cbb0bb4f3fc9867",
+      "mode": "fine",
+      "raw_mib": 42,
+      "segment": "20260225160055",
+      "size_yx": [
+        128,
+        128
+      ],
+      "start_yx": [
+        3214,
+        8131
+      ],
+      "supported": 16384,
+      "tiles": 4,
+      "verified_bytes": 1785856
+    },
+    {
+      "aligned_size_yx": [
+        256,
+        256
+      ],
+      "aligned_start_yx": [
+        768,
+        1920
+      ],
+      "also_checked_direct": true,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "9678dcb17edfe85a44f08aa1896555782900e229e602dbc1febeeea9b36393a2",
+      "mode": "coarse28",
+      "raw_mib": 24,
+      "segment": "20260225160055",
+      "size_yx": [
+        128,
+        128
+      ],
+      "start_yx": [
+        776,
+        2036
+      ],
+      "supported": 16384,
+      "tiles": 4,
+      "verified_bytes": 458752
+    },
+    {
+      "aligned_size_yx": [
+        256,
+        256
+      ],
+      "aligned_start_yx": [
+        768,
+        1920
+      ],
+      "also_checked_direct": true,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "7b1f6dde4fe169633292fd017524b54c74ffd98b575e78ac94938fed397d55c2",
+      "mode": "coarse",
+      "raw_mib": 24,
+      "segment": "20260225160055",
+      "size_yx": [
+        128,
+        128
+      ],
+      "start_yx": [
+        776,
+        2036
+      ],
+      "supported": 16384,
+      "tiles": 4,
+      "verified_bytes": 475136
+    },
+    {
+      "aligned_size_yx": [
+        128,
+        128
+      ],
+      "aligned_start_yx": [
+        3200,
+        8192
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "5b8a9bfb4e9dac10a939ff155b81914f432d2ae308e85b732271c882fc7b4e4e",
+      "mode": "fine",
+      "raw_mib": 16,
+      "segment": "20260225160055",
+      "size_yx": [
+        128,
+        128
+      ],
+      "start_yx": [
+        3200,
+        8192
+      ],
+      "supported": 16384,
+      "tiles": 1,
+      "verified_bytes": 1785856
+    },
+    {
+      "aligned_size_yx": [
+        128,
+        108
+      ],
+      "aligned_start_yx": [
+        768,
+        2432
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "c2688fd6ca576f1d49dc74040b448b35c3b32d64888b990b819d97065493b4da",
+      "mode": "coarse28",
+      "raw_mib": 8,
+      "segment": "20260225160055",
+      "size_yx": [
+        128,
+        108
+      ],
+      "start_yx": [
+        768,
+        2432
+      ],
+      "supported": 3248,
+      "tiles": 1,
+      "verified_bytes": 387072
+    },
+    {
+      "aligned_size_yx": [
+        56,
+        128
+      ],
+      "aligned_start_yx": [
+        2304,
+        128
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "a17970c0296adf46517f263fd0cc7a438c118fa3d1d247490295798332ddc767",
+      "mode": "coarse",
+      "raw_mib": 4,
+      "segment": "20260226121302",
+      "size_yx": [
+        56,
+        128
+      ],
+      "start_yx": [
+        2304,
+        128
+      ],
+      "supported": 576,
+      "tiles": 1,
+      "verified_bytes": 207872
+    },
+    {
+      "aligned_size_yx": [
+        128,
+        184
+      ],
+      "aligned_start_yx": [
+        3328,
+        9728
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "8f76f20822a9b9ac3f9f23010cb51888d8760a290e8c2dd56a8e1885a7f6be3e",
+      "mode": "fine",
+      "raw_mib": 12,
+      "segment": "20260225160055",
+      "size_yx": [
+        128,
+        184
+      ],
+      "start_yx": [
+        3328,
+        9728
+      ],
+      "supported": 2184,
+      "tiles": 2,
+      "verified_bytes": 2567168
+    },
+    {
+      "aligned_size_yx": [
+        172,
+        128
+      ],
+      "aligned_start_yx": [
+        8960,
+        512
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "311f0813c3b2313be7f586432f028ba2ee4e2230228d57a36052c0ba0bfc38f2",
+      "mode": "fine",
+      "raw_mib": 4,
+      "segment": "20250928235954",
+      "size_yx": [
+        172,
+        128
+      ],
+      "start_yx": [
+        8960,
+        512
+      ],
+      "supported": 240,
+      "tiles": 2,
+      "verified_bytes": 2399744
+    },
+    {
+      "aligned_size_yx": [
+        62,
+        41
+      ],
+      "aligned_start_yx": [
+        7040,
+        16896
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "8fdf509615e7f0a4c72b0eba08309b552cf35be8c5784ccd82ea2b981cc5ec5f",
+      "mode": "fine",
+      "raw_mib": 0,
+      "segment": "20260226123353",
+      "size_yx": [
+        4,
+        7
+      ],
+      "start_yx": [
+        7098,
+        16930
+      ],
+      "supported": 0,
+      "tiles": 1,
+      "verified_bytes": 3052
+    },
+    {
+      "aligned_size_yx": [
+        128,
+        128
+      ],
+      "aligned_start_yx": [
+        2560,
+        3200
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "4f36889ccc2bbf021431842e3e1d0b79ecce8d0684ed574a90c872547f6ce7ea",
+      "mode": "fine",
+      "raw_mib": 24,
+      "segment": "20250928235954",
+      "size_yx": [
+        128,
+        128
+      ],
+      "start_yx": [
+        2560,
+        3200
+      ],
+      "supported": 16384,
+      "tiles": 1,
+      "verified_bytes": 1785856
+    },
+    {
+      "aligned_size_yx": [
+        256,
+        128
+      ],
+      "aligned_start_yx": [
+        4864,
+        11520
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "5b81ec6d9d5b9b3aea547a80be29a0fe97773523660d1f9151cce67103344ae5",
+      "mode": "fine",
+      "raw_mib": 30,
+      "segment": "20260226121302",
+      "size_yx": [
+        112,
+        112
+      ],
+      "start_yx": [
+        4900,
+        11535
+      ],
+      "supported": 12544,
+      "tiles": 2,
+      "verified_bytes": 1367296
+    },
+    {
+      "aligned_size_yx": [
+        256,
+        256
+      ],
+      "aligned_start_yx": [
+        768,
+        2688
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "5f957263d5b5dba122b7a71316ab800ae9313526b35e77c8197186c89c7b0061",
+      "mode": "fine",
+      "raw_mib": 34,
+      "segment": "20260226123353",
+      "size_yx": [
+        47,
+        70
+      ],
+      "start_yx": [
+        882,
+        2764
+      ],
+      "supported": 3290,
+      "tiles": 4,
+      "verified_bytes": 358610
+    },
+    {
+      "aligned_size_yx": [
+        256,
+        128
+      ],
+      "aligned_start_yx": [
+        6272,
+        8192
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "58b54d612278dec8d475d5ea5f1ddeecb9ac0adaa5a7d2456021e7bc629524b9",
+      "mode": "fine",
+      "raw_mib": 36,
+      "segment": "20260226110425",
+      "size_yx": [
+        128,
+        128
+      ],
+      "start_yx": [
+        6336,
+        8192
+      ],
+      "supported": 16384,
+      "tiles": 2,
+      "verified_bytes": 1785856
+    },
+    {
+      "aligned_size_yx": [
+        256,
+        256
+      ],
+      "aligned_start_yx": [
+        5376,
+        9344
+      ],
+      "also_checked_direct": false,
+      "backends": [
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Windows NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "kernel": "9ec1f59fa9ac41127d18df5fcdb20f0f4ef0a79f6bee6a941a9808274003943a",
+          "method": "Linux NumPy",
+          "numpy": "2.5.5"
+        },
+        {
+          "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+          "method": "Linux Villa",
+          "renderer": "224ec16d14f4e0dce4ff99f582f8fbb352939bb47f6752133df257cfc9081030"
+        }
+      ],
+      "decoded_zyx_sha256": "9303e20fc0afb670155ea0ae2e756fc99109048d5f0519cec3af0934eaad9d9e",
+      "mode": "fine",
+      "raw_mib": 42,
+      "segment": "20260226113324",
+      "size_yx": [
+        128,
+        128
+      ],
+      "start_yx": [
+        5478,
+        9380
+      ],
+      "supported": 16384,
+      "tiles": 4,
+      "verified_bytes": 1785856
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "20250928235954": {
+    "coarse": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "1efaf453ab70b93ec71672ce88aa27577a7fbf8b4cf7a94e52d92c6be10e4531",
+      "shape": [
+        29,
+        2340,
+        3480
+      ]
+    },
+    "coarse28": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "d425a87dd8953ddcb159007082f411c1b208c94185911053a2dabe08ed91e0a3",
+      "shape": [
+        28,
+        2340,
+        3480
+      ]
+    },
+    "fine": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "154ec6a35a744d5c8d2d383ec8289c9d1bec37d0a3928350579963b19bd579b7",
+      "shape": [
+        109,
+        9132,
+        13581
+      ]
+    }
+  },
+  "20260225160055": {
+    "coarse": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "865cecf7a3aa364863ed2f7eed48f78e4fda32f860dd56466fb54c907b6ea7b9",
+      "shape": [
+        29,
+        2560,
+        2540
+      ]
+    },
+    "coarse28": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "14868e1b2406a94e7e25a3b0dec0a8b960783e73e0501ed817b8d2ec0f199f5d",
+      "shape": [
+        28,
+        2560,
+        2540
+      ]
+    },
+    "example": {
+      "origin": [
+        7040,
+        5376
+      ],
+      "sha256": "141023f9ae9540344877957cfa5fd8e2da6891aba85edfc8ed3907d001541eed",
+      "shape": [
+        109,
+        384,
+        384
+      ]
+    },
+    "fine": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "0f9597dc869b56b99414bc236d5217cdffcf078652129f486fe2b0a108694c7d",
+      "shape": [
+        109,
+        9990,
+        9912
+      ]
+    }
+  },
+  "20260226110425": {
+    "coarse": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "dab0fd98e5d2ee9ed2048c873023894f4eaf273e205fa9bc479ff4bc0886ea1a",
+      "shape": [
+        29,
+        2300,
+        3720
+      ]
+    },
+    "coarse28": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "c5c518945969084acd9b40092b2569049c229f8a8b8aa04b254875636a34ae10",
+      "shape": [
+        28,
+        2300,
+        3720
+      ]
+    },
+    "fine": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "c0c1777545718b90f80e81ded573f262c257d13263f20c7e7eee7dbe5a9d75b5",
+      "shape": [
+        109,
+        8976,
+        14517
+      ]
+    }
+  },
+  "20260226113324": {
+    "coarse": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "8375f2d5d83315a0652944cb91c3d33df9e176dc626ed782b2c549586abe157f",
+      "shape": [
+        29,
+        2320,
+        3840
+      ]
+    },
+    "coarse28": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "da0db296cbf9914e4c9cf905eec7a0513ccd7c3eae0efa0854e272d367610517",
+      "shape": [
+        28,
+        2320,
+        3840
+      ]
+    },
+    "fine": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "c72e6864cd4fdca1c8a9569722867aa60d8fb5f2b4ded2d2a6a6b941c37199f9",
+      "shape": [
+        109,
+        9054,
+        14985
+      ]
+    }
+  },
+  "20260226121302": {
+    "coarse": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "a28f2fcb657e255c4880571c4a40bffef6eee9b2360cf71bbfce39a4e4a7518b",
+      "shape": [
+        29,
+        2360,
+        3840
+      ]
+    },
+    "coarse28": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "3a9c0068315ada9a1c3fef715650d9f0b2d5d8cb84a857d1bd324e291b0e1e53",
+      "shape": [
+        28,
+        2360,
+        3840
+      ]
+    },
+    "fine": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "2025671dcf3bc230338ae5fd401cc097bfe30f8b67e2822d3cd6868ea3a844f1",
+      "shape": [
+        109,
+        9210,
+        14985
+      ]
+    }
+  },
+  "20260226123353": {
+    "coarse": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "ae185ed929ccaf82809a07f2b23df413a2d5b0269e59ef9e19a04945758e413c",
+      "shape": [
+        29,
+        1820,
+        4340
+      ]
+    },
+    "coarse28": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "56b7058e9bd24c1a12caa962efe08d35cb663e9c958ce2af6e81b798813eeed0",
+      "shape": [
+        28,
+        1820,
+        4340
+      ]
+    },
+    "example": {
+      "origin": [
+        3072,
+        2176
+      ],
+      "sha256": "2b85df2d20b1f5c97d2286592a61eea8fe981bbae035f3adb2e65c1f8fcab20c",
+      "shape": [
+        109,
+        384,
+        384
+      ]
+    },
+    "fine": {
+      "origin": [
+        0,
+        0
+      ],
+      "sha256": "e8b287669a80b8cf92fcb63b9426fdb4bca699da2894b38f9a02de5239dd427d",
+      "shape": [
+        109,
+        7102,
+        16937
+      ]
+    }
+  }
+}

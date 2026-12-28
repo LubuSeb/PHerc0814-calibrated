@@ -1,0 +1,206 @@
+{
+  "segment": "20260225160055",
+  "site": "20260225160055-h1",
+  "march_yx": [
+    5775,
+    7883
+  ],
+  "address": "Central sample of the 640-square field. Paired mesh coordinates at zero shift. All three raw CT addresses are continuous level-zero XYZ, including May. No biological identification.",
+  "convention": "Probe the supplied fractional XYZ, its nearest voxel, six unit neighbors, six signed moves of 0.49 then 0.51 from that voxel, finally the fractional XYZ plus 0.5 in every axis. For directional groups use +X, -X, +Y, -Y, +Z, -Z.",
+  "viewer": "Official Atlas Neuroglancer build, isolated loopback replay with the real multiscale headers, one level-zero scanner block per volume and remaining chunks absent. Observations from the loaded image layer numerical sampler, not screenshot intensities.",
+  "viewer_origin": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/_apps/ng/index.html",
+  "viewer_asset_sha256": {
+    "140.3371383d09bce684.js": "2946b7bd28a4444c187da4d2c6e9fd21802e3e606321d96c2112abe53de0922d",
+    "24.48b2c8a7e8ef022c.js": "55297f7f405ee04cc02b6dc7704f239d3868c761ee1aedb7e3e0e75f3883d3b6",
+    "302.3b01697ec4725c90.js": "a972ea92195f450ef1b7d26c02b4a1de346b769ba81addd6abfabcb41517fa08",
+    "453.d2b05ffc975d8cb4.js": "b5407b1eef11f5604a90119f87b57be68e1ab91ab1e58f8aaf37fd523df703a8",
+    "478.a4c1eceb68819325.js": "1819277bf36a2a73382414d344c338a6d0b11a7106ad17b1b86e1a542623c588",
+    "71.f0672eed1a30413a.js": "075e713b40ee7e147e49134b20e725dd66cfb1881f8426becd2946568a197744",
+    "901.4cd572c27603c0d2.js": "1cdb3ef7f41570573905a551d712825c09b18ef88e6e2e52dfab4acfbe278242",
+    "main.dafcb09b746614f8.js": "01ab6b4324e78f042d086eca9ed2e23702c61432844499ddbf0ef2f076e05406",
+    "main.dafcb09b746614f8.css": "6e67226667d92ffe9155aeebbcd57cc95cc2bedddcb634499e9efcb04d917705",
+    "index.html": "67a6b6e12a1b1c69c6686d3522b0cca313a7d2d2a853028bb6a912041242beed"
+  },
+  "records": {
+    "march": {
+      "path": "PHerc0814/volumes/20260309142202-2.399um-0.2m-78keV-masked.zarr/0/146/89/88",
+      "sha256": "b8479ee5d5e1365124a28c79c7bc628727abefc41b43869cd3dd1bdb2a67688f",
+      "pin": "fine-20260225160055.json.gz",
+      "shape_zyx": [
+        74568,
+        23891,
+        23891
+      ],
+      "zattrs": "97e968dbbf11cc856dc57648aaaa9e6cade5e6575472dcfdeac7cfa50f546dd9",
+      "zarray": "7816e2e2956976d576bc252b995fda7982f8e2987666aea98108f66b296822d2",
+      "xyz": [
+        11306.188701062341,
+        11444.346447355938,
+        18771.455157962013
+      ],
+      "viewer_xyz": [
+        11306.1884765625,
+        11444.3466796875,
+        18771.455078125
+      ],
+      "voxel_xyz": [
+        11306,
+        11444,
+        18771
+      ],
+      "axes": [
+        "x",
+        "y",
+        "z"
+      ],
+      "integer_centers": [
+        true,
+        true,
+        true
+      ],
+      "values": [
+        115,
+        115,
+        118,
+        121,
+        113,
+        127,
+        109,
+        122,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        118,
+        121,
+        113,
+        127,
+        109,
+        122,
+        112
+      ]
+    },
+    "august": {
+      "path": "PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/39/26/24",
+      "sha256": "bd10d33a0c2889cd1fda64dbb2b6c371293666d6fe0cc64cb4b7cd330f052b23",
+      "pin": "coarse.json.gz",
+      "shape_zyx": [
+        19390,
+        5784,
+        5784
+      ],
+      "zattrs": "97e968dbbf11cc856dc57648aaaa9e6cade5e6575472dcfdeac7cfa50f546dd9",
+      "zarray": "acad9dbc41bf7c9b5b983cdfd802308691e427ebb1a1a675561df717d50332a0",
+      "xyz": [
+        3161.3799465773905,
+        3379.2845290429514,
+        5035.3457878637
+      ],
+      "viewer_xyz": [
+        3161.3798828125,
+        3379.284423828125,
+        5035.345703125
+      ],
+      "voxel_xyz": [
+        3161,
+        3379,
+        5035
+      ],
+      "axes": [
+        "x",
+        "y",
+        "z"
+      ],
+      "integer_centers": [
+        true,
+        true,
+        true
+      ],
+      "values": [
+        158,
+        158,
+        145,
+        171,
+        170,
+        151,
+        131,
+        157,
+        158,
+        158,
+        158,
+        158,
+        158,
+        158,
+        145,
+        171,
+        170,
+        151,
+        131,
+        157,
+        150
+      ]
+    },
+    "may": {
+      "path": "PHerc0814/volumes/20260521123630-1.129um-0.2m-59keV-masked.zarr/0/247/77/67",
+      "sha256": "e5aa54a26d02a977e6f11cc629e53b1c37ff76668caf9fd0f7a3c13364fd2761",
+      "pin": "raw-pins.json.gz",
+      "shape_zyx": [
+        46721,
+        22078,
+        20284
+      ],
+      "zattrs": "97e968dbbf11cc856dc57648aaaa9e6cade5e6575472dcfdeac7cfa50f546dd9",
+      "zarray": "8d435de379b5e1385ad41cccd62a72051b89fc9266e9c252d39cd92a26bc165c",
+      "xyz": [
+        8696.456131766132,
+        9870.430830600519,
+        31617.427764437758
+      ],
+      "viewer_xyz": [
+        8696.4560546875,
+        9870.4306640625,
+        31617.427734375
+      ],
+      "voxel_xyz": [
+        8696,
+        9870,
+        31617
+      ],
+      "axes": [
+        "x",
+        "y",
+        "z"
+      ],
+      "integer_centers": [
+        true,
+        true,
+        true
+      ],
+      "values": [
+        117,
+        117,
+        114,
+        119,
+        113,
+        122,
+        112,
+        122,
+        117,
+        117,
+        117,
+        117,
+        117,
+        117,
+        114,
+        119,
+        113,
+        122,
+        112,
+        122,
+        110
+      ]
+    }
+  }
+}

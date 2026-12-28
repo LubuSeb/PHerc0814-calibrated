@@ -1,0 +1,64 @@
+{
+  "20260225160055": {
+    "relative": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+    "headers": {
+      "zarr_format": 2,
+      "shape": [
+        109,
+        2560,
+        2540
+      ],
+      "chunks": [
+        109,
+        128,
+        128
+      ],
+      "dtype": "|u1",
+      "compressor": null,
+      "fill_value": 0,
+      "order": "C",
+      "filters": null,
+      "dimension_separator": "/"
+    },
+    "sha256": {
+      ".zattrs": "317b1c24f59b2680fc44fa9deae9b672a995d7cc3c019c5a4e63d378ee2fc13c",
+      "0/.zarray": "ec269afabe9ace562ae92a8b0c6925797067e17ad6501215bf611dcda23848e0",
+      "0/0/13/10": "cd584e4272a85d871b98d59895820b355a109485bff9a3efdf23c59251d4ee4a",
+      "0/0/13/11": "fbd09c03a256f01bbddb800718fcdc939094fef38b54b675cadc0e3852b6c044",
+      "0/0/14/10": "85938d0782e37fc1b9bdd3eaa3bccc551eca01889f9c073d81a57a9ed4211b22",
+      "0/0/14/11": "7f86b730fe287d4c7f5f5c79920c98159a2f8cd13f3a39655a7857ec8fb0f13b",
+      "0/0/15/10": "c5bb0304062a7f638dc21249007a7743b3e18e537ce57ae27456dea7e6206ff9",
+      "0/0/15/11": "1ed5c11771262d12cdd61e7b206c60dba19837df9186f7dc8beaae56de856d25"
+    }
+  },
+  "20260226123353": {
+    "relative": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+    "headers": {
+      "zarr_format": 2,
+      "shape": [
+        109,
+        1820,
+        4340
+      ],
+      "chunks": [
+        109,
+        128,
+        128
+      ],
+      "dtype": "|u1",
+      "compressor": null,
+      "fill_value": 0,
+      "order": "C",
+      "filters": null,
+      "dimension_separator": "/"
+    },
+    "sha256": {
+      ".zattrs": "ce420b849cb95841c850693fb05a8a70b8847ea29795885d9143dc74aa9cf733",
+      "0/.zarray": "09696d3e1c803f040834e453936eca1603e49c6837ea8f827589971cf322a15d",
+      "0/0/6/4": "01f46489e8cde013e93063d55c4608da1fb9a9220fbaee5d52b2042deb877c43",
+      "0/0/6/5": "2ed95b75f02d69e02d414e31a44583f3b38059335d2f16a7ee7f9091375b9848",
+      "0/0/7/4": "a4bc63450b3ce25c50e1a7b731902fec17cc4632cd73fb6c74fd6d7b2e4dd01a",
+      "0/0/7/5": "b493ed095df3a31bafbbe88fa7075b480191a070c7699ad00d08728cfa0f822a"
+    }
+  }
+}
