@@ -4,6 +4,14 @@ Twelve corrected meshes, complete CT stacks and registered model outputs for the
 
 **[Choose your downloads](docs/DOWNLOADS.md)**. The source kit contains the tools, viewer and worked examples. Try [one 19 MB March sample](docs/DOWNLOADS.md#one-march-example) for a real stack and scores, or install an entire August surface from three data files. Both work without a model or GPU.
 
+### Download the examples
+
+Start with [six March comparisons](https://github.com/LubuSeb/PHerc0814-calibrated/releases/download/v1.0.0/Open-PHerc0814.html) (5.0 MB) or [a second scan of the same scroll](https://github.com/LubuSeb/PHerc0814-calibrated/releases/download/v1.0.0/Two-scans.html) (13.8 MB). Save the HTML files and open them locally.
+
+To use the data, extract [one full-depth sample](https://github.com/LubuSeb/PHerc0814-calibrated/releases/download/v1.0.0/PHerc0814-20260226123353-sample.zip) (18.9 MB) or [the region browser and masks](https://github.com/LubuSeb/PHerc0814-calibrated/releases/download/v1.0.0/PHerc0814-Regions.zip) (18.8 MB). Open `Surface.html` or `Regions.html` in the extracted folder.
+
+Get the [matching source kit](https://github.com/LubuSeb/PHerc0814-calibrated/releases/download/v1.0.0/Calibrated-PHerc0814.zip) (36.2 MB) or [choose a larger download](https://github.com/LubuSeb/PHerc0814-calibrated/releases/tag/v1.0.0). Check the [file hashes](https://github.com/LubuSeb/PHerc0814-calibrated/releases/download/v1.0.0/SHA256SUMS) before use.
+
 **[Open the six comparisons](Open-PHerc0814.html)** locally in a browser. The 5 MB file works on its own. Start on the second surface and turn on **Show errors**. Below the images, choose **Difference** to see how the two CT profiles diverge over 109 planes, or **Save CSV** to get their values.
 
 The archived March stacks sampled the surface about every 9.4 µm on a 2.399 µm scan. We rendered them again from the original CT, taking **3.90 times as many samples per axis**. Across six 384 × 384 fields, mean absolute error against a direct calculation on the same March CT fell from **3.161 gray levels for cubic enlargement to 0.250 for the fresh render**. The latter is close to the expected rounding error.
